@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guia completo de letras diferentes para Instagram: bios, stories e perfil. Aprenda a usar fontes estilizadas e personalize seu Instagram.">
+  <meta name="keywords" content="letras diferentes instagram, bio instagram, letras para bio, instagram fonts, stories instagram">
+  <title>Guia Completo de Letras Diferentes para Instagram: Bios, Stories e Perfil</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --gradient-instagram: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.8;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Language Selector */
+    .language-selector {
+      position: relative;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: var(--transition);
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      right: 0;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      min-width: 150px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: var(--transition);
+      z-index: 1001;
+    }
+
+    .language-selector.active .lang-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: var(--transition);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .lang-option:last-child {
+      border-bottom: none;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .lang-option:first-child {
+      border-radius: 12px 12px 0 0;
+    }
+
+    .lang-option:hover {
+      background: var(--bg-tertiary);
+    }
+
+    .lang-option.active {
+      background: var(--gradient-button);
+      color: #fff;
+    }
+
+    .lang-flag {
+      font-size: 1.3rem;
+    }
+
+    .theme-toggle {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    /* Article Header */
+    .article-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 3rem 0;
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .article-category {
+      display: inline-block;
+      background: var(--gradient-instagram);
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .article-title {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1.2;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1.5rem;
+      padding: 0 1rem;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      color: var(--text-tertiary);
+      font-size: 0.95rem;
+    }
+
+    .article-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .article-meta-item i {
+      color: var(--accent-primary);
+    }
+
+    /* Language Badge */
+    .lang-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(34, 21, 224, 0.1);
+      color: var(--accent-primary);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 2px solid var(--accent-primary);
+    }
+
+    /* Article Content */
+    .article-content {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 2rem;
+    }
+
+    .article-content h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 3rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 3px solid var(--accent-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .article-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .article-content h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .article-content p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .article-content strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    /* Instagram Box */
+    .instagram-box {
+      background: linear-gradient(135deg, rgba(131, 58, 180, 0.1), rgba(253, 29, 29, 0.1), rgba(252, 176, 69, 0.1));
+      border-left: 4px solid #833ab4;
+      padding: 2rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .instagram-box h4 {
+      color: #833ab4;
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .instagram-box p {
+      margin-bottom: 0.75rem;
+    }
+
+    /* Step Box */
+    .step-box {
+      background: var(--bg-tertiary);
+      border: 2px solid var(--border-light);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+    }
+
+    .step-box h4 {
+      color: var(--accent-primary);
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .step-box ol {
+      margin-left: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .step-box li {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.75rem;
+      line-height: 1.8;
+    }
+
+    /* Tip Box */
+    .tip-box {
+      background: linear-gradient(135deg, rgba(255, 193, 7, 0.1), rgba(255, 152, 0, 0.1));
+      border-left: 4px solid #ff9800;
+      padding: 1.5rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .tip-box h4 {
+      color: #ff9800;
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .tip-box p {
+      margin-bottom: 0;
+    }
+
+    /* CTA Box */
+    .cta-box {
+      background: var(--gradient-instagram);
+      color: white;
+      border-radius: 20px;
+      padding: 3rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .cta-box h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    .cta-box p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+      color: white;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: white;
+      color: #833ab4;
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 3px solid white;
+    }
+
+    .cta-button:hover {
+      background: transparent;
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Back to Blog Button */
+    .back-to-blog {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--bg-secondary);
+      color: var(--accent-hover);
+      border: 2px solid var(--border-light);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+      margin-bottom: 2rem;
+    }
+
+    .back-to-blog:hover {
+      background: var(--gradient-button);
+      color: white;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Share Section */
+    .share-section {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      margin-top: 3rem;
+    }
+
+    .share-section h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .share-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 2px solid;
+    }
+
+    .share-btn.twitter {
+      background: #1DA1F2;
+      color: white;
+      border-color: #1DA1F2;
+    }
+
+    .share-btn.twitter:hover {
+      background: #0d8bd9;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.facebook {
+      background: #4267B2;
+      color: white;
+      border-color: #4267B2;
+    }
+
+    .share-btn.facebook:hover {
+      background: #365899;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.whatsapp {
+      background: #25D366;
+      color: white;
+      border-color: #25D366;
+    }
+
+    .share-btn.whatsapp:hover {
+      background: #1ebc57;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent-primary);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-tertiary);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(177, 47, 247, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Language transition */
+    .lang-transition {
+      animation: langChange 0.3s ease;
+    }
+
+    @keyframes langChange {
+      0% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      50% {
+        opacity: 0.5;
+        transform: translateY(-5px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      .article-container {
+        padding: 2rem 1rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-content {
+        padding: 1.5rem;
+      }
+
+      .article-content h2 {
+        font-size: 1.6rem;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="text-fonts.html">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+          <li><a href="symbols.html">Símbolos</a></li>
+          <li><a href="custom.html">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <!-- Language Selector -->
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" id="langBtn" aria-label="Select Language">
+            <span class="lang-flag" id="currentFlag">🇧🇷</span>
+            <span id="currentLang">PT</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-option" data-lang="pt">
+              <span class="lang-flag">🇧🇷</span>
+              <span>Português</span>
+            </div>
+            <div class="lang-option" data-lang="en">
+              <span class="lang-flag">🇺🇸</span>
+              <span>English</span>
+            </div>
+            <div class="lang-option" data-lang="es">
+              <span class="lang-flag">🇪🇸</span>
+              <span>Español</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <span>Dark</span>
+        </button>
+        <button class="mobile-menu-icon" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Article -->
+  <div class="article-container">
+    <a href="blog.html" class="back-to-blog">
+      <i class="fas fa-arrow-left"></i>
+      <span data-i18n="back">Voltar ao Blog</span>
+    </a>
+
+    <!-- Article Header -->
+    <div class="article-header">
+      <span class="article-category"><i class="fab fa-instagram"></i> <span data-i18n="category">INSTAGRAM</span></span>
+      <h1 class="article-title" data-i18n="title">Guia Completo de Letras Diferentes para Instagram</h1>
+      <div class="article-meta">
+        <span class="article-meta-item">
+          <i class="fas fa-calendar-alt"></i>
+          <span data-i18n="date">20 de Fevereiro, 2026</span>
+        </span>
+        <span class="article-meta-item">
+          <i class="fas fa-clock"></i>
+          <span data-i18n="readtime">10 min de leitura</span>
+        </span>
+        <span class="lang-badge">
+          <i class="fas fa-globe"></i>
+          <span data-i18n="multilang">Disponível em 3 idiomas</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Article Content -->
+    <div class="article-content">
+      <section id="intro">
+        <h2><i class="fab fa-instagram"></i> <span data-i18n="h2-intro">Letras Diferentes Instagram</span></h2>
+        
+        <p data-i18n="intro-p1">Se você passa tempo no Instagram, já deve ter reparado naqueles perfis com textos super estilizados. Não é mágica nem coisa de editor profissional – é simplesmente o uso de letras diferentes que a plataforma reconhece. E o melhor: qualquer um pode usar.</p>
+
+        <p data-i18n="intro-p2">O Instagram aceita milhares de caracteres especiais Unicode, o que significa que você pode usar fontes cursivas, negrito, símbolos e muito mais diretamente na bio, nos stories e até nos comentários. Tudo sem precisar instalar apps pesados ou pagar nada.</p>
+      </section>
+
+      <section id="bio">
+        <h2><i class="fas fa-user-circle"></i> <span data-i18n="h2-bio">Letras Diferentes para Bio</span></h2>
+        
+        <p data-i18n="bio-p1">A bio é aquela parte do perfil que fica logo abaixo do nome. É onde a gente coloca uma frase, informações ou até emojis. Agora, imagina tudo isso com letras diferentes? Fica muito mais chamativo e com a sua cara. Tem fonte pra todo estilo: romântico, agressivo, minimalista, divertido.</p>
+
+        <div class="instagram-box">
+          <h4><i class="fas fa-star"></i> <span data-i18n="bio-box-title">Por Que Usar Letras Diferentes na Bio?</span></h4>
+          <p data-i18n="bio-box-p1"><strong>Destaque-se:</strong> Perfis com bios estilizadas chamam mais atenção e parecem mais profissionais.</p>
+          <p data-i18n="bio-box-p2"><strong>Personalidade:</strong> A fonte escolhida já comunica seu estilo antes mesmo de alguém ver suas fotos.</p>
+          <p data-i18n="bio-box-p3"><strong>Memorável:</strong> Textos únicos ficam gravados na memória de quem visita seu perfil.</p>
+        </div>
+
+        <h3 data-i18n="h3-bio-types">Tipos de Fontes Populares para Bio</h3>
+        
+        <p data-i18n="bio-types-p1">Quando a gente junta "Instagram" com "bio", aparece um mundo de possibilidades. Dá pra usar fontes cursivas, fonte de letra de forma, fonte toda quadrada... E o legal é que você não precisa instalar nada pesado no celular. Existem sites que fazem todo o trabalho: você digita, escolhe a fonte, copia e cola na bio.</p>
+
+        <p data-i18n="bio-types-p2"><strong>Fontes Cursivas:</strong> Perfeitas para perfis românticos, de moda, beleza ou lifestyle. Passam elegância e delicadeza.</p>
+        
+        <p data-i18n="bio-types-p3"><strong>Fontes Negrito:</strong> Ideais para perfis de fitness, motivação ou negócios. Transmitem força e confiança.</p>
+        
+        <p data-i18n="bio-types-p4"><strong>Fontes Minimalistas:</strong> Ótimas para fotógrafos, designers e artistas. Deixam o foco nas imagens.</p>
+        
+        <p data-i18n="bio-types-p5"><strong>Fontes com Símbolos:</strong> Perfeitas para quem quer ser único. Combinam letras estilizadas com emojis e símbolos especiais.</p>
+      </section>
+
+      <section id="how-to">
+        <h2><i class="fas fa-question-circle"></i> <span data-i18n="h2-how">Como Colocar Letras Diferentes no Instagram</span></h2>
+        
+        <p data-i18n="how-p1">O passo a passo é mais simples do que parece. Você abre um gerador de letras diferentes (tem vários gratuitos), digita o texto normal, escolhe o estilo que mais gosta, copia e volta no Instagram pra colar onde quiser: nome, bio, comentários, até nos stories.</p>
+
+        <div class="step-box">
+          <h4><i class="fas fa-list-ol"></i> <span data-i18n="step-title">Passo a Passo Completo</span></h4>
+          <ol>
+            <li data-i18n="step1">Acesse um gerador de letras diferentes online (como este site)</li>
+            <li data-i18n="step2">Digite o texto que você quer transformar</li>
+            <li data-i18n="step3">Escolha o estilo de fonte que mais combina com você</li>
+            <li data-i18n="step4">Clique em copiar ou selecione todo o texto</li>
+            <li data-i18n="step5">Abra o Instagram e vá até seu perfil</li>
+            <li data-i18n="step6">Toque em "Editar perfil"</li>
+            <li data-i18n="step7">Cole o texto na bio, nome ou onde desejar</li>
+            <li data-i18n="step8">Salve as alterações e pronto!</li>
+          </ol>
+        </div>
+
+        <div class="tip-box">
+          <h4><i class="fas fa-exclamation-triangle"></i> <span data-i18n="tip-title">Atenção aos Acentos!</span></h4>
+          <p data-i18n="tip-text">Na hora de colocar na bio, tem um cuidado especial: os acentos. Nem toda fonte diferente segura o "é" ou o "ç". Por isso, antes de escolher, testa se a frase completa fica certinha. Ninguém quer escrever "amor" sem acento, né?</p>
+        </div>
+      </section>
+
+      <section id="bio-advanced">
+        <h2><i class="fas fa-magic"></i> <span data-i18n="h2-advanced">Bio do Instagram com Letras Diferentes</span></h2>
+        
+        <p data-i18n="advanced-p1">Aqui a dica é pensar no que você quer transmitir. Seu perfil é de humor? Uma fonte mais solta e engraçada combina. É de fotografia? Uma fonte elegante e limpa valoriza as imagens. Tem letra pra todo gosto e todas elas cabem na bio sem ocupar espaço extra.</p>
+
+        <p data-i18n="advanced-p2">Uma bio com letras diferentes já mostra que o perfil tem personalidade. É tipo um cartão de visita personalizado. E como tem tanta fonte disponível, você pode mudar sempre que quiser. Cansou da fonte? Troca em dois minutos.</p>
+
+        <p data-i18n="advanced-p3">Quem nunca quis dar aquela renovada no perfil? Trocar a bio e colocar letras diferentes é a maneira mais rápida de fazer isso. Parece que a gente tá falando de outro jeito, e chama atenção de quem visita o perfil. Vale até testar várias até encontrar a que mais combina com você.</p>
+      </section>
+
+      <section id="stories">
+        <h2><i class="fas fa-video"></i> <span data-i18n="h2-stories">Letras Diferentes para Stories</span></h2>
+        
+        <p data-i18n="stories-p1">Os stories são a vitrine do dia a dia. Colocar letras diferentes neles deixa tudo mais dinâmico. Dá pra escrever perguntas, frases, até legendas de músicas com um estilo único. Tem app que já faz isso na hora, enquanto você cria o story.</p>
+
+        <p data-i18n="stories-p2">Na hora de fazer um story, você pode digitar o texto normal e depois transformar num site externo. Ou usar aqueles apps de texto que já têm várias fontes salvas. Aí é só copiar, voltar no Instagram e colar no story. Fica um charme.</p>
+
+        <h3 data-i18n="h3-stories-tips">Dicas para Stories com Letras Diferentes</h3>
+        
+        <p data-i18n="stories-tips-p1">O stories é o lugar perfeito pra testar letras novas. Como ele some em 24 horas, não tem risco de "errar" algo permanente. Então vale experimentar fontes mais ousadas, diferentes, ver como o pessoal reage.</p>
+
+        <div class="instagram-box">
+          <h4><i class="fas fa-lightbulb"></i> <span data-i18n="stories-box-title">Ideias Criativas</span></h4>
+          <p data-i18n="stories-box-p1"><strong>Caixinhas de Perguntas:</strong> Use fontes diferentes para fazer as perguntas se destacarem</p>
+          <p data-i18n="stories-box-p2"><strong>Letras de Músicas:</strong> Compartilhe trechos favoritos com fontes estilizadas</p>
+          <p data-i18n="stories-box-p3"><strong>Frases Motivacionais:</strong> Fonte negrito para passar energia positiva</p>
+          <p data-i18n="stories-box-p4"><strong>Anúncios:</strong> Chame atenção para novidades com fontes chamativas</p>
+        </div>
+      </section>
+
+      <section id="perfil">
+        <h2><i class="fas fa-id-card"></i> <span data-i18n="h2-perfil">Letras Diferentes para Perfil do Instagram</span></h2>
+        
+        <p data-i18n="perfil-p1">O perfil completo – nome, bio, até os destaques – pode ter letras diferentes. Dá pra criar uma identidade visual só sua. Quem visita já sente o estilo antes mesmo de ver as fotos.</p>
+
+        <p data-i18n="perfil-p2">Não é só na bio que dá pra usar. Nos comentários, nas legendas, até no nome de usuário (embora esse seja mais limitado) dá pra brincar com letras diferentes. O Instagram é bem aberto pra isso, então aproveita.</p>
+
+        <h3 data-i18n="h3-perfil-complete">Perfil Completo Estilizado</h3>
+        
+        <p data-i18n="perfil-complete-p1"><strong>Nome do Perfil:</strong> Aceita letras diferentes! Use algo que combine com seu estilo.</p>
+        
+        <p data-i18n="perfil-complete-p2"><strong>Bio:</strong> A estrela do show. Aqui você pode usar várias linhas com fontes diferentes.</p>
+        
+        <p data-i18n="perfil-complete-p3"><strong>Destaques:</strong> Nomeie seus destaques com fontes estilizadas para um visual profissional.</p>
+        
+        <p data-i18n="perfil-complete-p4"><strong>Legendas:</strong> Comece legendas com texto estilizado para capturar atenção no feed.</p>
+      </section>
+
+      <section id="tips">
+        <h2><i class="fas fa-star"></i> <span data-i18n="h2-tips">Dicas Finais e Melhores Práticas</span></h2>
+        
+        <p data-i18n="tips-p1">Menos é mais: não misture muitas fontes diferentes no mesmo texto. Escolha uma ou duas e mantenha consistência.</p>
+
+        <p data-i18n="tips-p2">Teste antes de publicar: alguns caracteres podem não aparecer em todos os dispositivos. Sempre visualize antes.</p>
+
+        <p data-i18n="tips-p3">Mantenha legibilidade: fontes super elaboradas são lindas, mas precisam ser legíveis. Ninguém vai ler se for difícil demais.</p>
+
+        <p data-i18n="tips-p4">Combine com emojis: letras diferentes + emojis estratégicos = bio perfeita.</p>
+
+        <p data-i18n="tips-p5">Mude de tempos em tempos: renovar a bio mantém o perfil fresco e interessante.</p>
+      </section>
+
+      <!-- CTA Box -->
+      <div class="cta-box">
+        <h3><i class="fas fa-sparkles"></i> <span data-i18n="cta-title">Pronto para Transformar Seu Instagram?</span></h3>
+        <p data-i18n="cta-text">Use nosso gerador gratuito e crie letras únicas para seu perfil agora mesmo!</p>
+        <a href="index.html" class="cta-button">
+          <i class="fas fa-pencil-alt"></i>
+          <span data-i18n="cta-button">Gerar Letras Agora</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Share Section -->
+    <div class="share-section">
+      <h3><i class="fas fa-share-alt"></i> <span data-i18n="share-title">Gostou do guia? Compartilhe!</span></h3>
+      <div class="share-buttons">
+        <a href="https://twitter.com/intent/tweet?text=Guia Completo Instagram&url=" class="share-btn twitter" target="_blank" rel="noopener">
+          <i class="fab fa-twitter"></i>
+          Twitter
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=" class="share-btn facebook" target="_blank" rel="noopener">
+          <i class="fab fa-facebook-f"></i>
+          Facebook
+        </a>
+        <a href="https://wa.me/?text=Guia Completo Instagram " class="share-btn whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="menu-footer">
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="about.html">Sobre nós</a>
+      <a href="contact.html">Contate-nos</a>
+    </div>
+    <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // Language system
+      const translations = {
+        pt: {
+          'back': 'Voltar ao Blog',
+          'category': 'INSTAGRAM',
+          'title': 'Guia Completo de Letras Diferentes para Instagram',
+          'date': '20 de Fevereiro, 2026',
+          'readtime': '10 min de leitura',
+          'multilang': 'Disponível em 3 idiomas',
+          'h2-intro': 'Letras Diferentes Instagram',
+          'intro-p1': 'Se você passa tempo no Instagram, já deve ter reparado naqueles perfis com textos super estilizados. Não é mágica nem coisa de editor profissional – é simplesmente o uso de letras diferentes que a plataforma reconhece. E o melhor: qualquer um pode usar.',
+          'intro-p2': 'O Instagram aceita milhares de caracteres especiais Unicode, o que significa que você pode usar fontes cursivas, negrito, símbolos e muito mais diretamente na bio, nos stories e até nos comentários. Tudo sem precisar instalar apps pesados ou pagar nada.',
+          'h2-bio': 'Letras Diferentes para Bio',
+          'bio-p1': 'A bio é aquela parte do perfil que fica logo abaixo do nome. É onde a gente coloca uma frase, informações ou até emojis. Agora, imagina tudo isso com letras diferentes? Fica muito mais chamativo e com a sua cara. Tem fonte pra todo estilo: romântico, agressivo, minimalista, divertido.',
+          'bio-box-title': 'Por Que Usar Letras Diferentes na Bio?',
+          'bio-box-p1': 'Destaque-se: Perfis com bios estilizadas chamam mais atenção e parecem mais profissionais.',
+          'bio-box-p2': 'Personalidade: A fonte escolhida já comunica seu estilo antes mesmo de alguém ver suas fotos.',
+          'bio-box-p3': 'Memorável: Textos únicos ficam gravados na memória de quem visita seu perfil.',
+          'h3-bio-types': 'Tipos de Fontes Populares para Bio',
+          'bio-types-p1': 'Quando a gente junta "Instagram" com "bio", aparece um mundo de possibilidades. Dá pra usar fontes cursivas, fonte de letra de forma, fonte toda quadrada... E o legal é que você não precisa instalar nada pesado no celular. Existem sites que fazem todo o trabalho: você digita, escolhe a fonte, copia e cola na bio.',
+          'bio-types-p2': 'Fontes Cursivas: Perfeitas para perfis românticos, de moda, beleza ou lifestyle. Passam elegância e delicadeza.',
+          'bio-types-p3': 'Fontes Negrito: Ideais para perfis de fitness, motivação ou negócios. Transmitem força e confiança.',
+          'bio-types-p4': 'Fontes Minimalistas: Ótimas para fotógrafos, designers e artistas. Deixam o foco nas imagens.',
+          'bio-types-p5': 'Fontes com Símbolos: Perfeitas para quem quer ser único. Combinam letras estilizadas com emojis e símbolos especiais.',
+          'h2-how': 'Como Colocar Letras Diferentes no Instagram',
+          'how-p1': 'O passo a passo é mais simples do que parece. Você abre um gerador de letras diferentes (tem vários gratuitos), digita o texto normal, escolhe o estilo que mais gosta, copia e volta no Instagram pra colar onde quiser: nome, bio, comentários, até nos stories.',
+          'step-title': 'Passo a Passo Completo',
+          'step1': 'Acesse um gerador de letras diferentes online (como este site)',
+          'step2': 'Digite o texto que você quer transformar',
+          'step3': 'Escolha o estilo de fonte que mais combina com você',
+          'step4': 'Clique em copiar ou selecione todo o texto',
+          'step5': 'Abra o Instagram e vá até seu perfil',
+          'step6': 'Toque em "Editar perfil"',
+          'step7': 'Cole o texto na bio, nome ou onde desejar',
+          'step8': 'Salve as alterações e pronto!',
+          'tip-title': 'Atenção aos Acentos!',
+          'tip-text': 'Na hora de colocar na bio, tem um cuidado especial: os acentos. Nem toda fonte diferente segura o "é" ou o "ç". Por isso, antes de escolher, testa se a frase completa fica certinha. Ninguém quer escrever "amor" sem acento, né?',
+          'h2-advanced': 'Bio do Instagram com Letras Diferentes',
+          'advanced-p1': 'Aqui a dica é pensar no que você quer transmitir. Seu perfil é de humor? Uma fonte mais solta e engraçada combina. É de fotografia? Uma fonte elegante e limpa valoriza as imagens. Tem letra pra todo gosto e todas elas cabem na bio sem ocupar espaço extra.',
+          'advanced-p2': 'Uma bio com letras diferentes já mostra que o perfil tem personalidade. É tipo um cartão de visita personalizado. E como tem tanta fonte disponível, você pode mudar sempre que quiser. Cansou da fonte? Troca em dois minutos.',
+          'advanced-p3': 'Quem nunca quis dar aquela renovada no perfil? Trocar a bio e colocar letras diferentes é a maneira mais rápida de fazer isso. Parece que a gente tá falando de outro jeito, e chama atenção de quem visita o perfil. Vale até testar várias até encontrar a que mais combina com você.',
+          'h2-stories': 'Letras Diferentes para Stories',
+          'stories-p1': 'Os stories são a vitrine do dia a dia. Colocar letras diferentes neles deixa tudo mais dinâmico. Dá pra escrever perguntas, frases, até legendas de músicas com um estilo único. Tem app que já faz isso na hora, enquanto você cria o story.',
+          'stories-p2': 'Na hora de fazer um story, você pode digitar o texto normal e depois transformar num site externo. Ou usar aqueles apps de texto que já têm várias fontes salvas. Aí é só copiar, voltar no Instagram e colar no story. Fica um charme.',
+          'h3-stories-tips': 'Dicas para Stories com Letras Diferentes',
+          'stories-tips-p1': 'O stories é o lugar perfeito pra testar letras novas. Como ele some em 24 horas, não tem risco de "errar" algo permanente. Então vale experimentar fontes mais ousadas, diferentes, ver como o pessoal reage.',
+          'stories-box-title': 'Ideias Criativas',
+          'stories-box-p1': 'Caixinhas de Perguntas: Use fontes diferentes para fazer as perguntas se destacarem',
+          'stories-box-p2': 'Letras de Músicas: Compartilhe trechos favoritos com fontes estilizadas',
+          'stories-box-p3': 'Frases Motivacionais: Fonte negrito para passar energia positiva',
+          'stories-box-p4': 'Anúncios: Chame atenção para novidades com fontes chamativas',
+          'h2-perfil': 'Letras Diferentes para Perfil do Instagram',
+          'perfil-p1': 'O perfil completo – nome, bio, até os destaques – pode ter letras diferentes. Dá pra criar uma identidade visual só sua. Quem visita já sente o estilo antes mesmo de ver as fotos.',
+          'perfil-p2': 'Não é só na bio que dá pra usar. Nos comentários, nas legendas, até no nome de usuário (embora esse seja mais limitado) dá pra brincar com letras diferentes. O Instagram é bem aberto pra isso, então aproveita.',
+          'h3-perfil-complete': 'Perfil Completo Estilizado',
+          'perfil-complete-p1': 'Nome do Perfil: Aceita letras diferentes! Use algo que combine com seu estilo.',
+          'perfil-complete-p2': 'Bio: A estrela do show. Aqui você pode usar várias linhas com fontes diferentes.',
+          'perfil-complete-p3': 'Destaques: Nomeie seus destaques com fontes estilizadas para um visual profissional.',
+          'perfil-complete-p4': 'Legendas: Comece legendas com texto estilizado para capturar atenção no feed.',
+          'h2-tips': 'Dicas Finais e Melhores Práticas',
+          'tips-p1': 'Menos é mais: não misture muitas fontes diferentes no mesmo texto. Escolha uma ou duas e mantenha consistência.',
+          'tips-p2': 'Teste antes de publicar: alguns caracteres podem não aparecer em todos os dispositivos. Sempre visualize antes.',
+          'tips-p3': 'Mantenha legibilidade: fontes super elaboradas são lindas, mas precisam ser legíveis. Ninguém vai ler se for difícil demais.',
+          'tips-p4': 'Combine com emojis: letras diferentes + emojis estratégicos = bio perfeita.',
+          'tips-p5': 'Mude de tempos em tempos: renovar a bio mantém o perfil fresco e interessante.',
+          'cta-title': 'Pronto para Transformar Seu Instagram?',
+          'cta-text': 'Use nosso gerador gratuito e crie letras únicas para seu perfil agora mesmo!',
+          'cta-button': 'Gerar Letras Agora',
+          'share-title': 'Gostou do guia? Compartilhe!'
+        },
+        en: {
+          'back': 'Back to Blog',
+          'category': 'INSTAGRAM',
+          'title': 'Complete Guide to Fancy Letters for Instagram',
+          'date': 'February 20, 2026',
+          'readtime': '10 min read',
+          'multilang': 'Available in 3 languages',
+          'h2-intro': 'Fancy Letters Instagram',
+          'intro-p1': 'If you spend time on Instagram, you\'ve probably noticed those profiles with super stylized texts. It\'s not magic or professional editor stuff – it\'s simply using different letters that the platform recognizes. And best of all: anyone can use them.',
+          'intro-p2': 'Instagram accepts thousands of special Unicode characters, which means you can use cursive fonts, bold, symbols and much more directly in bio, stories and even comments. All without needing to install heavy apps or pay anything.',
+          'h2-bio': 'Fancy Letters for Bio',
+          'bio-p1': 'The bio is that part of the profile right below the name. It\'s where we put a phrase, information or even emojis. Now, imagine all of this with different letters? It becomes much more eye-catching and personal. There\'s a font for every style: romantic, aggressive, minimalist, fun.',
+          'bio-box-title': 'Why Use Fancy Letters in Bio?',
+          'bio-box-p1': 'Stand Out: Profiles with stylized bios attract more attention and look more professional.',
+          'bio-box-p2': 'Personality: The chosen font already communicates your style before anyone sees your photos.',
+          'bio-box-p3': 'Memorable: Unique texts stay in the memory of those who visit your profile.',
+          'h3-bio-types': 'Popular Font Types for Bio',
+          'bio-types-p1': 'When we combine "Instagram" with "bio", a world of possibilities appears. You can use cursive fonts, bold fonts, squared fonts... And the cool part is you don\'t need to install anything heavy on your phone. There are sites that do all the work: you type, choose the font, copy and paste in the bio.',
+          'bio-types-p2': 'Cursive Fonts: Perfect for romantic, fashion, beauty or lifestyle profiles. Convey elegance and delicacy.',
+          'bio-types-p3': 'Bold Fonts: Ideal for fitness, motivation or business profiles. Convey strength and confidence.',
+          'bio-types-p4': 'Minimalist Fonts: Great for photographers, designers and artists. Keep focus on images.',
+          'bio-types-p5': 'Fonts with Symbols: Perfect for those who want to be unique. Combine stylized letters with emojis and special symbols.',
+          'h2-how': 'How to Put Fancy Letters on Instagram',
+          'how-p1': 'The step by step is simpler than it seems. You open a fancy letter generator (there are several free ones), type the normal text, choose the style you like most, copy and return to Instagram to paste wherever you want: name, bio, comments, even in stories.',
+          'step-title': 'Complete Step by Step',
+          'step1': 'Access an online fancy letter generator (like this site)',
+          'step2': 'Type the text you want to transform',
+          'step3': 'Choose the font style that best matches you',
+          'step4': 'Click copy or select all the text',
+          'step5': 'Open Instagram and go to your profile',
+          'step6': 'Tap "Edit profile"',
+          'step7': 'Paste the text in bio, name or wherever you want',
+          'step8': 'Save changes and done!',
+          'tip-title': 'Watch Out for Accents!',
+          'tip-text': 'When putting in bio, there\'s special care: accents. Not every different font handles "é" or special characters. So before choosing, test if the complete phrase looks right. Nobody wants to write "café" without accents, right?',
+          'h2-advanced': 'Instagram Bio with Fancy Letters',
+          'advanced-p1': 'Here the tip is to think about what you want to convey. Is your profile about humor? A looser, funny font fits. Is it about photography? An elegant and clean font values the images. There\'s a letter for every taste and they all fit in bio without taking extra space.',
+          'advanced-p2': 'A bio with different letters already shows that the profile has personality. It\'s like a personalized business card. And since there are so many fonts available, you can change whenever you want. Tired of the font? Change it in two minutes.',
+          'advanced-p3': 'Who never wanted to give that profile refresh? Changing the bio and putting different letters is the fastest way to do it. It seems like we\'re speaking differently, and it catches the attention of those who visit the profile. It\'s worth testing several until you find the one that best matches you.',
+          'h2-stories': 'Fancy Letters for Stories',
+          'stories-p1': 'Stories are the window of everyday life. Putting different letters in them makes everything more dynamic. You can write questions, phrases, even music lyrics with a unique style. There are apps that do this right away, while you create the story.',
+          'stories-p2': 'When making a story, you can type the normal text and then transform it on an external site. Or use those text apps that already have several saved fonts. Then just copy, go back to Instagram and paste in the story. It looks charming.',
+          'h3-stories-tips': 'Tips for Stories with Fancy Letters',
+          'stories-tips-p1': 'Stories are the perfect place to test new letters. Since they disappear in 24 hours, there\'s no risk of "messing up" something permanent. So it\'s worth trying bolder, different fonts, seeing how people react.',
+          'stories-box-title': 'Creative Ideas',
+          'stories-box-p1': 'Question Boxes: Use different fonts to make questions stand out',
+          'stories-box-p2': 'Music Lyrics: Share favorite excerpts with stylized fonts',
+          'stories-box-p3': 'Motivational Phrases: Bold font to pass positive energy',
+          'stories-box-p4': 'Announcements: Catch attention for news with eye-catching fonts',
+          'h2-perfil': 'Fancy Letters for Instagram Profile',
+          'perfil-p1': 'The complete profile – name, bio, even highlights – can have different letters. You can create a visual identity all your own. Those who visit already feel the style before even seeing the photos.',
+          'perfil-p2': 'It\'s not just in bio that you can use. In comments, in captions, even in username (although this is more limited) you can play with different letters. Instagram is quite open to this, so take advantage.',
+          'h3-perfil-complete': 'Complete Stylized Profile',
+          'perfil-complete-p1': 'Profile Name: Accepts different letters! Use something that matches your style.',
+          'perfil-complete-p2': 'Bio: The star of the show. Here you can use several lines with different fonts.',
+          'perfil-complete-p3': 'Highlights: Name your highlights with stylized fonts for a professional look.',
+          'perfil-complete-p4': 'Captions: Start captions with stylized text to capture attention in feed.',
+          'h2-tips': 'Final Tips and Best Practices',
+          'tips-p1': 'Less is more: don\'t mix too many different fonts in the same text. Choose one or two and maintain consistency.',
+          'tips-p2': 'Test before publishing: some characters may not appear on all devices. Always preview before.',
+          'tips-p3': 'Maintain readability: super elaborate fonts are beautiful, but need to be legible. Nobody will read if it\'s too difficult.',
+          'tips-p4': 'Combine with emojis: different letters + strategic emojis = perfect bio.',
+          'tips-p5': 'Change from time to time: refreshing bio keeps profile fresh and interesting.',
+          'cta-title': 'Ready to Transform Your Instagram?',
+          'cta-text': 'Use our free generator and create unique letters for your profile right now!',
+          'cta-button': 'Generate Letters Now',
+          'share-title': 'Liked the guide? Share it!'
+        },
+        es: {
+          'back': 'Volver al Blog',
+          'category': 'INSTAGRAM',
+          'title': 'Guía Completa de Letras Diferentes para Instagram',
+          'date': '20 de Febrero, 2026',
+          'readtime': '10 min de lectura',
+          'multilang': 'Disponible en 3 idiomas',
+          'h2-intro': 'Letras Diferentes Instagram',
+          'intro-p1': 'Si pasas tiempo en Instagram, probablemente hayas notado esos perfiles con textos súper estilizados. No es magia ni cosa de editor profesional – es simplemente el uso de letras diferentes que la plataforma reconoce. Y lo mejor: cualquiera puede usarlas.',
+          'intro-p2': 'Instagram acepta miles de caracteres especiales Unicode, lo que significa que puedes usar fuentes cursivas, negrita, símbolos y mucho más directamente en bio, stories e incluso comentarios. Todo sin necesidad de instalar apps pesadas o pagar nada.',
+          'h2-bio': 'Letras Diferentes para Bio',
+          'bio-p1': 'La bio es esa parte del perfil que queda justo debajo del nombre. Es donde ponemos una frase, información o hasta emojis. Ahora, ¿imagina todo eso con letras diferentes? Queda mucho más llamativo y personal. Hay fuente para todo estilo: romántico, agresivo, minimalista, divertido.',
+          'bio-box-title': '¿Por Qué Usar Letras Diferentes en Bio?',
+          'bio-box-p1': 'Destácate: Perfiles con bios estilizadas atraen más atención y parecen más profesionales.',
+          'bio-box-p2': 'Personalidad: La fuente elegida ya comunica tu estilo antes de que alguien vea tus fotos.',
+          'bio-box-p3': 'Memorable: Textos únicos quedan grabados en la memoria de quien visita tu perfil.',
+          'h3-bio-types': 'Tipos de Fuentes Populares para Bio',
+          'bio-types-p1': 'Cuando juntamos "Instagram" con "bio", aparece un mundo de posibilidades. Puedes usar fuentes cursivas, fuente de letra de forma, fuente toda cuadrada... Y lo genial es que no necesitas instalar nada pesado en el móvil. Hay sitios que hacen todo el trabajo: escribes, eliges la fuente, copias y pegas en la bio.',
+          'bio-types-p2': 'Fuentes Cursivas: Perfectas para perfiles románticos, de moda, belleza o lifestyle. Transmiten elegancia y delicadeza.',
+          'bio-types-p3': 'Fuentes Negrita: Ideales para perfiles de fitness, motivación o negocios. Transmiten fuerza y confianza.',
+          'bio-types-p4': 'Fuentes Minimalistas: Geniales para fotógrafos, diseñadores y artistas. Dejan el foco en las imágenes.',
+          'bio-types-p5': 'Fuentes con Símbolos: Perfectas para quien quiere ser único. Combinan letras estilizadas con emojis y símbolos especiales.',
+          'h2-how': 'Cómo Poner Letras Diferentes en Instagram',
+          'how-p1': 'El paso a paso es más simple de lo que parece. Abres un generador de letras diferentes (hay varios gratuitos), escribes el texto normal, eliges el estilo que más te gusta, copias y vuelves a Instagram para pegar donde quieras: nombre, bio, comentarios, hasta en stories.',
+          'step-title': 'Paso a Paso Completo',
+          'step1': 'Accede a un generador de letras diferentes online (como este sitio)',
+          'step2': 'Escribe el texto que quieres transformar',
+          'step3': 'Elige el estilo de fuente que mejor combina contigo',
+          'step4': 'Haz clic en copiar o selecciona todo el texto',
+          'step5': 'Abre Instagram y ve a tu perfil',
+          'step6': 'Toca "Editar perfil"',
+          'step7': 'Pega el texto en bio, nombre o donde desees',
+          'step8': '¡Guarda los cambios y listo!',
+          'tip-title': '¡Atención a los Acentos!',
+          'tip-text': 'A la hora de poner en bio, hay un cuidado especial: los acentos. No toda fuente diferente soporta la "é" o caracteres especiales. Por eso, antes de elegir, prueba si la frase completa queda bien. Nadie quiere escribir "café" sin acentos, ¿verdad?',
+          'h2-advanced': 'Bio de Instagram con Letras Diferentes',
+          'advanced-p1': 'Aquí el consejo es pensar en qué quieres transmitir. ¿Tu perfil es de humor? Una fuente más suelta y graciosa combina. ¿Es de fotografía? Una fuente elegante y limpia valoriza las imágenes. Hay letra para todo gusto y todas caben en la bio sin ocupar espacio extra.',
+          'advanced-p2': 'Una bio con letras diferentes ya muestra que el perfil tiene personalidad. Es como una tarjeta de presentación personalizada. Y como hay tanta fuente disponible, puedes cambiar siempre que quieras. ¿Te cansaste de la fuente? Cámbiala en dos minutos.',
+          'advanced-p3': '¿Quién nunca quiso dar esa renovada al perfil? Cambiar la bio y poner letras diferentes es la manera más rápida de hacerlo. Parece que estamos hablando de otra forma, y llama la atención de quien visita el perfil. Vale probar varias hasta encontrar la que más combina contigo.',
+          'h2-stories': 'Letras Diferentes para Stories',
+          'stories-p1': 'Los stories son la vitrina del día a día. Poner letras diferentes en ellos deja todo más dinámico. Puedes escribir preguntas, frases, hasta letras de canciones con un estilo único. Hay app que ya hace esto enseguida, mientras creas el story.',
+          'stories-p2': 'A la hora de hacer un story, puedes escribir el texto normal y después transformarlo en un sitio externo. O usar aquellas apps de texto que ya tienen varias fuentes guardadas. Entonces solo copias, vuelves a Instagram y pegas en el story. Queda encantador.',
+          'h3-stories-tips': 'Consejos para Stories con Letras Diferentes',
+          'stories-tips-p1': 'Los stories son el lugar perfecto para probar letras nuevas. Como desaparecen en 24 horas, no hay riesgo de "equivocarse" en algo permanente. Entonces vale experimentar fuentes más atrevidas, diferentes, ver cómo reacciona la gente.',
+          'stories-box-title': 'Ideas Creativas',
+          'stories-box-p1': 'Cajitas de Preguntas: Usa fuentes diferentes para hacer que las preguntas se destaquen',
+          'stories-box-p2': 'Letras de Canciones: Comparte fragmentos favoritos con fuentes estilizadas',
+          'stories-box-p3': 'Frases Motivacionales: Fuente negrita para pasar energía positiva',
+          'stories-box-p4': 'Anuncios: Llama la atención para novedades con fuentes llamativas',
+          'h2-perfil': 'Letras Diferentes para Perfil de Instagram',
+          'perfil-p1': 'El perfil completo – nombre, bio, hasta los destacados – puede tener letras diferentes. Puedes crear una identidad visual solo tuya. Quien visita ya siente el estilo antes de ver las fotos.',
+          'perfil-p2': 'No es solo en bio que puedes usar. En comentarios, en pies de foto, hasta en nombre de usuario (aunque este sea más limitado) puedes jugar con letras diferentes. Instagram es bien abierto para esto, entonces aprovecha.',
+          'h3-perfil-complete': 'Perfil Completo Estilizado',
+          'perfil-complete-p1': 'Nombre del Perfil: ¡Acepta letras diferentes! Usa algo que combine con tu estilo.',
+          'perfil-complete-p2': 'Bio: La estrella del show. Aquí puedes usar varias líneas con fuentes diferentes.',
+          'perfil-complete-p3': 'Destacados: Nombra tus destacados con fuentes estilizadas para un visual profesional.',
+          'perfil-complete-p4': 'Pies de Foto: Comienza pies de foto con texto estilizado para capturar atención en el feed.',
+          'h2-tips': 'Consejos Finales y Mejores Prácticas',
+          'tips-p1': 'Menos es más: no mezcles muchas fuentes diferentes en el mismo texto. Elige una o dos y mantén consistencia.',
+          'tips-p2': 'Prueba antes de publicar: algunos caracteres pueden no aparecer en todos los dispositivos. Siempre visualiza antes.',
+          'tips-p3': 'Mantén legibilidad: fuentes súper elaboradas son lindas, pero necesitan ser legibles. Nadie leerá si es demasiado difícil.',
+          'tips-p4': 'Combina con emojis: letras diferentes + emojis estratégicos = bio perfecta.',
+          'tips-p5': 'Cambia de vez en cuando: renovar la bio mantiene el perfil fresco e interesante.',
+          'cta-title': '¿Listo para Transformar Tu Instagram?',
+          'cta-text': '¡Usa nuestro generador gratuito y crea letras únicas para tu perfil ahora mismo!',
+          'cta-button': 'Generar Letras Ahora',
+          'share-title': '¿Te gustó la guía? ¡Compártela!'
+        }
+      };
+
+      const languageFlags = {
+        pt: '🇧🇷',
+        en: '🇺🇸',
+        es: '🇪🇸'
+      };
+
+      const languageCodes = {
+        pt: 'PT',
+        en: 'EN',
+        es: 'ES'
+      };
+
+      let currentLanguage = localStorage.getItem('articleLanguage') || 'pt';
+
+      function changeLanguage(lang) {
+        currentLanguage = lang;
+        localStorage.setItem('articleLanguage', lang);
+        
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es-ES' : 'en-US';
+        document.body.classList.add('lang-transition');
+
+        document.querySelectorAll('[data-i18n]').forEach(element => {
+          const key = element.getAttribute('data-i18n');
+          if (translations[lang][key]) {
+            element.textContent = translations[lang][key];
+          }
+        });
+
+        document.getElementById('currentFlag').textContent = languageFlags[lang];
+        document.getElementById('currentLang').textContent = languageCodes[lang];
+
+        document.querySelectorAll('.lang-option').forEach(option => {
+          option.classList.remove('active');
+          if (option.getAttribute('data-lang') === lang) {
+            option.classList.add('active');
+          }
+        });
+
+        setTimeout(() => {
+          document.body.classList.remove('lang-transition');
+        }, 300);
+
+        document.getElementById('languageSelector').classList.remove('active');
+      }
+
+      // Initialize language
+      changeLanguage(currentLanguage);
+
+      // Language selector events
+      document.getElementById('langBtn').addEventListener('click', function(e) {
+        e.stopPropagation();
+        document.getElementById('languageSelector').classList.toggle('active');
+      });
+
+      document.querySelectorAll('.lang-option').forEach(option => {
+        option.addEventListener('click', function() {
+          const lang = this.getAttribute('data-lang');
+          changeLanguage(lang);
+        });
+      });
+
+      document.addEventListener('click', function(e) {
+        const selector = document.getElementById('languageSelector');
+        if (!selector.contains(e.target)) {
+          selector.classList.remove('active');
+        }
+      });
+
+      // Theme toggle
+      let isDark = false;
+      const themeToggle = document.getElementById('themeToggle');
+      
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+        
+        const icon = this.querySelector('i');
+        const text = this.querySelector('span');
+        
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+          text.textContent = 'Light';
+        } else {
+          icon.className = 'fas fa-moon';
+          text.textContent = 'Dark';
+        }
+      });
+
+      // Back to top
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    })();
+  </script>
+</body>
+</html>

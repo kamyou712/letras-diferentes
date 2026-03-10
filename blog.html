@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Y5F0B1VWS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Y5F0B1VWS');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog sobre letras diferentes, fontes personalizadas e dicas de estilo para redes sociais">
+  <title>Blog - Letras Diferentes | Dicas e Tutoriais</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+      --shadow-lg: 0 8px 24px rgba(0,0,0,0.15);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .header__logo h1 { margin: 0; }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover,
+    .header__bottom--menu ul li a.active {
+      background: rgba(255,255,255,0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .theme-toggle {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.8rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 800;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255,255,255,0.3);
+      transform: translateY(-2px);
+    }
+
+    /* Language Switcher */
+    .lang-switcher {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .lang-btn {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      white-space: nowrap;
+    }
+
+    .lang-btn:hover {
+      background: rgba(255,255,255,0.35);
+      transform: translateY(-2px);
+    }
+
+    .lang-flag { font-size: 1.1rem; }
+
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 10px);
+      right: 0;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+      overflow: hidden;
+      min-width: 160px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-8px) scale(0.97);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 2000;
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+
+    .dark .lang-dropdown {
+      background: #1e2a4a;
+      border-color: rgba(255,255,255,0.1);
+    }
+
+    .lang-switcher.open .lang-dropdown {
+      opacity: 1;
+      pointer-events: all;
+      transform: translateY(0) scale(1);
+    }
+
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1.1rem;
+      cursor: pointer;
+      color: #323448;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: background 0.15s;
+      border: none;
+      background: none;
+      width: 100%;
+      text-align: left;
+    }
+
+    .dark .lang-option { color: #f1f1f1; }
+
+    .lang-option:hover { background: rgba(33,21,224,0.07); }
+    .dark .lang-option:hover { background: rgba(255,255,255,0.08); }
+
+    .lang-option.selected {
+      background: linear-gradient(90deg, rgba(33,21,224,0.1), rgba(223,1,216,0.07));
+      font-weight: 700;
+    }
+
+    .lang-option .flag { font-size: 1.2rem; }
+
+    .lang-divider {
+      height: 1px;
+      background: rgba(0,0,0,0.07);
+      margin: 0.2rem 0;
+    }
+
+    .dark .lang-divider { background: rgba(255,255,255,0.1); }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero-section {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      text-align: center;
+      color: #fff;
+    }
+
+    .hero-section h1 { font-size: 3rem; font-weight: 800; margin-bottom: 1rem; }
+    .hero-section p { font-size: 1.3rem; opacity: 0.9; max-width: 600px; margin: 0 auto; }
+
+    /* Container */
+    .container { max-width: 1200px; margin: 0 auto; padding: 1rem 1.5rem; }
+
+    /* Featured Badge */
+    .featured-badge {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background: linear-gradient(135deg, #ff6b6b, #feca57);
+      color: white;
+      padding: 0.4rem 1rem;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 4px 12px rgba(255,107,107,0.3);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Blog Grid */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .blog-card {
+      background: var(--bg-secondary);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      cursor: pointer;
+      position: relative;
+    }
+
+    .blog-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+
+    .blog-card-image {
+      width: 100%;
+      height: 220px;
+      background: var(--gradient-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      color: #fff;
+    }
+
+    .blog-card-content { padding: 1.5rem; }
+
+    .blog-category {
+      display: inline-block;
+      background: var(--gradient-button);
+      color: #fff;
+      padding: 0.3rem 1rem;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .blog-card h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .blog-card p { color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.6; }
+
+    .blog-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--text-tertiary);
+      font-size: 0.85rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .read-more {
+      color: var(--accent-hover);
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: var(--transition);
+    }
+
+    .read-more:hover { gap: 0.75rem; }
+
+    /* Categories Filter */
+    .categories-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+
+    .category-btn {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: 50px;
+      padding: 0.6rem 1.5rem;
+      color: var(--text-primary);
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .category-btn:hover,
+    .category-btn.active {
+      background: var(--gradient-button);
+      color: #fff;
+      border-color: transparent;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover { color: var(--accent-primary); }
+    .footer p { text-align: center; color: var(--text-tertiary); margin: 0; }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(177,47,247,0.4); }
+    #back-to-top-btn.visible { display: flex; align-items: center; justify-content: center; animation: fadeIn 0.3s ease; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu { display: none; }
+      .mobile-menu-icon { display: block; }
+      .hero-section h1 { font-size: 2rem; }
+      .hero-section p { font-size: 1.1rem; }
+      .blog-grid { grid-template-columns: 1fr; }
+      .menu-footer { flex-direction: column; align-items: center; gap: 1rem; }
+      .featured-badge { font-size: 0.65rem; padding: 0.3rem 0.8rem; }
+      .header__top--right { gap: 0.5rem; }
+      .lang-btn span.lang-label { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html" class="active" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="text-fonts.html" data-i18n="nav.fonts">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html" data-i18n="nav.nick">Letras Para Nick</a></li>
+          <li><a href="symbols.html" data-i18n="nav.symbols">Símbolos</a></li>
+          <li><a href="custom.html" data-i18n="nav.custom">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <!-- Language Switcher -->
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+            <span class="lang-flag" id="currentFlag">🇧🇷</span>
+            <span class="lang-label" id="currentLangLabel">PT</span>
+            <i class="fas fa-chevron-down" style="font-size:0.7rem; opacity:0.8;"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown" role="menu">
+            <button class="lang-option selected" data-lang="pt" role="menuitem">
+              <span class="flag">🇧🇷</span> Português
+            </button>
+            <div class="lang-divider"></div>
+            <button class="lang-option" data-lang="en" role="menuitem">
+              <span class="flag">🇺🇸</span> English
+            </button>
+            <div class="lang-divider"></div>
+            <button class="lang-option" data-lang="es" role="menuitem">
+              <span class="flag">🇪🇸</span> Español
+            </button>
+          </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i>
+          <span data-i18n="theme.dark">Dark</span>
+        </button>
+        <button class="mobile-menu-icon">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <div class="container">
+      <h1 data-i18n="hero.title">📚 Blog Letras Diferentes</h1>
+      <!-- <p data-i18n="hero.subtitle">Aprenda tudo sobre fontes personalizadas, dicas de estilo e tutoriais para redes sociais</p> -->
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    <div class="categories-filter">
+      <button class="category-btn active" data-category="all" data-i18n="cat.all">Todos</button>
+      <button class="category-btn" data-category="tutoriais" data-i18n="cat.tutorials">Tutoriais</button>
+      <button class="category-btn" data-category="identidade" data-i18n="cat.identity">Identidade Digital</button>
+      <button class="category-btn" data-category="instagram" data-i18n="cat.instagram">Instagram</button>
+      <button class="category-btn" data-category="free-fire" data-i18n="cat.freefire">Free Fire</button>
+      <button class="category-btn" data-category="tendencias" data-i18n="cat.trends">Tendências</button>
+      <button class="category-btn" data-category="psicologia" data-i18n="cat.psychology">Psicologia</button>
+      <button class="category-btn" data-category="criatividade" data-i18n="cat.creativity">Criatividade</button>
+    </div>
+
+    <div class="blog-grid" id="blogGrid">
+      <!-- Card 1 -->
+      <article class="blog-card" data-category="identidade">
+        <span class="featured-badge"><i class="fas fa-star"></i> <span data-i18n="badge.new">Novo</span></span>
+        <div class="blog-card-image"><i class="fas fa-user-circle"></i></div>
+        <div class="blog-card-content">
+          <span class="blog-category" data-i18n="cardcat.identity">IDENTIDADE DIGITAL</span>
+          <h3 data-i18n="card1.title">Letras que Combinam com Você (e Não com Todo Mundo)</h3>
+          <p data-i18n="card1.desc">Descubra como usar letras diferentes para expressar sua identidade online. Guia completo sobre estilos, tendências e onde usar em 2025.</p>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> <span data-i18n="card1.date">18 Fev 2026</span></span>
+            <a href="blog-letras-combinam.html" class="read-more" data-i18n="readmore">Ler mais <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="blog-card" data-category="tutorial">
+        <span class="featured-badge"><i class="fas fa-crown"></i> Guia Completo</span>
+        <div class="blog-card-image">
+          <i class="fas fa-magic"></i>
+        </div>
+        <div class="blog-card-content">
+          <span class="blog-category">FERRAMENTAS</span>
+          <h3>Os Melhores Geradores de Letras Diferentes: Sites e Apps</h3>
+          <p>Descubra os melhores geradores de letras diferentes: sites e apps gratuitos para copiar e colar. Comparações, reviews e tutoriais completos.</p>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> 22 Fev 2026</span>
+            <a href="blog-geradores-letras.html" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="blog-card" data-category="review">
+        <div class="blog-card-image">
+          <i class="fas fa-globe"></i>
+        </div>
+        <div class="blog-card-content">
+          <span class="blog-category">REVIEWS</span>
+          <h3>Principais Sites de Letras Diferentes: Invertexto, 4devs, Messletters</h3>
+          <p>Conheça os melhores sites brasileiros e internacionais para gerar letras diferentes. Comparações e análises detalhadas.</p>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> 22 Fev 2026</span>
+            <a href="blog-sites-famosos.html" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="blog-card" data-category="tutorial">
+        <div class="blog-card-image">
+          <i class="fas fa-code"></i>
+        </div>
+        <div class="blog-card-content">
+          <span class="blog-category">TECNOLOGIA</span>
+          <h3>A Mágica dos Caracteres Unicode: Como Funcionam</h3>
+          <p>Entenda a tecnologia por trás das letras diferentes. Descubra como funciona o Unicode e por que ele permite copiar e colar em qualquer plataforma.</p>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> 23 Fev 2026</span>
+            <a href="blog-unicode-tecnologia.html" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+      <!-- Card - Criatividade e Trabalhos Manuais -->
+      <article class="blog-card" data-category="criatividade">
+        <span class="featured-badge"><i class="fas fa-star"></i> <span data-i18n="badge.new">Novo</span></span>
+        <div class="blog-card-image"><i class="fas fa-paint-brush"></i></div>
+        <div class="blog-card-content">
+          <span class="blog-category">CRIATIVIDADE</span>
+          <h3>Como Soltar a Criatividade: Desenhando Letras Diferentes Para Trabalhos e Arte</h3>
+          <p>Aprenda a desenhar letras únicas no papel, criar efeitos 3D e usar o lettering para transformar qualquer trabalho ou projeto artístico.</p>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> 19 Fev 2026</span>
+            <a href="blog-criatividade-letras.html" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+              <!-- Add this as the ULTIMATE guide card to blog.html -->
+        <article class="blog-card" data-category="tutoriais">
+          <span class="featured-badge"><i class="fas fa-crown"></i> Guia Definitivo</span>
+          <div class="blog-card-image">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <div class="blog-card-content">
+            <span class="blog-category">GUIA COMPLETO</span>
+            <h3>Como Escrever com Letras Diferentes: Tudo o Que Você Precisa Saber</h3>
+            <p>O guia definitivo! 7 métodos, dicas de ouro, onde usar e como escolher o estilo perfeito. Disponível em 3 idiomas!</p>
+            <div class="blog-meta">
+              <span><i class="far fa-calendar"></i> 19 Fev 2026</span>
+              <a href="blog-guia-completo.html" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+              <!-- Add this final card to blog.html -->
+        <article class="blog-card" data-category="psicologia">
+          <span class="featured-badge"><i class="fas fa-language"></i> Multilíngue</span>
+          <div class="blog-card-image">
+            <i class="fas fa-brain"></i>
+          </div>
+          <div class="blog-card-content">
+            <span class="blog-category">PSICOLOGIA</span>
+            <h3>A Psicologia da Escrita: Por Que Cada Pessoa Tem Letra Diferente?</h3>
+            <p>Descubra o fascinante mundo da caligrafia e personalidade. Neurociência, emoções e o que sua letra revela sobre você!</p>
+            <div class="blog-meta">
+              <span><i class="far fa-calendar"></i> 19 Fev 2026</span>
+              <a href="blog-psicologia-escrita.html" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+              <!-- Card - Fiel a Mim / Memes -->
+        <article class="blog-card" data-category="tendencias">
+            <span class="featured-badge"><i class="fas fa-fire"></i> <span data-i18n="badge.new">Novo</span></span>
+            <div class="blog-card-image"><i class="fas fa-fire"></i></div>
+            <div class="blog-card-content">
+            <span class="blog-category">CULTURA & TENDÊNCIAS</span>
+            <h3>O Fenômeno das Letras Diferentes: Da Frase "Fiel a Mim" aos Memes</h3>
+            <p>Como frases virais ficam ainda mais poderosas com fontes estilizadas. E por que acentos importam tanto.</p>
+            <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> 19 Fev 2026</span>
+            <a href="blog-fiel-a-mim-letras.html" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+      <!-- Card 2 -->
+      <article class="blog-card" data-category="tutoriais">
+        <span class="featured-badge"><i class="fas fa-star"></i> <span data-i18n="badge.new">Novo</span></span>
+        <div class="blog-card-image"><i class="fas fa-magic"></i></div>
+        <div class="blog-card-content">
+          <span class="blog-category" data-i18n="cardcat.tutorial">TUTORIAL</span>
+          <h3 data-i18n="card2.title">Gerador de Letras Diferentes: Crie e Copie Estilos Únicos</h3>
+          <p data-i18n="card2.desc">Aprenda a usar um gerador de letras diferentes passo a passo. Guia completo com dicas, soluções para problemas e ideias criativas.</p>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> <span data-i18n="card2.date">18 Fev 2026</span></span>
+            <a href="blog-gerador-letras.html" class="read-more" data-i18n="readmore">Ler mais <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      
+
+      <!-- Card 4 -->
+      <article class="blog-card" data-category="free-fire">
+        <span class="featured-badge"><i class="fas fa-fire"></i> Top 50</span>
+        <div class="blog-card-image">
+          <i class="fas fa-gamepad"></i>
+        </div>
+        <div class="blog-card-content">
+          <span class="blog-category">FREE FIRE</span>
+          <h3>Top 50 Nicks para Free Fire 2026</h3>
+          <p>Os melhores nicks estilizados para Free Fire. Destaque-se no jogo com nomes únicos e profissionais. Click para copiar!</p>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> 20 Fev 2026</span>
+            <a href="blog-free-fire-nicks.html" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="blog-card" data-category="instagram">
+        <span class="featured-badge"><i class="fab fa-instagram"></i> Guia Completo</span>
+        <div class="blog-card-image">
+          <i class="fab fa-instagram"></i>
+        </div>
+        <div class="blog-card-content">
+          <span class="blog-category">INSTAGRAM</span>
+          <h3>Guia Completo de Letras Diferentes para Instagram</h3>
+          <p>Aprenda a usar letras estilizadas na bio, stories e perfil do Instagram. Passo a passo completo em 3 idiomas!</p>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> 20 Fev 2026</span>
+            <a href="blog-instagram-letras.html" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+
+    <article class="blog-card" data-category="whatsapp">
+      <span class="featured-badge"><i class="fab fa-whatsapp"></i> Popular</span>
+      <div class="blog-card-image">
+        <i class="fab fa-whatsapp"></i>
+      </div>
+      <div class="blog-card-content">
+        <span class="blog-category">WHATSAPP</span>
+        <h3>Letras Diferentes no WhatsApp: Status, Nome e Conversas</h3>
+        <p>Aprenda a personalizar seu WhatsApp com letras estilizadas. Guia completo para nome, status e conversas!</p>
+        <div class="blog-meta">
+          <span><i class="far fa-calendar"></i> 21 Fev 2026</span>
+          <a href="blog-whatsapp-letras.html" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </article>
+    <article class="blog-card" data-category="gaming">
+      <span class="featured-badge"><i class="fas fa-gamepad"></i> Multi-Jogos</span>
+      <div class="blog-card-image">
+        <i class="fas fa-trophy"></i>
+      </div>
+      <div class="blog-card-content">
+        <span class="blog-category">GAMING</span>
+        <h3>Os Melhores Nicks com Letras Diferentes para Jogos</h3>
+        <p>Guia completo de nicks estilizados para Free Fire, Roblox, PUBG, LOL e mais. Destaque-se em qualquer jogo!</p>
+        <div class="blog-meta">
+          <span><i class="far fa-calendar"></i> 21 Fev 2026</span>
+          <a href="blog-nicks-jogos.html" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </article>
+
+      <!-- Card 5 -->
+      <article class="blog-card" data-category="instagram">
+        <span class="featured-badge"><i class="fas fa-language"></i> <span data-i18n="badge.multi">Multilíngue</span></span>
+        <div class="blog-card-image"><i class="fab fa-instagram"></i></div>
+        <div class="blog-card-content">
+          <span class="blog-category" data-i18n="cardcat.instagram">INSTAGRAM</span>
+          <h3 data-i18n="card5.title">Como Personalizar Seu Perfil no Instagram</h3>
+          <p data-i18n="card5.desc">Aprenda a usar letras diferentes no Instagram. Disponível em 3 idiomas: Português, English, Español.</p>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> <span data-i18n="card5.date">19 Fev 2026</span></span>
+            <a href="blog-instagram-personalizar.html" class="read-more" data-i18n="readmore">Ler mais <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="blog-card" data-category="tendencias">
+        <span class="featured-badge"><i class="fas fa-language"></i> <span data-i18n="badge.multi">Multilíngue</span></span>
+        <div class="blog-card-image"><i class="fas fa-history"></i></div>
+        <div class="blog-card-content">
+          <span class="blog-category" data-i18n="cardcat.curiosities">CURIOSIDADES</span>
+          <h3 data-i18n="card6.title">O Mistério das Letras: Por Que São Tão Diferentes?</h3>
+          <p data-i18n="card6.desc">Descubra a história fascinante por trás das letras. De hieróglifos egípcios ao alfabeto cirílico. Disponível em 3 idiomas!</p>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> <span data-i18n="card6.date">19 Fev 2026</span></span>
+            <a href="blog-misterio-letras.html" class="read-more" data-i18n="readmore">Ler mais <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 7 -->
+      <article class="blog-card" data-category="tutoriais">
+        <span class="featured-badge"><i class="fas fa-language"></i> <span data-i18n="badge.multi">Multilíngue</span></span>
+        <div class="blog-card-image"><i class="fas fa-keyboard"></i></div>
+        <div class="blog-card-content">
+          <span class="blog-category" data-i18n="cardcat.tutorial">TUTORIAL</span>
+          <h3 data-i18n="card7.title">Guia Completo: Letras Diferentes no Teclado e Celular</h3>
+          <p data-i18n="card7.desc">Aprenda todos os métodos: atalhos Alt, apps mobile, geradores online e mais. Tutorial passo a passo em 3 idiomas!</p>
+          <div class="blog-meta">
+            <span><i class="far fa-calendar"></i> <span data-i18n="card7.date">19 Fev 2026</span></span>
+            <a href="blog-guia-teclado-celular.html" class="read-more" data-i18n="readmore">Ler mais <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 8 -->
+      
+
+      <!-- Card 9 -->
+      
+
+      <!-- Card 10 -->
+     
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <ul class="menu-footer">
+      <li><a href="privacy-policy.html" data-i18n="footer.privacy">Política de Privacidade</a></li>
+      <li><a href="about.html" data-i18n="footer.about">Sobre nós</a></li>
+      <li><a href="contact.html" data-i18n="footer.contact">Contate-nos</a></li>
+    </ul>
+    <p data-i18n="footer.copy">© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <button id="back-to-top-btn"><i class="fas fa-arrow-up"></i></button>
+
+  <script>
+  (function () {
+    'use strict';
+
+    // ─── TRANSLATIONS ───────────────────────────────────────────────────────────
+    const translations = {
+      pt: {
+        'nav.blog': 'Blog',
+        'nav.fonts': 'Fontes De Texto',
+        'nav.nick': 'Letras Para Nick',
+        'nav.symbols': 'Símbolos',
+        'nav.custom': 'Personalizadas',
+        'theme.dark': 'Dark',
+        'theme.light': 'Light',
+        'hero.title': '📚 Blog Letras Diferentes',
+        'hero.subtitle': 'Aprenda tudo sobre fontes personalizadas, dicas de estilo e tutoriais para redes sociais',
+        'cat.all': 'Todos',
+        'cat.tutorials': 'Tutoriais',
+        'cat.tips': 'Dicas',
+        'cat.identity': 'Identidade Digital',
+        'cat.instagram': 'Instagram',
+        'cat.freefire': 'Free Fire',
+        'cat.trends': 'Tendências',
+        'badge.new': 'Novo',
+        'badge.multi': 'Multilíngue',
+        'readmore': 'Ler mais',
+        'cardcat.identity': 'IDENTIDADE DIGITAL',
+        'cardcat.tutorial': 'TUTORIAL',
+        'cardcat.freefire': 'FREE FIRE',
+        'cardcat.instagram': 'INSTAGRAM',
+        'cardcat.curiosities': 'CURIOSIDADES',
+        'cardcat.tips': 'DICAS',
+        'cardcat.trends': 'TENDÊNCIAS',
+        'card1.title': 'Letras que Combinam com Você (e Não com Todo Mundo)',
+        'card1.desc': 'Descubra como usar letras diferentes para expressar sua identidade online. Guia completo sobre estilos, tendências e onde usar em 2025.',
+        'card1.date': '18 Fev 2026',
+        'card2.title': 'Gerador de Letras Diferentes: Crie e Copie Estilos Únicos',
+        'card2.desc': 'Aprenda a usar um gerador de letras diferentes passo a passo. Guia completo com dicas, soluções para problemas e ideias criativas.',
+        'card2.date': '18 Fev 2026',
+        'card3.title': 'Como Usar Letras Diferentes no Instagram',
+        'card3.desc': 'Guia completo para criar uma bio chamativa no Instagram usando fontes personalizadas e símbolos especiais.',
+        'card3.date': '15 Jan 2026',
+        'card4.title': 'Top 50 Nicks para Free Fire 2026',
+        'card4.desc': 'Os melhores apelidos estilizados para Free Fire. Destaque-se no jogo com nicks únicos e profissionais.',
+        'card4.date': '12 Jan 2026',
+        'card5.title': 'Como Personalizar Seu Perfil no Instagram',
+        'card5.desc': 'Aprenda a usar letras diferentes no Instagram. Disponível em 3 idiomas: Português, English, Español.',
+        'card5.date': '19 Fev 2026',
+        'card6.title': 'O Mistério das Letras: Por Que São Tão Diferentes?',
+        'card6.desc': 'Descubra a história fascinante por trás das letras. De hieróglifos egípcios ao alfabeto cirílico. Disponível em 3 idiomas!',
+        'card6.date': '19 Fev 2026',
+        'card7.title': 'Guia Completo: Letras Diferentes no Teclado e Celular',
+        'card7.desc': 'Aprenda todos os métodos: atalhos Alt, apps mobile, geradores online e mais. Tutorial passo a passo em 3 idiomas!',
+        'card7.date': '19 Fev 2026',
+        'card8.desc': 'Evite esses erros comuns ao usar letras diferentes em suas redes sociais e aplicativos de mensagem.',
+        'card8.date': '10 Jan 2026',
+        'card9.title': 'Melhores Fontes para Bio do Instagram',
+        'card9.desc': 'Descubra quais fontes chamam mais atenção e aumentam o engajamento no seu perfil do Instagram.',
+        'card9.date': '8 Jan 2026',
+        'card10.title': 'Tendências de Fontes para 2026',
+        'card10.desc': 'Conheça as fontes mais populares e tendências de estilo para o ano de 2026 em todas as redes sociais.',
+        'card10.date': '5 Jan 2026',
+        'card11.title': 'Como Usar Fontes no WhatsApp',
+        'card11.desc': 'Passo a passo completo para enviar mensagens com letras diferentes e chamar atenção no WhatsApp.',
+        'card11.date': '3 Jan 2026',
+        'footer.privacy': 'Política de Privacidade',
+        'footer.about': 'Sobre nós',
+        'footer.contact': 'Contate-nos',
+        'footer.copy': '© Copyright 2026 Letras Diferentes • Todos os direitos reservados',
+      },
+      en: {
+        'nav.blog': 'Blog',
+        'nav.fonts': 'Text Fonts',
+        'nav.nick': 'Nick Letters',
+        'nav.symbols': 'Symbols',
+        'nav.custom': 'Custom',
+        'theme.dark': 'Dark',
+        'theme.light': 'Light',
+        'hero.title': '📚 Different Letters Blog',
+        'hero.subtitle': 'Learn everything about custom fonts, style tips and tutorials for social media',
+        'cat.all': 'All',
+        'cat.tutorials': 'Tutorials',
+        'cat.tips': 'Tips',
+        'cat.identity': 'Digital Identity',
+        'cat.instagram': 'Instagram',
+        'cat.freefire': 'Free Fire',
+        'cat.trends': 'Trends',
+        'badge.new': 'New',
+        'badge.multi': 'Multilingual',
+        'readmore': 'Read more',
+        'cardcat.identity': 'DIGITAL IDENTITY',
+        'cardcat.tutorial': 'TUTORIAL',
+        'cardcat.freefire': 'FREE FIRE',
+        'cardcat.instagram': 'INSTAGRAM',
+        'cardcat.curiosities': 'CURIOSITIES',
+        'cardcat.tips': 'TIPS',
+        'cardcat.trends': 'TRENDS',
+        'card1.title': 'Letters That Match You (Not Everyone Else)',
+        'card1.desc': 'Discover how to use different letters to express your identity online. Complete guide on styles, trends and where to use them in 2025.',
+        'card1.date': 'Feb 18, 2026',
+        'card2.title': 'Different Letters Generator: Create and Copy Unique Styles',
+        'card2.desc': 'Learn how to use a different letters generator step by step. Complete guide with tips, troubleshooting and creative ideas.',
+        'card2.date': 'Feb 18, 2026',
+        'card3.title': 'How to Use Different Letters on Instagram',
+        'card3.desc': 'Complete guide to creating an eye-catching Instagram bio using custom fonts and special symbols.',
+        'card3.date': 'Jan 15, 2026',
+        'card4.title': 'Top 50 Nicks for Free Fire 2026',
+        'card4.desc': 'The best stylized nicknames for Free Fire. Stand out in the game with unique and professional nicks.',
+        'card4.date': 'Jan 12, 2026',
+        'card5.title': 'How to Customize Your Instagram Profile',
+        'card5.desc': 'Learn to use different letters on Instagram. Available in 3 languages: Português, English, Español.',
+        'card5.date': 'Feb 19, 2026',
+        'card6.title': 'The Mystery of Letters: Why Are They So Different?',
+        'card6.desc': 'Discover the fascinating history behind letters. From Egyptian hieroglyphs to the Cyrillic alphabet. Available in 3 languages!',
+        'card6.date': 'Feb 19, 2026',
+        'card7.title': 'Complete Guide: Different Letters on Keyboard and Mobile',
+        'card7.desc': 'Learn all methods: Alt shortcuts, mobile apps, online generators and more. Step-by-step tutorial in 3 languages!',
+        'card7.date': 'Feb 19, 2026',
+        'card8.title': '5 Mistakes When Using Custom Fonts',
+        'card8.desc': 'Avoid these common mistakes when using different letters on your social media and messaging apps.',
+        'card8.date': 'Jan 10, 2026',
+        'card9.title': 'Best Fonts for Instagram Bio',
+        'card9.desc': 'Discover which fonts get the most attention and increase engagement on your Instagram profile.',
+        'card9.date': 'Jan 8, 2026',
+        'card10.title': 'Font Trends for 2026',
+        'card10.desc': 'Get to know the most popular fonts and style trends for 2026 across all social media platforms.',
+        'card10.date': 'Jan 5, 2026',
+        'card11.title': 'How to Use Fonts on WhatsApp',
+        'card11.desc': 'Complete step-by-step guide to sending messages with different letters and grabbing attention on WhatsApp.',
+        'card11.date': 'Jan 3, 2026',
+        'footer.privacy': 'Privacy Policy',
+        'footer.about': 'About Us',
+        'footer.contact': 'Contact Us',
+        'footer.copy': '© Copyright 2026 Different Letters • All rights reserved',
+      },
+      es: {
+        'nav.blog': 'Blog',
+        'nav.fonts': 'Fuentes de Texto',
+        'nav.nick': 'Letras Para Nick',
+        'nav.symbols': 'Símbolos',
+        'nav.custom': 'Personalizadas',
+        'theme.dark': 'Oscuro',
+        'theme.light': 'Claro',
+        'hero.title': '📚 Blog Letras Diferentes',
+        'hero.subtitle': 'Aprende todo sobre fuentes personalizadas, consejos de estilo y tutoriales para redes sociales',
+        'cat.all': 'Todos',
+        'cat.tutorials': 'Tutoriales',
+        'cat.tips': 'Consejos',
+        'cat.identity': 'Identidad Digital',
+        'cat.instagram': 'Instagram',
+        'cat.freefire': 'Free Fire',
+        'cat.trends': 'Tendencias',
+        'badge.new': 'Nuevo',
+        'badge.multi': 'Multilingüe',
+        'readmore': 'Leer más',
+        'cardcat.identity': 'IDENTIDAD DIGITAL',
+        'cardcat.tutorial': 'TUTORIAL',
+        'cardcat.freefire': 'FREE FIRE',
+        'cardcat.instagram': 'INSTAGRAM',
+        'cardcat.curiosities': 'CURIOSIDADES',
+        'cardcat.tips': 'CONSEJOS',
+        'cardcat.trends': 'TENDENCIAS',
+        'card1.title': 'Letras que Te Identifican (y No a Todo el Mundo)',
+        'card1.desc': 'Descubre cómo usar letras diferentes para expresar tu identidad en línea. Guía completa sobre estilos, tendencias y dónde usarlas en 2025.',
+        'card1.date': '18 Feb 2026',
+        'card2.title': 'Generador de Letras Diferentes: Crea y Copia Estilos Únicos',
+        'card2.desc': 'Aprende a usar un generador de letras diferentes paso a paso. Guía completa con consejos, soluciones y ideas creativas.',
+        'card2.date': '18 Feb 2026',
+        'card3.title': 'Cómo Usar Letras Diferentes en Instagram',
+        'card3.desc': 'Guía completa para crear una bio llamativa en Instagram usando fuentes personalizadas y símbolos especiales.',
+        'card3.date': '15 Ene 2026',
+        'card4.title': 'Top 50 Nicks para Free Fire 2026',
+        'card4.desc': 'Los mejores apodos estilizados para Free Fire. Destácate en el juego con nicks únicos y profesionales.',
+        'card4.date': '12 Ene 2026',
+        'card5.title': 'Cómo Personalizar Tu Perfil en Instagram',
+        'card5.desc': 'Aprende a usar letras diferentes en Instagram. Disponible en 3 idiomas: Português, English, Español.',
+        'card5.date': '19 Feb 2026',
+        'card6.title': 'El Misterio de las Letras: ¿Por Qué Son Tan Diferentes?',
+        'card6.desc': 'Descubre la fascinante historia detrás de las letras. De los jeroglíficos egipcios al alfabeto cirílico. ¡Disponible en 3 idiomas!',
+        'card6.date': '19 Feb 2026',
+        'card7.title': 'Guía Completa: Letras Diferentes en Teclado y Móvil',
+        'card7.desc': 'Aprende todos los métodos: atajos Alt, apps móviles, generadores en línea y más. ¡Tutorial paso a paso en 3 idiomas!',
+        'card7.date': '19 Feb 2026',
+        'card8.title': '5 Errores al Usar Fuentes Personalizadas',
+        'card8.desc': 'Evita estos errores comunes al usar letras diferentes en tus redes sociales y aplicaciones de mensajería.',
+        'card8.date': '10 Ene 2026',
+        'card9.title': 'Mejores Fuentes para la Bio de Instagram',
+        'card9.desc': 'Descubre qué fuentes llaman más la atención y aumentan el engagement en tu perfil de Instagram.',
+        'card9.date': '8 Ene 2026',
+        'card10.title': 'Tendencias de Fuentes para 2026',
+        'card10.desc': 'Conoce las fuentes más populares y tendencias de estilo para el año 2026 en todas las redes sociales.',
+        'card10.date': '5 Ene 2026',
+        'card11.title': 'Cómo Usar Fuentes en WhatsApp',
+        'card11.desc': 'Guía completa paso a paso para enviar mensajes con letras diferentes y llamar la atención en WhatsApp.',
+        'card11.date': '3 Ene 2026',
+        'footer.privacy': 'Política de Privacidad',
+        'footer.about': 'Sobre Nosotros',
+        'footer.contact': 'Contáctanos',
+        'footer.copy': '© Copyright 2026 Letras Diferentes • Todos los derechos reservados',
+      }
+    };
+
+    const langMeta = {
+      pt: { flag: '🇧🇷', label: 'PT', htmlLang: 'pt-BR' },
+      en: { flag: '🇺🇸', label: 'EN', htmlLang: 'en' },
+      es: { flag: '🇪🇸', label: 'ES', htmlLang: 'es' },
+    };
+
+    let currentLang = localStorage.getItem('lang') || 'pt';
+
+    function applyTranslations(lang) {
+      const t = translations[lang];
+      if (!t) return;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key] !== undefined) {
+          // For read-more links, preserve the arrow icon
+          if (key === 'readmore') {
+            el.innerHTML = t[key] + ' <i class="fas fa-arrow-right"></i>';
+          } else {
+            el.textContent = t[key];
+          }
+        }
+      });
+      document.documentElement.lang = langMeta[lang].htmlLang;
+      document.getElementById('currentFlag').textContent = langMeta[lang].flag;
+      document.getElementById('currentLangLabel').textContent = langMeta[lang].label;
+
+      // Update selected state
+      document.querySelectorAll('.lang-option').forEach(btn => {
+        btn.classList.toggle('selected', btn.getAttribute('data-lang') === lang);
+      });
+
+      // Update dark/light theme label
+      const themeSpan = document.querySelector('#themeToggle span');
+      if (themeSpan) {
+        themeSpan.textContent = isDark ? t['theme.light'] : t['theme.dark'];
+      }
+
+      currentLang = lang;
+      localStorage.setItem('lang', lang);
+    }
+
+    // Language dropdown
+    const langSwitcher = document.getElementById('langSwitcher');
+    const langBtn = document.getElementById('langBtn');
+    const langDropdown = document.getElementById('langDropdown');
+
+    langBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      const isOpen = langSwitcher.classList.toggle('open');
+      langBtn.setAttribute('aria-expanded', isOpen);
+    });
+
+    document.querySelectorAll('.lang-option').forEach(btn => {
+      btn.addEventListener('click', function () {
+        const lang = this.getAttribute('data-lang');
+        applyTranslations(lang);
+        langSwitcher.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!langSwitcher.contains(e.target)) {
+        langSwitcher.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Close on Escape
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        langSwitcher.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Theme toggle
+    let isDark = false;
+    const themeToggle = document.getElementById('themeToggle');
+
+    themeToggle.addEventListener('click', function () {
+      isDark = !isDark;
+      document.body.classList.toggle('dark', isDark);
+      const icon = this.querySelector('i');
+      const text = this.querySelector('span');
+      const t = translations[currentLang];
+      if (isDark) {
+        icon.className = 'fas fa-sun';
+        text.textContent = t['theme.light'];
+      } else {
+        icon.className = 'fas fa-moon';
+        text.textContent = t['theme.dark'];
+      }
+    });
+
+    // Back to top
+    const backToTopBtn = document.getElementById('back-to-top-btn');
+    window.addEventListener('scroll', function () {
+      backToTopBtn.classList.toggle('visible', window.pageYOffset > 300);
+    });
+    backToTopBtn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Category filter
+    const categoryBtns = document.querySelectorAll('.category-btn');
+    const blogCards = document.querySelectorAll('.blog-card');
+
+    categoryBtns.forEach(btn => {
+      btn.addEventListener('click', function () {
+        const category = this.getAttribute('data-category');
+        categoryBtns.forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        blogCards.forEach(card => {
+          const show = category === 'all' || card.getAttribute('data-category') === category;
+          card.style.display = show ? 'block' : 'none';
+          if (show) card.style.animation = 'fadeIn 0.5s ease';
+        });
+      });
+    });
+
+    // Apply saved language on load
+    applyTranslations(currentLang);
+
+  })();
+  </script>
+</body>
+</html>

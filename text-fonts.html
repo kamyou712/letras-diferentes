@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2Y5F0B1VWS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2Y5F0B1VWS');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fontes de texto personalizadas - Negrito, Itálico, Cursiva e mais de 100 estilos para copiar">
+  <title>Fontes De Texto - Letras Diferentes | Gerador de Fontes</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --border-medium: #dadada;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+      --border-medium: #4a5568;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover,
+    .header__bottom--menu ul li a.active {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .theme-toggle {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    /* Page Header */
+    .page-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .page-header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1rem;
+    }
+
+    .page-header p {
+      font-size: 1.2rem;
+      color: var(--text-secondary);
+    }
+
+    /* Input Section */
+    .input-section {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 3rem;
+    }
+
+    .main-input {
+      width: 100%;
+      padding: 1.2rem;
+      border-radius: 12px;
+      border: 3px solid var(--accent-primary);
+      outline: none;
+      font-size: 1.3rem;
+      text-align: center;
+      background: var(--bg-tertiary);
+      color: var(--text-primary);
+      transition: var(--transition);
+    }
+
+    .main-input:focus {
+      border-color: var(--accent-secondary);
+      box-shadow: 0 0 0 3px rgba(223, 1, 216, 0.1);
+    }
+
+    .char-counter {
+      text-align: center;
+      margin-top: 0.75rem;
+      color: var(--text-tertiary);
+      font-size: 0.9rem;
+    }
+
+    /* Font Categories */
+    .font-categories {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+
+    .category-chip {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: 50px;
+      padding: 0.6rem 1.5rem;
+      cursor: pointer;
+      transition: var(--transition);
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .category-chip:hover,
+    .category-chip.active {
+      background: var(--gradient-button);
+      color: #fff;
+      border-color: transparent;
+      transform: translateY(-2px);
+    }
+
+    /* Font Results */
+    .font-results {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .font-item {
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .font-item:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateX(5px);
+    }
+
+    .font-item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.75rem;
+    }
+
+    .font-category-label {
+      display: inline-block;
+      background: var(--gradient-button);
+      color: #fff;
+      padding: 0.25rem 0.75rem;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .font-item-content {
+      display: flex;
+      gap: 0.75rem;
+      align-items: stretch;
+    }
+
+    .font-output {
+      flex: 1;
+      padding: 1rem;
+      border: 1px solid var(--border-medium);
+      border-radius: 8px;
+      background: var(--bg-tertiary);
+      color: var(--text-primary);
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .copy-button {
+      background: var(--gradient-button);
+      border: none;
+      border-radius: 8px;
+      padding: 0 1.5rem;
+      color: #fff;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .copy-button:hover {
+      transform: scale(1.05);
+      box-shadow: var(--shadow-md);
+    }
+
+    .copy-button.copied {
+      background: #10b981;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent-primary);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-tertiary);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(177, 47, 247, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      .page-header h1 {
+        font-size: 2rem;
+      }
+
+      .main-input {
+        font-size: 1.1rem;
+      }
+
+      .font-output {
+        font-size: 0.95rem;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="text-fonts.html" class="active">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+          <li><a href="symbols.html">Símbolos</a></li>
+          <li><a href="custom.html">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i>
+          <span>Dark</span>
+        </button>
+        <button class="mobile-menu-icon">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Page Header -->
+    <div class="page-header">
+      <h1>✍️ Fontes De Texto</h1>
+      <p>Transforme seu texto com mais de 100 estilos de fontes profissionais</p>
+    </div>
+
+    <!-- Input Section -->
+    <div class="input-section">
+      <input 
+        type="text" 
+        class="main-input" 
+        id="mainInput" 
+        placeholder="Digite seu texto aqui..." 
+        value="Seu Texto Aqui"
+      >
+      <div class="char-counter">
+        <span id="charCount">14</span> caracteres
+      </div>
+    </div>
+
+    <!-- Font Categories -->
+    <div class="font-categories">
+      <button class="category-chip active" data-category="all">Todos</button>
+      <button class="category-chip" data-category="bold">Negrito</button>
+      <button class="category-chip" data-category="italic">Itálico</button>
+      <button class="category-chip" data-category="cursive">Cursiva</button>
+      <button class="category-chip" data-category="serif">Serif</button>
+      <button class="category-chip" data-category="sans">Sans-serif</button>
+      <button class="category-chip" data-category="mono">Monospace</button>
+    </div>
+
+    <!-- Font Results -->
+    <div class="font-results" id="fontResults">
+      <!-- Will be populated by JavaScript -->
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="menu-footer">
+    <a href="privacy-policy.html">Política de Privacidade</a>
+    <a href="about.html">Sobre nós</a>
+    <a href="contact.html">Contate-nos</a>
+  </div>
+  <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+</footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top-btn">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Clipboard JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.11/clipboard.min.js"></script>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // Font styles for text fonts
+      const textFontStyles = [
+        { name: 'Negrito', category: 'bold', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D400 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D41A + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Itálico', category: 'italic', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D608 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D622 + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Negrito Itálico', category: 'bold', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D468 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D482 + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Cursiva', category: 'cursive', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D49C + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D4B6 + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Cursiva Negrito', category: 'cursive', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D4D0 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D4EA + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Sans-Serif', category: 'sans', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D5A0 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D5BA + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Sans-Serif Negrito', category: 'sans', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D5D4 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D5EE + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Sans-Serif Itálico', category: 'sans', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D608 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D622 + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Monospace', category: 'mono', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D670 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D68A + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Double Struck', category: 'serif', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D538 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D552 + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Fraktur', category: 'serif', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D504 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D51E + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Fraktur Negrito', category: 'serif', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D56C + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D586 + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { name: 'Small Caps', category: 'sans', fn: (t) => t.replace(/[a-z]/g, c => 'ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘǫʀꜱᴛᴜᴠᴡxʏᴢ'['abcdefghijklmnopqrstuvwxyz'.indexOf(c)] || c) },
+        
+        { name: 'Sublinhado', category: 'all', fn: (t) => t.split('').map(c => c + '\u0332').join('') },
+        
+        { name: 'Riscado', category: 'all', fn: (t) => t.split('').map(c => c + '\u0336').join('') },
+        
+        { name: 'Fullwidth', category: 'all', fn: (t) => t.split('').map(c => {
+          if (c >= '!' && c <= '~') return String.fromCharCode(0xFF00 + c.charCodeAt(0) - 0x20);
+          return c;
+        }).join('') }
+      ];
+
+      // State
+      let currentText = 'Seu Texto Aqui';
+      let currentCategory = 'all';
+      let isDark = false;
+
+      // DOM Elements
+      const mainInput = document.getElementById('mainInput');
+      const charCount = document.getElementById('charCount');
+      const fontResults = document.getElementById('fontResults');
+      const categoryChips = document.querySelectorAll('.category-chip');
+      const themeToggle = document.getElementById('themeToggle');
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+
+      // Update character count
+      function updateCharCount() {
+        charCount.textContent = currentText.length;
+      }
+
+      // Render font results
+      function renderFonts() {
+        fontResults.innerHTML = '';
+        
+        const filteredFonts = currentCategory === 'all' 
+          ? textFontStyles 
+          : textFontStyles.filter(f => f.category === currentCategory || f.category === 'all');
+
+        filteredFonts.forEach((font, index) => {
+          try {
+            const transformed = font.fn(currentText);
+            const uniqueId = `font-${index}`;
+
+            const fontItem = document.createElement('div');
+            fontItem.className = 'font-item';
+            fontItem.innerHTML = `
+              <div class="font-item-header">
+                <span class="font-category-label">${font.name}</span>
+              </div>
+              <div class="font-item-content">
+                <div class="font-output" id="${uniqueId}">${transformed}</div>
+                <button class="copy-button" data-clipboard-target="#${uniqueId}">
+                  <i class="far fa-copy"></i>
+                </button>
+              </div>
+            `;
+
+            fontResults.appendChild(fontItem);
+          } catch (e) {
+            console.error('Error rendering font:', font.name, e);
+          }
+        });
+
+        initClipboard();
+      }
+
+      // Clipboard
+      let clipboard;
+      function initClipboard() {
+        if (clipboard) {
+          clipboard.destroy();
+        }
+
+        clipboard = new ClipboardJS('.copy-button');
+
+        clipboard.on('success', function(e) {
+          const btn = e.trigger;
+          const icon = btn.querySelector('i');
+          const originalClass = icon.className;
+
+          btn.classList.add('copied');
+          icon.className = 'fas fa-check';
+
+          setTimeout(() => {
+            btn.classList.remove('copied');
+            icon.className = originalClass;
+          }, 1500);
+
+          e.clearSelection();
+        });
+      }
+
+      // Input handler
+      mainInput.addEventListener('input', function() {
+        currentText = this.value || 'Seu Texto Aqui';
+        updateCharCount();
+        renderFonts();
+      });
+
+      // Category filter
+      categoryChips.forEach(chip => {
+        chip.addEventListener('click', function() {
+          currentCategory = this.getAttribute('data-category');
+          
+          categoryChips.forEach(c => c.classList.remove('active'));
+          this.classList.add('active');
+          
+          renderFonts();
+        });
+      });
+
+      // Theme toggle
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+
+        const icon = this.querySelector('i');
+        const text = this.querySelector('span');
+
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+          text.textContent = 'Light';
+        } else {
+          icon.className = 'fas fa-moon';
+          text.textContent = 'Dark';
+        }
+      });
+
+      // Back to top
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Initialize
+      updateCharCount();
+      renderFonts();
+
+    })();
+  </script>
+</body>
+</html>

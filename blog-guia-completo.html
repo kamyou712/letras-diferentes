@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guia definitivo sobre como escrever com letras diferentes. Tudo o que você precisa saber para transformar seus textos em arte.">
+  <meta name="keywords" content="como escrever letras diferentes, letras bonitas, fontes personalizadas, escrita criativa, caligrafia">
+  <title>Como Escrever com Letras Diferentes: Tudo o Que Você Precisa Saber</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.8;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Language Selector */
+    .language-selector {
+      position: relative;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: var(--transition);
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      right: 0;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      min-width: 150px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: var(--transition);
+      z-index: 1001;
+    }
+
+    .language-selector.active .lang-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: var(--transition);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .lang-option:last-child {
+      border-bottom: none;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .lang-option:first-child {
+      border-radius: 12px 12px 0 0;
+    }
+
+    .lang-option:hover {
+      background: var(--bg-tertiary);
+    }
+
+    .lang-option.active {
+      background: var(--gradient-button);
+      color: #fff;
+    }
+
+    .lang-flag {
+      font-size: 1.3rem;
+    }
+
+    .theme-toggle {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    /* Article Header */
+    .article-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 3rem 0;
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .article-category {
+      display: inline-block;
+      background: var(--gradient-button);
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .article-title {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1.2;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1.5rem;
+      padding: 0 1rem;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      color: var(--text-tertiary);
+      font-size: 0.95rem;
+    }
+
+    .article-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .article-meta-item i {
+      color: var(--accent-primary);
+    }
+
+    /* Language Badge */
+    .lang-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(34, 21, 224, 0.1);
+      color: var(--accent-primary);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 2px solid var(--accent-primary);
+    }
+
+    /* Article Content */
+    .article-content {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 2rem;
+    }
+
+    .article-content h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 3rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 3px solid var(--accent-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .article-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .article-content h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .article-content p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .article-content ul, .article-content ol {
+      margin-left: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .article-content li {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.75rem;
+      line-height: 1.8;
+    }
+
+    .article-content strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .article-content em {
+      font-style: italic;
+      color: var(--accent-primary);
+    }
+
+    /* Comprehensive Guide Box */
+    .guide-box {
+      background: linear-gradient(135deg, rgba(34, 21, 224, 0.05), rgba(223, 1, 216, 0.05));
+      border: 2px solid var(--accent-primary);
+      border-radius: 15px;
+      padding: 2rem;
+      margin: 2rem 0;
+    }
+
+    .guide-box h4 {
+      color: var(--accent-primary);
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* Methods Grid */
+    .methods-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .method-card {
+      background: var(--bg-tertiary);
+      border: 2px solid var(--border-light);
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: var(--transition);
+    }
+
+    .method-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent-primary);
+    }
+
+    .method-card .method-number {
+      background: var(--gradient-button);
+      color: white;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .method-card h4 {
+      color: var(--accent-primary);
+      margin-bottom: 0.75rem;
+      font-size: 1.1rem;
+    }
+
+    .method-card p {
+      font-size: 0.95rem;
+      margin-bottom: 0;
+    }
+
+    /* Inspiration Box */
+    .inspiration-box {
+      background: linear-gradient(135deg, rgba(255, 193, 7, 0.1), rgba(255, 152, 0, 0.1));
+      border-left: 4px solid #ff9800;
+      padding: 2rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+      font-style: italic;
+    }
+
+    .inspiration-box p {
+      font-size: 1.2rem;
+      color: var(--text-primary);
+      margin-bottom: 0;
+      line-height: 1.8;
+    }
+
+    /* CTA Box */
+    .cta-box {
+      background: var(--gradient-primary);
+      color: white;
+      border-radius: 20px;
+      padding: 3rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .cta-box h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    .cta-box p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+      color: white;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: white;
+      color: var(--accent-primary);
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 3px solid white;
+    }
+
+    .cta-button:hover {
+      background: transparent;
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Back to Blog Button */
+    .back-to-blog {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--bg-secondary);
+      color: var(--accent-hover);
+      border: 2px solid var(--border-light);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+      margin-bottom: 2rem;
+    }
+
+    .back-to-blog:hover {
+      background: var(--gradient-button);
+      color: white;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Share Section */
+    .share-section {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      margin-top: 3rem;
+    }
+
+    .share-section h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .share-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 2px solid;
+    }
+
+    .share-btn.twitter {
+      background: #1DA1F2;
+      color: white;
+      border-color: #1DA1F2;
+    }
+
+    .share-btn.twitter:hover {
+      background: #0d8bd9;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.facebook {
+      background: #4267B2;
+      color: white;
+      border-color: #4267B2;
+    }
+
+    .share-btn.facebook:hover {
+      background: #365899;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.whatsapp {
+      background: #25D366;
+      color: white;
+      border-color: #25D366;
+    }
+
+    .share-btn.whatsapp:hover {
+      background: #1ebc57;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent-primary);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-tertiary);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(177, 47, 247, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Language transition */
+    .lang-transition {
+      animation: langChange 0.3s ease;
+    }
+
+    @keyframes langChange {
+      0% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      50% {
+        opacity: 0.5;
+        transform: translateY(-5px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      .article-container {
+        padding: 2rem 1rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-content {
+        padding: 1.5rem;
+      }
+
+      .article-content h2 {
+        font-size: 1.6rem;
+      }
+
+      .article-content h3 {
+        font-size: 1.3rem;
+      }
+
+      .methods-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="text-fonts.html">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+          <li><a href="symbols.html">Símbolos</a></li>
+          <li><a href="custom.html">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <!-- Language Selector -->
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" id="langBtn" aria-label="Select Language">
+            <span class="lang-flag" id="currentFlag">🇧🇷</span>
+            <span id="currentLang">PT</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-option" data-lang="pt">
+              <span class="lang-flag">🇧🇷</span>
+              <span>Português</span>
+            </div>
+            <div class="lang-option" data-lang="en">
+              <span class="lang-flag">🇺🇸</span>
+              <span>English</span>
+            </div>
+            <div class="lang-option" data-lang="es">
+              <span class="lang-flag">🇪🇸</span>
+              <span>Español</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <span>Dark</span>
+        </button>
+        <button class="mobile-menu-icon" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Article -->
+  <div class="article-container">
+    <a href="blog.html" class="back-to-blog">
+      <i class="fas fa-arrow-left"></i>
+      <span data-i18n="back">Voltar ao Blog</span>
+    </a>
+
+    <!-- Article Header -->
+    <div class="article-header">
+      <span class="article-category"><i class="fas fa-book-open"></i> <span data-i18n="category">GUIA COMPLETO</span></span>
+      <h1 class="article-title" data-i18n="title">Como Escrever com Letras Diferentes: Tudo o Que Você Precisa Saber</h1>
+      <div class="article-meta">
+        <span class="article-meta-item">
+          <i class="fas fa-calendar-alt"></i>
+          <span data-i18n="date">19 de Fevereiro, 2026</span>
+        </span>
+        <span class="article-meta-item">
+          <i class="fas fa-clock"></i>
+          <span data-i18n="readtime">12 min de leitura</span>
+        </span>
+        <span class="lang-badge">
+          <i class="fas fa-globe"></i>
+          <span data-i18n="multilang">Disponível em 3 idiomas</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Article Content -->
+    <div class="article-content">
+      <section id="intro">
+        <h2><i class="fas fa-star"></i> <span data-i18n="h2-1">Como escrever com letras diferentes?</span></h2>
+        
+        <p data-i18n="intro">Essa é uma daquelas perguntas que todo mundo faz em algum momento. Seja para dar aquela incrementada no stories do Instagram ou caprichar naquele trabalho da escola, a gente sempre quer saber como fugir do padrão. E olha, é mais simples do que parece.</p>
+
+        <div class="guide-box">
+          <h4><i class="fas fa-lightbulb"></i> <span data-i18n="quick-answer-title">Resposta Rápida</span></h4>
+          <p data-i18n="quick-answer">Existem várias formas de escrever com letras diferentes: usando geradores online (mais fácil), apps de celular (mais prático), atalhos de teclado (mais técnico), ou desenvolvendo uma caligrafia única (mais artístico). Cada método tem suas vantagens!</p>
+        </div>
+      </section>
+
+      <section id="methods">
+        <h2><i class="fas fa-route"></i> <span data-i18n="h2-2">7 Métodos Para Escrever com Letras Diferentes</span></h2>
+        
+        <p data-i18n="p1">Vamos explorar todas as possibilidades, do mais simples ao mais avançado:</p>
+
+        <div class="methods-grid">
+          <div class="method-card">
+            <div class="method-number">1</div>
+            <h4 data-i18n="method1-title">Geradores Online</h4>
+            <p data-i18n="method1-text">Digite seu texto, escolha o estilo, copie e cole. Gratuito, rápido e com dezenas de opções. Ideal para redes sociais.</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-number">2</div>
+            <h4 data-i18n="method2-title">Apps de Fontes</h4>
+            <p data-i18n="method2-text">Baixe apps especializados no celular. Funcionam offline e salvam seus estilos favoritos. Perfeito para uso diário.</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-number">3</div>
+            <h4 data-i18n="method3-title">Teclados Alternativos</h4>
+            <p data-i18n="method3-text">Gboard, SwiftKey e outros teclados têm símbolos especiais integrados. Acesso rápido sem trocar de app.</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-number">4</div>
+            <h4 data-i18n="method4-title">Atalhos do Windows</h4>
+            <p data-i18n="method4-text">Alt + códigos numéricos revelam símbolos ocultos. Método técnico mas poderoso para PC.</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-number">5</div>
+            <h4 data-i18n="method5-title">Mapa de Caracteres</h4>
+            <p data-i18n="method5-text">Ferramenta nativa do Windows com milhares de símbolos. Acesso visual a todo o Unicode.</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-number">6</div>
+            <h4 data-i18n="method6-title">Caligrafia Manual</h4>
+            <p data-i18n="method6-text">Desenvolva sua própria letra única através de prática consciente. A forma mais pessoal e artística.</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-number">7</div>
+            <h4 data-i18n="method7-title">Software Gráfico</h4>
+            <p data-i18n="method7-text">Programas como Photoshop, Illustrator ou Canva oferecem milhares de fontes profissionais.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="uses">
+        <h2><i class="fas fa-rocket"></i> <span data-i18n="h2-3">Onde e Como Usar Letras Diferentes</span></h2>
+        
+        <h3 data-i18n="h3-1">Para Redes Sociais</h3>
+        <ul>
+          <li data-i18n="li1"><strong>Instagram:</strong> Bio, stories, legendas e comentários. Letras diferentes chamam atenção e aumentam engajamento.</li>
+          <li data-i18n="li2"><strong>TikTok:</strong> Nome de perfil e descrições de vídeos. Destaque-se na página "Para Você".</li>
+          <li data-i18n="li3"><strong>WhatsApp:</strong> Nome do perfil e status. Renove sua presença para os contatos.</li>
+          <li data-i18n="li4"><strong>Twitter/X:</strong> Nome de exibição e tweets. Mas cuidado: não use no @username.</li>
+        </ul>
+
+        <h3 data-i18n="h3-2">Para Trabalho e Escola</h3>
+        <ul>
+          <li data-i18n="li5"><strong>Capas de Trabalho:</strong> Títulos elegantes que impressionam professores.</li>
+          <li data-i18n="li6"><strong>Apresentações:</strong> Slides com tipografia única são mais memoráveis.</li>
+          <li data-i18n="li7"><strong>Convites e Cartões:</strong> Eventos ficam mais especiais com letras caprichadas.</li>
+          <li data-i18n="li8"><strong>Assinaturas Digitais:</strong> E-mails e documentos com toque pessoal.</li>
+        </ul>
+
+        <h3 data-i18n="h3-3">Para Jogos</h3>
+        <ul>
+          <li data-i18n="li9"><strong>Free Fire:</strong> Nicks únicos que ninguém esquece.</li>
+          <li data-i18n="li10"><strong>League of Legends:</strong> Destaque-se na tela de carregamento.</li>
+          <li data-i18n="li11"><strong>Discord:</strong> Nome e status que refletem sua personalidade gamer.</li>
+          <li data-i18n="li12"><strong>Roblox:</strong> Bio criativa que atrai amigos.</li>
+        </ul>
+      </section>
+
+      <section id="tips">
+        <h2><i class="fas fa-magic"></i> <span data-i18n="h2-4">Dicas de Ouro Para Usar Letras Diferentes</span></h2>
+        
+        <div class="guide-box">
+          <h4><i class="fas fa-check-circle"></i> <span data-i18n="do-title">FAÇA:</span></h4>
+          <ul>
+            <li data-i18n="do1">Teste em diferentes dispositivos antes de postar</li>
+            <li data-i18n="do2">Mantenha a legibilidade - se ninguém consegue ler, não adianta</li>
+            <li data-i18n="do3">Use com moderação - menos é mais</li>
+            <li data-i18n="do4">Combine o estilo com sua personalidade e mensagem</li>
+            <li data-i18n="do5">Salve seus estilos favoritos para reutilizar</li>
+          </ul>
+        </div>
+
+        <div class="guide-box">
+          <h4><i class="fas fa-times-circle"></i> <span data-i18n="dont-title">NÃO FAÇA:</span></h4>
+          <ul>
+            <li data-i18n="dont1">Misturar muitos estilos diferentes no mesmo texto</li>
+            <li data-i18n="dont2">Usar letras especiais no @username (não funcionará)</li>
+            <li data-i18n="dont3">Exagerar nos símbolos decorativos - pode parecer spam</li>
+            <li data-i18n="dont4">Esquecer de verificar se todos os caracteres aparecem</li>
+            <li data-i18n="dont5">Usar estilos impossíveis de ler em contextos profissionais</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="personality">
+        <h2><i class="fas fa-user-circle"></i> <span data-i18n="h2-5">Escolha o Estilo Que Combina com Você</span></h2>
+        
+        <p data-i18n="p2">Diferentes estilos transmitem diferentes mensagens:</p>
+
+        <ul>
+          <li data-i18n="li13"><strong>Cursivas/Scripts:</strong> Elegância, sofisticação, romantismo. Ideal para perfis artísticos e femininos.</li>
+          <li data-i18n="li14"><strong>Negrito/Sans Bold:</strong> Força, confiança, impacto. Perfeito para perfis profissionais e de fitness.</li>
+          <li data-i18n="li15"><strong>Góticas/Fraktur:</strong> Mistério, alternativo, medieval. Popular entre gamers e fãs de rock/metal.</li>
+          <li data-i18n="li16"><strong>Círculos/Bolhas:</strong> Fofo, amigável, jovem. Ótimo para perfis descontraídos e criativos.</li>
+          <li data-i18n="li17"><strong>Monospace/Code:</strong> Técnico, geek, programador. Ideal para perfis de tecnologia.</li>
+          <li data-i18n="li18"><strong>Símbolos/Decorativas:</strong> Único, criativo, chamativo. Use com moderação para não cansar.</li>
+        </ul>
+      </section>
+
+      <section id="conclusion">
+        <h2><i class="fas fa-heart"></i> <span data-i18n="h2-6">Conclusão: Seja Você em Cada Letrinha</span></h2>
+        
+        <div class="inspiration-box">
+          <p data-i18n="conclusion">No fim das contas, as letras são muito mais do que sinais no papel ou na tela. Elas contam história, revelam personalidade, embelezam mensagens. E poder brincar com elas, deixar cada texto com a nossa cara, é uma liberdade que a gente tem e muitas vezes nem percebe. Então, da próxima vez que for escrever algo, seja num post ou num papel, lembra: dá pra ser você mesmo em cada letrinha.</p>
+        </div>
+
+        <p data-i18n="p3">A beleza está na diversidade. Não existe um jeito "certo" de escrever - existe o seu jeito. E com as ferramentas certas, você pode expressar isso de infinitas formas.</p>
+
+        <p data-i18n="p4">Seja para impressionar, comunicar, decorar ou simplesmente se divertir, letras diferentes são uma forma de arte acessível a todos. Experimente, teste, erre, acerte. O importante é encontrar o que funciona para você e usar isso para tornar seus textos únicos.</p>
+      </section>
+
+      <!-- CTA Box -->
+      <div class="cta-box">
+        <h3><i class="fas fa-sparkles"></i> <span data-i18n="cta-title">Pronto Para Começar Sua Jornada?</span></h3>
+        <p data-i18n="cta-text">Experimente agora nosso gerador e descubra centenas de estilos únicos!</p>
+        <a href="index.html" class="cta-button">
+          <i class="fas fa-pencil-alt"></i>
+          <span data-i18n="cta-button">Criar Agora</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Share Section -->
+    <div class="share-section">
+      <h3><i class="fas fa-share-alt"></i> <span data-i18n="share-title">Gostou do guia? Compartilhe!</span></h3>
+      <div class="share-buttons">
+        <a href="https://twitter.com/intent/tweet?text=Como Escrever com Letras Diferentes&url=" class="share-btn twitter" target="_blank" rel="noopener">
+          <i class="fab fa-twitter"></i>
+          Twitter
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=" class="share-btn facebook" target="_blank" rel="noopener">
+          <i class="fab fa-facebook-f"></i>
+          Facebook
+        </a>
+        <a href="https://wa.me/?text=Como Escrever com Letras Diferentes " class="share-btn whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="menu-footer">
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="about.html">Sobre nós</a>
+      <a href="contact.html">Contate-nos</a>
+    </div>
+    <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    (function() {
+      'use strict';
+// ============================================
+      // MULTILINGUAL SYSTEM
+      // ============================================
+
+      const translations = {
+        pt: {
+          'back': 'Voltar ao Blog',
+          'category': 'GUIA COMPLETO',
+          'title': 'Como Escrever com Letras Diferentes: Tudo o Que Você Precisa Saber',
+          'date': '19 de Fevereiro, 2026',
+          'readtime': '12 min de leitura',
+          'multilang': 'Disponível em 3 idiomas',
+          'h2-1': 'Como escrever com letras diferentes?',
+          'intro': 'Essa é uma daquelas perguntas que todo mundo faz em algum momento. Seja para dar aquela incrementada no stories do Instagram ou caprichar naquele trabalho da escola, a gente sempre quer saber como fugir do padrão. E olha, é mais simples do que parece.',
+          'quick-answer-title': 'Resposta Rápida',
+          'quick-answer': 'Existem várias formas de escrever com letras diferentes: usando geradores online (mais fácil), apps de celular (mais prático), atalhos de teclado (mais técnico), ou desenvolvendo uma caligrafia única (mais artístico). Cada método tem suas vantagens!',
+          'h2-2': '7 Métodos Para Escrever com Letras Diferentes',
+          'p1': 'Vamos explorar todas as possibilidades, do mais simples ao mais avançado:',
+          'method1-title': 'Geradores Online',
+          'method1-text': 'Digite seu texto, escolha o estilo, copie e cole. Gratuito, rápido e com dezenas de opções. Ideal para redes sociais.',
+          'method2-title': 'Apps de Fontes',
+          'method2-text': 'Baixe apps especializados no celular. Funcionam offline e salvam seus estilos favoritos. Perfeito para uso diário.',
+          'method3-title': 'Teclados Alternativos',
+          'method3-text': 'Gboard, SwiftKey e outros teclados têm símbolos especiais integrados. Acesso rápido sem trocar de app.',
+          'method4-title': 'Atalhos do Windows',
+          'method4-text': 'Alt + códigos numéricos revelam símbolos ocultos. Método técnico mas poderoso para PC.',
+          'method5-title': 'Mapa de Caracteres',
+          'method5-text': 'Ferramenta nativa do Windows com milhares de símbolos. Acesso visual a todo o Unicode.',
+          'method6-title': 'Caligrafia Manual',
+          'method6-text': 'Desenvolva sua própria letra única através de prática consciente. A forma mais pessoal e artística.',
+          'method7-title': 'Software Gráfico',
+          'method7-text': 'Programas como Photoshop, Illustrator ou Canva oferecem milhares de fontes profissionais.',
+          'h2-3': 'Onde e Como Usar Letras Diferentes',
+          'h3-1': 'Para Redes Sociais',
+          'li1': '<strong>Instagram:</strong> Bio, stories, legendas e comentários. Letras diferentes chamam atenção e aumentam engajamento.',
+          'li2': '<strong>TikTok:</strong> Nome de perfil e descrições de vídeos. Destaque-se na página "Para Você".',
+          'li3': '<strong>WhatsApp:</strong> Nome do perfil e status. Renove sua presença para os contatos.',
+          'li4': '<strong>Twitter/X:</strong> Nome de exibição e tweets. Mas cuidado: não use no @username.',
+          'h3-2': 'Para Trabalho e Escola',
+          'li5': '<strong>Capas de Trabalho:</strong> Títulos elegantes que impressionam professores.',
+          'li6': '<strong>Apresentações:</strong> Slides com tipografia única são mais memoráveis.',
+          'li7': '<strong>Convites e Cartões:</strong> Eventos ficam mais especiais com letras caprichadas.',
+          'li8': '<strong>Assinaturas Digitais:</strong> E-mails e documentos com toque pessoal.',
+          'h3-3': 'Para Jogos',
+          'li9': '<strong>Free Fire:</strong> Nicks únicos que ninguém esquece.',
+          'li10': '<strong>League of Legends:</strong> Destaque-se na tela de carregamento.',
+          'li11': '<strong>Discord:</strong> Nome e status que refletem sua personalidade gamer.',
+          'li12': '<strong>Roblox:</strong> Bio criativa que atrai amigos.',
+          'h2-4': 'Dicas de Ouro Para Usar Letras Diferentes',
+          'do-title': 'FAÇA:',
+          'do1': 'Teste em diferentes dispositivos antes de postar',
+          'do2': 'Mantenha a legibilidade - se ninguém consegue ler, não adianta',
+          'do3': 'Use com moderação - menos é mais',
+          'do4': 'Combine o estilo com sua personalidade e mensagem',
+          'do5': 'Salve seus estilos favoritos para reutilizar',
+          'dont-title': 'NÃO FAÇA:',
+          'dont1': 'Misturar muitos estilos diferentes no mesmo texto',
+          'dont2': 'Usar letras especiais no @username (não funcionará)',
+          'dont3': 'Exagerar nos símbolos decorativos - pode parecer spam',
+          'dont4': 'Esquecer de verificar se todos os caracteres aparecem',
+          'dont5': 'Usar estilos impossíveis de ler em contextos profissionais',
+          'h2-5': 'Escolha o Estilo Que Combina com Você',
+          'p2': 'Diferentes estilos transmitem diferentes mensagens:',
+          'li13': '<strong>Cursivas/Scripts:</strong> Elegância, sofisticação, romantismo. Ideal para perfis artísticos e femininos.',
+          'li14': '<strong>Negrito/Sans Bold:</strong> Força, confiança, impacto. Perfeito para perfis profissionais e de fitness.',
+          'li15': '<strong>Góticas/Fraktur:</strong> Mistério, alternativo, medieval. Popular entre gamers e fãs de rock/metal.',
+          'li16': '<strong>Círculos/Bolhas:</strong> Fofo, amigável, jovem. Ótimo para perfis descontraídos e criativos.',
+          'li17': '<strong>Monospace/Code:</strong> Técnico, geek, programador. Ideal para perfis de tecnologia.',
+          'li18': '<strong>Símbolos/Decorativas:</strong> Único, criativo, chamativo. Use com moderação para não cansar.',
+          'h2-6': 'Conclusão: Seja Você em Cada Letrinha',
+          'conclusion': 'No fim das contas, as letras são muito mais do que sinais no papel ou na tela. Elas contam história, revelam personalidade, embelezam mensagens. E poder brincar com elas, deixar cada texto com a nossa cara, é uma liberdade que a gente tem e muitas vezes nem percebe. Então, da próxima vez que for escrever algo, seja num post ou num papel, lembra: dá pra ser você mesmo em cada letrinha.',
+          'p3': 'A beleza está na diversidade. Não existe um jeito "certo" de escrever - existe o seu jeito. E com as ferramentas certas, você pode expressar isso de infinitas formas.',
+          'p4': 'Seja para impressionar, comunicar, decorar ou simplesmente se divertir, letras diferentes são uma forma de arte acessível a todos. Experimente, teste, erre, acerte. O importante é encontrar o que funciona para você e usar isso para tornar seus textos únicos.',
+          'cta-title': 'Pronto Para Começar Sua Jornada?',
+          'cta-text': 'Experimente agora nosso gerador e descubra centenas de estilos únicos!',
+          'cta-button': 'Criar Agora',
+          'share-title': 'Gostou do guia? Compartilhe!'
+        },
+        en: {
+          'back': 'Back to Blog',
+          'category': 'COMPLETE GUIDE',
+          'title': 'How to Write with Different Letters: Everything You Need to Know',
+          'date': 'February 19, 2026',
+          'readtime': '12 min read',
+          'multilang': 'Available in 3 languages',
+          'h2-1': 'How to write with different letters?',
+          'intro': 'This is one of those questions everyone asks at some point. Whether to spice up your Instagram stories or perfect that school project, we always want to know how to break from the pattern. And look, it\'s simpler than it seems.',
+          'quick-answer-title': 'Quick Answer',
+          'quick-answer': 'There are several ways to write with different letters: using online generators (easiest), mobile apps (most practical), keyboard shortcuts (most technical), or developing unique handwriting (most artistic). Each method has its advantages!',
+          'h2-2': '7 Methods to Write with Different Letters',
+          'p1': 'Let\'s explore all possibilities, from simplest to most advanced:',
+          'method1-title': 'Online Generators',
+          'method1-text': 'Type your text, choose the style, copy and paste. Free, fast and with dozens of options. Ideal for social media.',
+          'method2-title': 'Font Apps',
+          'method2-text': 'Download specialized apps on mobile. Work offline and save your favorite styles. Perfect for daily use.',
+          'method3-title': 'Alternative Keyboards',
+          'method3-text': 'Gboard, SwiftKey and other keyboards have built-in special symbols. Quick access without switching apps.',
+          'method4-title': 'Windows Shortcuts',
+          'method4-text': 'Alt + numeric codes reveal hidden symbols. Technical but powerful method for PC.',
+          'method5-title': 'Character Map',
+          'method5-text': 'Native Windows tool with thousands of symbols. Visual access to all Unicode.',
+          'method6-title': 'Manual Calligraphy',
+          'method6-text': 'Develop your own unique handwriting through conscious practice. The most personal and artistic form.',
+          'method7-title': 'Graphic Software',
+          'method7-text': 'Programs like Photoshop, Illustrator or Canva offer thousands of professional fonts.',
+          'h2-3': 'Where and How to Use Different Letters',
+          'h3-1': 'For Social Media',
+          'li1': '<strong>Instagram:</strong> Bio, stories, captions and comments. Different letters attract attention and increase engagement.',
+          'li2': '<strong>TikTok:</strong> Profile name and video descriptions. Stand out on the "For You" page.',
+          'li3': '<strong>WhatsApp:</strong> Profile name and status. Renew your presence for contacts.',
+          'li4': '<strong>Twitter/X:</strong> Display name and tweets. But careful: don\'t use in @username.',
+          'h3-2': 'For Work and School',
+          'li5': '<strong>Work Covers:</strong> Elegant titles that impress teachers.',
+          'li6': '<strong>Presentations:</strong> Slides with unique typography are more memorable.',
+          'li7': '<strong>Invitations and Cards:</strong> Events become more special with careful lettering.',
+          'li8': '<strong>Digital Signatures:</strong> Emails and documents with personal touch.',
+          'h3-3': 'For Games',
+          'li9': '<strong>Free Fire:</strong> Unique nicknames no one forgets.',
+          'li10': '<strong>League of Legends:</strong> Stand out on the loading screen.',
+          'li11': '<strong>Discord:</strong> Name and status that reflect your gamer personality.',
+          'li12': '<strong>Roblox:</strong> Creative bio that attracts friends.',
+          'h2-4': 'Golden Tips for Using Different Letters',
+          'do-title': 'DO:',
+          'do1': 'Test on different devices before posting',
+          'do2': 'Maintain readability - if no one can read it, it\'s pointless',
+          'do3': 'Use with moderation - less is more',
+          'do4': 'Match the style with your personality and message',
+          'do5': 'Save your favorite styles to reuse',
+          'dont-title': 'DON\'T:',
+          'dont1': 'Mix too many different styles in the same text',
+          'dont2': 'Use special letters in @username (won\'t work)',
+          'dont3': 'Overdo decorative symbols - can look like spam',
+          'dont4': 'Forget to check if all characters appear',
+          'dont5': 'Use unreadable styles in professional contexts',
+          'h2-5': 'Choose the Style That Matches You',
+          'p2': 'Different styles convey different messages:',
+          'li13': '<strong>Cursive/Scripts:</strong> Elegance, sophistication, romance. Ideal for artistic and feminine profiles.',
+          'li14': '<strong>Bold/Sans Bold:</strong> Strength, confidence, impact. Perfect for professional and fitness profiles.',
+          'li15': '<strong>Gothic/Fraktur:</strong> Mystery, alternative, medieval. Popular among gamers and rock/metal fans.',
+          'li16': '<strong>Circles/Bubbles:</strong> Cute, friendly, young. Great for relaxed and creative profiles.',
+          'li17': '<strong>Monospace/Code:</strong> Technical, geek, programmer. Ideal for technology profiles.',
+          'li18': '<strong>Symbols/Decorative:</strong> Unique, creative, eye-catching. Use with moderation to avoid fatigue.',
+          'h2-6': 'Conclusion: Be Yourself in Every Letter',
+          'conclusion': 'In the end, letters are much more than marks on paper or screen. They tell stories, reveal personality, beautify messages. And being able to play with them, leave each text with our personality, is a freedom we have and often don\'t even realize. So next time you write something, whether in a post or on paper, remember: you can be yourself in every little letter.',
+          'p3': 'Beauty is in diversity. There is no "right" way to write - there is your way. And with the right tools, you can express this in infinite forms.',
+          'p4': 'Whether to impress, communicate, decorate or simply have fun, different letters are an art form accessible to all. Experiment, test, fail, succeed. What matters is finding what works for you and using it to make your texts unique.',
+          'cta-title': 'Ready to Start Your Journey?',
+          'cta-text': 'Try our generator now and discover hundreds of unique styles!',
+          'cta-button': 'Create Now',
+          'share-title': 'Liked the guide? Share it!'
+        },
+        es: {
+          'back': 'Volver al Blog',
+          'category': 'GUÍA COMPLETA',
+          'title': 'Cómo Escribir con Letras Diferentes: Todo lo Que Necesitas Saber',
+          'date': '19 de Febrero, 2026',
+          'readtime': '12 min de lectura',
+          'multilang': 'Disponible en 3 idiomas',
+          'h2-1': '¿Cómo escribir con letras diferentes?',
+          'intro': 'Esta es una de esas preguntas que todos hacen en algún momento. Ya sea para darle ese toque especial a tus stories de Instagram o esmerarte en ese trabajo escolar, siempre queremos saber cómo escapar del patrón. Y mira, es más simple de lo que parece.',
+          'quick-answer-title': 'Respuesta Rápida',
+          'quick-answer': 'Hay varias formas de escribir con letras diferentes: usando generadores online (más fácil), apps de móvil (más práctico), atajos de teclado (más técnico), o desarrollando una caligrafía única (más artístico). ¡Cada método tiene sus ventajas!',
+          'h2-2': '7 Métodos Para Escribir con Letras Diferentes',
+          'p1': 'Exploremos todas las posibilidades, de lo más simple a lo más avanzado:',
+          'method1-title': 'Generadores Online',
+          'method1-text': 'Escribe tu texto, elige el estilo, copia y pega. Gratis, rápido y con docenas de opciones. Ideal para redes sociales.',
+          'method2-title': 'Apps de Fuentes',
+          'method2-text': 'Descarga apps especializadas en el móvil. Funcionan sin conexión y guardan tus estilos favoritos. Perfecto para uso diario.',
+          'method3-title': 'Teclados Alternativos',
+          'method3-text': 'Gboard, SwiftKey y otros teclados tienen símbolos especiales integrados. Acceso rápido sin cambiar de app.',
+          'method4-title': 'Atajos de Windows',
+          'method4-text': 'Alt + códigos numéricos revelan símbolos ocultos. Método técnico pero poderoso para PC.',
+          'method5-title': 'Mapa de Caracteres',
+          'method5-text': 'Herramienta nativa de Windows con miles de símbolos. Acceso visual a todo el Unicode.',
+          'method6-title': 'Caligrafía Manual',
+          'method6-text': 'Desarrolla tu propia letra única a través de práctica consciente. La forma más personal y artística.',
+          'method7-title': 'Software Gráfico',
+          'method7-text': 'Programas como Photoshop, Illustrator o Canva ofrecen miles de fuentes profesionales.',
+          'h2-3': 'Dónde y Cómo Usar Letras Diferentes',
+          'h3-1': 'Para Redes Sociales',
+          'li1': '<strong>Instagram:</strong> Bio, stories, pies de foto y comentarios. Las letras diferentes llaman la atención y aumentan el engagement.',
+          'li2': '<strong>TikTok:</strong> Nombre de perfil y descripciones de vídeos. Destácate en la página "Para Ti".',
+          'li3': '<strong>WhatsApp:</strong> Nombre de perfil y estado. Renueva tu presencia para los contactos.',
+          'li4': '<strong>Twitter/X:</strong> Nombre de visualización y tweets. Pero cuidado: no uses en @username.',
+          'h3-2': 'Para Trabajo y Escuela',
+          'li5': '<strong>Portadas de Trabajo:</strong> Títulos elegantes que impresionan a profesores.',
+          'li6': '<strong>Presentaciones:</strong> Diapositivas con tipografía única son más memorables.',
+          'li7': '<strong>Invitaciones y Tarjetas:</strong> Los eventos se vuelven más especiales con letras esmerad as.',
+          'li8': '<strong>Firmas Digitales:</strong> Emails y documentos con toque personal.',
+          'h3-3': 'Para Juegos',
+          'li9': '<strong>Free Fire:</strong> Nicks únicos que nadie olvida.',
+          'li10': '<strong>League of Legends:</strong> Destácate en la pantalla de carga.',
+          'li11': '<strong>Discord:</strong> Nombre y estado que reflejan tu personalidad gamer.',
+          'li12': '<strong>Roblox:</strong> Bio creativa que atrae amigos.',
+          'h2-4': 'Consejos de Oro Para Usar Letras Diferentes',
+          'do-title': 'HACER:',
+          'do1': 'Prueba en diferentes dispositivos antes de publicar',
+          'do2': 'Mantén la legibilidad - si nadie puede leer, no sirve',
+          'do3': 'Usa con moderación - menos es más',
+          'do4': 'Combina el estilo con tu personalidad y mensaje',
+          'do5': 'Guarda tus estilos favoritos para reutilizar',
+          'dont-title': 'NO HACER:',
+          'dont1': 'Mezclar demasiados estilos diferentes en el mismo texto',
+          'dont2': 'Usar letras especiales en @username (no funcionará)',
+          'dont3': 'Exagerar en símbolos decorativos - puede parecer spam',
+          'dont4': 'Olvidar verificar si todos los caracteres aparecen',
+          'dont5': 'Usar estilos ilegibles en contextos profesionales',
+          'h2-5': 'Elige el Estilo Que Combina Contigo',
+          'p2': 'Diferentes estilos transmiten diferentes mensajes:',
+          'li13': '<strong>Cursivas/Scripts:</strong> Elegancia, sofisticación, romance. Ideal para perfiles artísticos y femeninos.',
+          'li14': '<strong>Negrita/Sans Bold:</strong> Fuerza, confianza, impacto. Perfecto para perfiles profesionales y de fitness.',
+          'li15': '<strong>Góticas/Fraktur:</strong> Misterio, alternativo, medieval. Popular entre gamers y fans de rock/metal.',
+          'li16': '<strong>Círculos/Burbujas:</strong> Tierno, amigable, joven. Genial para perfiles relajados y creativos.',
+          'li17': '<strong>Monospace/Code:</strong> Técnico, geek, programador. Ideal para perfiles de tecnología.',
+          'li18': '<strong>Símbolos/Decorativas:</strong> Único, creativo, llamativo. Usa con moderación para no cansar.',
+          'h2-6': 'Conclusión: Sé Tú en Cada Letrita',
+          'conclusion': 'Al final, las letras son mucho más que señales en el papel o la pantalla. Cuentan historias, revelan personalidad, embellecen mensajes. Y poder jugar con ellas, dejar cada texto con nuestra personalidad, es una libertad que tenemos y muchas veces ni siquiera nos damos cuenta. Entonces, la próxima vez que escribas algo, ya sea en un post o en papel, recuerda: puedes ser tú mismo en cada letrita.',
+          'p3': 'La belleza está en la diversidad. No existe una forma "correcta" de escribir - existe tu forma. Y con las herramientas correctas, puedes expresar esto de infinitas formas.',
+          'p4': 'Ya sea para impresionar, comunicar, decorar o simplemente divertirte, las letras diferentes son una forma de arte accesible para todos. Experimenta, prueba, falla, acierta. Lo importante es encontrar lo que funciona para ti y usarlo para hacer tus textos únicos.',
+          'cta-title': '¿Listo Para Comenzar Tu Viaje?',
+          'cta-text': '¡Prueba ahora nuestro generador y descubre cientos de estilos únicos!',
+          'cta-button': 'Crear Ahora',
+          'share-title': '¿Te gustó la guía? ¡Compártela!'
+        }
+      };
+
+      const languageFlags = {
+        pt: '🇧🇷',
+        en: '🇺🇸',
+        es: '🇪🇸'
+      };
+
+      const languageCodes = {
+        pt: 'PT',
+        en: 'EN',
+        es: 'ES'
+      };
+
+      let currentLanguage = localStorage.getItem('articleLanguage') || 'pt';
+
+      function changeLanguage(lang) {
+        currentLanguage = lang;
+        localStorage.setItem('articleLanguage', lang);
+        
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es-ES' : 'en-US';
+        document.body.classList.add('lang-transition');
+
+        // Update all text elements
+        document.querySelectorAll('[data-i18n]').forEach(element => {
+          const key = element.getAttribute('data-i18n');
+          if (translations[lang][key]) {
+            // Use innerHTML for elements that may contain HTML
+            if (key.startsWith('li') || key.startsWith('do') || key.startsWith('dont') || 
+                key.startsWith('method') || key.startsWith('quick-') || 
+                key.startsWith('conclusion')) {
+              element.innerHTML = translations[lang][key];
+            } else {
+              element.textContent = translations[lang][key];
+            }
+          }
+        });
+
+        document.getElementById('currentFlag').textContent = languageFlags[lang];
+        document.getElementById('currentLang').textContent = languageCodes[lang];
+
+        document.querySelectorAll('.lang-option').forEach(option => {
+          option.classList.remove('active');
+          if (option.getAttribute('data-lang') === lang) {
+            option.classList.add('active');
+          }
+        });
+
+        setTimeout(() => {
+          document.body.classList.remove('lang-transition');
+        }, 300);
+
+        document.getElementById('languageSelector').classList.remove('active');
+      }
+
+      // Initialize language
+      changeLanguage(currentLanguage);
+
+      // Language selector events
+      document.getElementById('langBtn').addEventListener('click', function(e) {
+        e.stopPropagation();
+        document.getElementById('languageSelector').classList.toggle('active');
+      });
+
+      document.querySelectorAll('.lang-option').forEach(option => {
+        option.addEventListener('click', function() {
+          const lang = this.getAttribute('data-lang');
+          changeLanguage(lang);
+        });
+      });
+
+      document.addEventListener('click', function(e) {
+        const selector = document.getElementById('languageSelector');
+        if (!selector.contains(e.target)) {
+          selector.classList.remove('active');
+        }
+      });
+
+      // Theme toggle
+      let isDark = false;
+      const themeToggle = document.getElementById('themeToggle');
+      
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+        
+        const icon = this.querySelector('i');
+        const text = this.querySelector('span');
+        
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+          text.textContent = 'Light';
+        } else {
+          icon.className = 'fas fa-moon';
+          text.textContent = 'Dark';
+        }
+      });
+
+      // Back to top
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    })();
+  </script>
+</body>
+</html>

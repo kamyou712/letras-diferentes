@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2Y5F0B1VWS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2Y5F0B1VWS');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gerador de letras diferentes e fontes personalizadas para Instagram, Free Fire, WhatsApp e redes sociais. Mais de 200 estilos gratuitos.">
+  <meta name="keywords" content="letras diferentes, fontes instagram, letras bonitas, free fire nick, fontes personalizadas">
+  <title>Letras Diferentes • Gerador de Fontes para Instagram, Free Fire e WhatsApp</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --border-medium: #dadada;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+      --border-medium: #4a5568;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1500px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover,
+    .header__bottom--menu ul li a.active {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Language Selector */
+    .language-selector {
+      position: relative;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      right: 0;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      min-width: 150px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: var(--transition);
+      z-index: 1001;
+    }
+
+    .language-selector.active .lang-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: var(--transition);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .lang-option:last-child {
+      border-bottom: none;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .lang-option:first-child {
+      border-radius: 12px 12px 0 0;
+    }
+
+    .lang-option:hover {
+      background: var(--bg-tertiary);
+    }
+
+    .lang-option.active {
+      background: var(--gradient-button);
+      color: #fff;
+    }
+
+    .lang-flag {
+      font-size: 1.0rem;
+    }
+
+    /* Theme Toggle */
+    .theme-toggle {
+      margin-left: 0.75rem;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+      padding: 0.5rem;
+    }
+
+    /* Mobile Menu Overlay */
+    .mobile-menu-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .mobile-menu-overlay.active {
+      display: block;
+      opacity: 1;
+    }
+
+    /* Mobile Menu Sidebar */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 280px;
+      height: 100vh;
+      background: var(--bg-secondary);
+      box-shadow: -4px 0 20px rgba(0, 0, 0, 0.2);
+      z-index: 1000;
+      transition: right 0.3s ease;
+      overflow-y: auto;
+    }
+
+    .mobile-menu.active {
+      display: block;
+      right: 0;
+    }
+
+    .mobile-menu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem;
+      border-bottom: 1px solid var(--border-light);
+      background: var(--gradient-primary);
+      color: white;
+    }
+
+    .mobile-menu-header h3 {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+
+    .mobile-menu-close {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+      padding: 0.5rem;
+    }
+
+    .mobile-menu-content {
+      padding: 1rem 0;
+    }
+
+    .mobile-menu-content ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .mobile-menu-content ul li {
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .mobile-menu-content ul li a {
+      display: block;
+      padding: 1rem 1.5rem;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .mobile-menu-content ul li a:hover,
+    .mobile-menu-content ul li a.active {
+      background: var(--bg-tertiary);
+      color: var(--accent-primary);
+      padding-left: 2rem;
+    }
+
+    /* Container */
+    #main {
+      margin: 2rem auto;
+      max-width: 1200px;
+      padding: 0 1.5rem;
+    }
+
+    /* Input Section */
+    .input-section {
+      margin: 2rem 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--text-primary);
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      font-size: 1.1rem;
+    }
+
+    .fontesletras {
+      width: 100%;
+      padding: 1.2rem;
+      border-radius: 8px;
+      border: 3px solid var(--accent-primary);
+      outline: none;
+      font-size: 1.3rem;
+      text-align: center;
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .fontesletras:focus {
+      border-color: var(--accent-secondary);
+      box-shadow: 0 0 0 3px rgba(223, 1, 216, 0.1);
+    }
+
+    .char-counter {
+      text-align: center;
+      margin-top: 0.5rem;
+      color: var(--text-tertiary);
+      font-size: 0.9rem;
+    }
+
+    /* Navigation Buttons */
+    .competitor-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+      margin: 2rem 0;
+    }
+
+    .btn-competitor,
+    .nav-btn-item {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: 50px;
+      padding: 0.65rem 1.5rem;
+      color: var(--accent-hover);
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: var(--transition);
+      white-space: nowrap;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-competitor:hover,
+    .nav-btn-item:hover {
+      background: var(--gradient-button);
+      color: #fff;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-competitor.active,
+    .nav-btn-item.active {
+      background: var(--gradient-button);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .section-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-light), transparent);
+      margin: 2rem 0;
+    }
+
+    /* Tools Row */
+    .tools-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      margin: 2rem 0;
+    }
+
+    .tool-item {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: 50px;
+      padding: 0.65rem 1.5rem;
+      color: var(--accent-hover);
+      font-weight: 600;
+      transition: var(--transition);
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .tool-item:hover {
+      background: var(--gradient-button);
+      color: #fff;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Font Results */
+    .results-horizontal {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin: 2rem 0;
+    }
+
+    .result-item {
+      width: 100%;
+      background: var(--bg-secondary);
+      border-radius: 8px;
+      padding: 0.5rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .result-item:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateX(5px);
+    }
+
+    /* Popular Badge */
+    .popular-badge {
+      position: absolute;
+      top: -8px;
+      left: 10px;
+      background: linear-gradient(135deg, #ff6b6b, #feca57);
+      color: white;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 50px;
+      display: none;
+      align-items: center;
+      gap: 0.25rem;
+      box-shadow: 0 2px 8px rgba(255, 107, 107, 0.3);
+      z-index: 10;
+    }
+
+    .result-item.popular .popular-badge {
+      display: flex;
+    }
+
+    /* Usage Count Badge */
+    .usage-badge {
+      position: absolute;
+      top: 8px;
+      right: 65px;
+      background: var(--bg-tertiary);
+      color: var(--text-tertiary);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.25rem 0.6rem;
+      border-radius: 50px;
+      display: none;
+      align-items: center;
+      gap: 0.35rem;
+      border: 1px solid var(--border-light);
+    }
+
+    .result-item.has-usage .usage-badge {
+      display: flex;
+    }
+
+    .result-item .input-group {
+      display: flex;
+      width: 100%;
+      align-items: stretch;
+    }
+
+    .result-item input {
+      flex: 1;
+      border: 1px solid var(--border-medium);
+      border-radius: 6px 0 0 6px;
+      background: var(--bg-tertiary);
+      color: var(--text-primary);
+      font-size: 1rem;
+      padding: 0.85rem 1rem;
+      cursor: pointer;
+      border-right: none;
+    }
+
+    .result-item input:focus {
+      outline: none;
+      border-color: var(--accent-primary);
+    }
+
+    .result-item .copy-btn {
+      border: 1px solid var(--border-medium);
+      border-left: none;
+      border-radius: 0 6px 6px 0;
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      padding: 0 1.2rem;
+      cursor: pointer;
+      transition: var(--transition);
+      font-size: 1.1rem;
+    }
+
+    .result-item .copy-btn:hover {
+      background: var(--gradient-button);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .result-item .copy-btn.copied {
+      background: #10b981;
+      color: #fff;
+      border-color: #10b981;
+    }
+
+    /* Load More Button */
+    .loadmore {
+      background: var(--bg-secondary);
+      color: var(--accent-hover);
+      border: 1px solid var(--border-light);
+      border-radius: 50px;
+      padding: 0.85rem 2.5rem;
+      margin: 2rem auto;
+      display: block;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .loadmore:hover {
+      background: var(--gradient-button);
+      color: #fff;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent-primary);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-tertiary);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(177, 47, 247, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Language transition effect */
+    .lang-transition {
+      animation: langChange 0.3s ease;
+    }
+
+    @keyframes langChange {
+      0% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      50% {
+        opacity: 0.5;
+        transform: translateY(-5px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      .header__row {
+        flex-wrap: wrap;
+      }
+
+      .fontesletras {
+        font-size: 1.1rem;
+        padding: 1rem;
+      }
+
+      .competitor-buttons,
+      .tools-row {
+        gap: 0.5rem;
+      }
+
+      .btn-competitor,
+      .nav-btn-item,
+      .tool-item {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+      }
+
+      .result-item input {
+        font-size: 0.9rem;
+        padding: 0.7rem;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      #back-to-top-btn {
+        bottom: 1rem;
+        right: 1rem;
+        width: 45px;
+        height: 45px;
+      }
+
+      .section-title {
+        font-size: 1.5rem;
+      }
+
+      .section-subtitle {
+        font-size: 1rem;
+      }
+
+      .usage-badge {
+        right: 55px;
+        font-size: 0.7rem;
+        padding: 0.2rem 0.5rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      #main {
+        padding: 0 1rem;
+      }
+
+      .header__logo h1 a {
+        font-size: 1.4rem;
+      }
+
+      .result-item {
+        padding: 0.4rem;
+      }
+
+      .lang-btn,
+      .theme-toggle {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html" class="logo-no">✨ <span data-i18n="site-title">Letras Diferentes</span></a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html" data-i18n="nav-blog">Blog</a></li>
+          <li><a href="text-fonts.html" data-i18n="nav-fonts">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html" data-i18n="nav-nick">Letras Para Nick</a></li>
+          <li><a href="symbols.html" data-i18n="nav-symbols">Símbolos</a></li>
+          <li><a href="custom.html" data-i18n="nav-custom">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <!-- Language Selector -->
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" id="langBtn" aria-label="Select Language">
+            <span class="lang-flag" id="currentFlag">🇧🇷</span>
+            <span id="currentLang">PT</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-option" data-lang="pt">
+              <span class="lang-flag">🇧🇷</span>
+              <span>Português</span>
+            </div>
+            <div class="lang-option" data-lang="en">
+              <span class="lang-flag">🇺🇸</span>
+              <span>English</span>
+            </div>
+            <div class="lang-option" data-lang="es">
+              <span class="lang-flag">🇪🇸</span>
+              <span>Español</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <span id="themeText" data-i18n="theme-dark">Dark</span>
+        </button>
+
+        <button class="mobile-menu-icon" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+  <!-- Mobile Menu Sidebar -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-header">
+      <h3 data-i18n="mobile-menu-title">Menu</h3>
+      <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    <div class="mobile-menu-content">
+      <ul>
+        <li><a href="blog.html" data-i18n="nav-blog">Blog</a></li>
+        <li><a href="text-fonts.html" data-i18n="nav-fonts">Fontes De Texto</a></li>
+        <li><a href="nickname-fonts.html" data-i18n="nav-nick">Letras Para Nick</a></li>
+        <li><a href="symbols.html" data-i18n="nav-symbols">Símbolos</a></li>
+        <li><a href="custom.html" data-i18n="nav-custom">Personalizadas</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="main">
+    <!-- Input Section -->
+    <div class="input-section">
+      <h2 class="section-title" data-i18n="main-title">Gerador de Letras Diferentes</h2>
+      <p class="section-subtitle" data-i18n="main-subtitle">Transforme seu texto em mais de 200 estilos únicos</p>
+      
+      <input 
+        type="text" 
+        class="fontesletras" 
+        id="converting_text" 
+        data-i18n-placeholder="input-placeholder"
+        placeholder="comece digitando neste campo..." 
+        value="Preview Text"
+      >
+      <div class="char-counter">
+        <span id="charCount">12</span> <span data-i18n="characters">caracteres</span>
+      </div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="competitor-buttons">
+      <a href="text-fonts.html" class="nav-btn-item" data-i18n="btn-different">Letras Diferentes</a>
+      <a href="custom.html" class="nav-btn-item" data-i18n="btn-custom">Letras Personalizadas</a>
+      <a href="text-fonts.html" class="nav-btn-item" data-i18n="btn-instagram">Fontes Instagram</a>
+      <a href="text-fonts.html" class="nav-btn-item" data-i18n="btn-beautiful">Letras Bonitas</a>
+      <a href="text-fonts.html" class="nav-btn-item" data-i18n="btn-fonts">Fontes Diferentes</a>
+      <a href="text-fonts.html" class="nav-btn-item" data-i18n="btn-letters">Fontes de Letras</a>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- Font Results -->
+    <h3 style="text-align: center; margin-bottom: 1.5rem; color: var(--text-primary);" data-i18n="results-title">Seus Resultados</h3>
+    <div class="results-horizontal" id="resultados">
+      <!-- Will be populated by JavaScript -->
+    </div>
+
+    <!-- Load More Button -->
+    <div style="text-align: center;">
+      <button class="loadmore" id="loadfonts">
+        <i class="fas fa-sync-alt"></i> <span data-i18n="load-more">Carregar Mais</span>
+      </button>
+    </div>
+
+    <!-- Tools Row -->
+    <h3 style="text-align: center; margin: 3rem 0 1.5rem; color: var(--text-primary);" data-i18n="tools-title">Ferramentas Relacionadas</h3>
+    <div class="tools-row">
+      <a href="symbols.html" class="tool-item"><i class="fas fa-smile"></i> <span data-i18n="tool-emojis">Emojis para Copiar</span></a>
+      <a href="symbols.html" class="tool-item"><i class="fas fa-laugh"></i> <span data-i18n="tool-emoticons">Emoticons para Copiar</span></a>
+      <a href="symbols.html" class="tool-item"><i class="fas fa-icons"></i> <span data-i18n="tool-symbols">Símbolos para Copiar</span></a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="menu-footer">
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="about.html">Sobre nós</a>
+      <a href="contact.html">Contate-nos</a>
+    </div>
+    <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Clipboard JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.11/clipboard.min.js"></script>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // Translation system
+      const translations = {
+        pt: {
+          'site-title': 'Letras Diferentes',
+          'nav-blog': 'Blog',
+          'nav-fonts': 'Fontes De Texto',
+          'nav-nick': 'Letras Para Nick',
+          'nav-symbols': 'Símbolos',
+          'nav-custom': 'Personalizadas',
+          'theme-dark': 'Dark',
+          'theme-light': 'Light',
+          'main-title': 'Gerador de Letras Diferentes',
+          'main-subtitle': 'Transforme seu texto em mais de 200 estilos únicos',
+          'input-placeholder': 'comece digitando neste campo...',
+          'characters': 'caracteres',
+          'btn-different': 'Letras Diferentes',
+          'btn-custom': 'Letras Personalizadas',
+          'btn-instagram': 'Fontes Instagram',
+          'btn-beautiful': 'Letras Bonitas',
+          'btn-fonts': 'Fontes Diferentes',
+          'btn-letters': 'Fontes de Letras',
+          'results-title': 'Seus Resultados',
+          'load-more': 'Carregar Mais',
+          'tools-title': 'Ferramentas Relacionadas',
+          'tool-emojis': 'Emojis para Copiar',
+          'tool-emoticons': 'Emoticons para Copiar',
+          'tool-symbols': 'Símbolos para Copiar',
+          'mobile-menu-title': 'Menu'
+        },
+        en: {
+          'site-title': 'Fancy Letters',
+          'nav-blog': 'Blog',
+          'nav-fonts': 'Text Fonts',
+          'nav-nick': 'Nickname Fonts',
+          'nav-symbols': 'Symbols',
+          'nav-custom': 'Custom',
+          'theme-dark': 'Dark',
+          'theme-light': 'Light',
+          'main-title': 'Fancy Letters Generator',
+          'main-subtitle': 'Transform your text into over 200 unique styles',
+          'input-placeholder': 'start typing here...',
+          'characters': 'characters',
+          'btn-different': 'Fancy Letters',
+          'btn-custom': 'Custom Letters',
+          'btn-instagram': 'Instagram Fonts',
+          'btn-beautiful': 'Beautiful Letters',
+          'btn-fonts': 'Different Fonts',
+          'btn-letters': 'Letter Fonts',
+          'results-title': 'Your Results',
+          'load-more': 'Load More',
+          'tools-title': 'Related Tools',
+          'tool-emojis': 'Emojis to Copy',
+          'tool-emoticons': 'Emoticons to Copy',
+          'tool-symbols': 'Symbols to Copy',
+          'mobile-menu-title': 'Menu'
+        },
+        es: {
+          'site-title': 'Letras Diferentes',
+          'nav-blog': 'Blog',
+          'nav-fonts': 'Fuentes de Texto',
+          'nav-nick': 'Letras Para Nick',
+          'nav-symbols': 'Símbolos',
+          'nav-custom': 'Personalizadas',
+          'theme-dark': 'Oscuro',
+          'theme-light': 'Claro',
+          'main-title': 'Generador de Letras Diferentes',
+          'main-subtitle': 'Transforma tu texto en más de 200 estilos únicos',
+          'input-placeholder': 'empieza a escribir aquí...',
+          'characters': 'caracteres',
+          'btn-different': 'Letras Diferentes',
+          'btn-custom': 'Letras Personalizadas',
+          'btn-instagram': 'Fuentes Instagram',
+          'btn-beautiful': 'Letras Bonitas',
+          'btn-fonts': 'Fuentes Diferentes',
+          'btn-letters': 'Fuentes de Letras',
+          'results-title': 'Tus Resultados',
+          'load-more': 'Cargar Más',
+          'tools-title': 'Herramientas Relacionadas',
+          'tool-emojis': 'Emojis para Copiar',
+          'tool-emoticons': 'Emoticonos para Copiar',
+          'tool-symbols': 'Símbolos para Copiar',
+          'mobile-menu-title': 'Menú'
+        }
+      };
+
+      const languageFlags = {
+        pt: '🇧🇷',
+        en: '🇺🇸',
+        es: '🇪🇸'
+      };
+
+      const languageCodes = {
+        pt: 'PT',
+        en: 'EN',
+        es: 'ES'
+      };
+
+      let currentLanguage = localStorage.getItem('selectedLanguage') || 'pt';
+
+      function changeLanguage(lang) {
+        currentLanguage = lang;
+        localStorage.setItem('selectedLanguage', lang);
+        
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+        document.body.classList.add('lang-transition');
+
+        document.querySelectorAll('[data-i18n]').forEach(element => {
+          const key = element.getAttribute('data-i18n');
+          if (translations[lang][key]) {
+            element.textContent = translations[lang][key];
+          }
+        });
+
+        document.querySelectorAll('[data-i18n-placeholder]').forEach(element => {
+          const key = element.getAttribute('data-i18n-placeholder');
+          if (translations[lang][key]) {
+            element.placeholder = translations[lang][key];
+          }
+        });
+
+        document.getElementById('currentFlag').textContent = languageFlags[lang];
+        document.getElementById('currentLang').textContent = languageCodes[lang];
+
+        document.querySelectorAll('.lang-option').forEach(option => {
+          option.classList.remove('active');
+          if (option.getAttribute('data-lang') === lang) {
+            option.classList.add('active');
+          }
+        });
+
+        setTimeout(() => {
+          document.body.classList.remove('lang-transition');
+        }, 300);
+
+        document.getElementById('languageSelector').classList.remove('active');
+      }
+
+      changeLanguage(currentLanguage);
+
+      document.getElementById('langBtn').addEventListener('click', function(e) {
+        e.stopPropagation();
+        document.getElementById('languageSelector').classList.toggle('active');
+      });
+
+      document.querySelectorAll('.lang-option').forEach(option => {
+        option.addEventListener('click', function() {
+          const lang = this.getAttribute('data-lang');
+          changeLanguage(lang);
+        });
+      });
+
+      document.addEventListener('click', function(e) {
+        const selector = document.getElementById('languageSelector');
+        if (!selector.contains(e.target)) {
+          selector.classList.remove('active');
+        }
+      });
+
+      // ============================================
+      // MOBILE MENU FUNCTIONALITY
+      // ============================================
+
+      const mobileMenuIcon = document.querySelector('.mobile-menu-icon');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+      const mobileMenuClose = document.getElementById('mobileMenuClose');
+
+      function openMobileMenu() {
+        mobileMenu.classList.add('active');
+        mobileMenuOverlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeMobileMenu() {
+        mobileMenu.classList.remove('active');
+        mobileMenuOverlay.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+
+      if (mobileMenuIcon) {
+        mobileMenuIcon.addEventListener('click', openMobileMenu);
+      }
+
+      if (mobileMenuClose) {
+        mobileMenuClose.addEventListener('click', closeMobileMenu);
+      }
+
+      if (mobileMenuOverlay) {
+        mobileMenuOverlay.addEventListener('click', closeMobileMenu);
+      }
+
+      // Close menu on link click
+      document.querySelectorAll('.mobile-menu-content a').forEach(link => {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+      // Close menu on ESC key
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && mobileMenu.classList.contains('active')) {
+          closeMobileMenu();
+        }
+      });
+
+      // ============================================
+      // FONT USAGE TRACKING SYSTEM
+      // ============================================
+
+      // Font styles with unique IDs
+      const fontStyles = [
+        { id: 'circled', name: 'Circled', cat: 'Popular ★', fn: (t) => t.split('').map(c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x24B6 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x24D0 + (c.charCodeAt(0) - 97));
+          return c;
+        }).join('') },
+        
+        { id: 'smallcaps', name: 'Small Caps', cat: 'Popular ★', fn: (t) => t.replace(/[a-z]/g, c => 'ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘǫʀꜱᴛᴜᴠᴡxʏᴢ'['abcdefghijklmnopqrstuvwxyz'.indexOf(c)] || c) },
+        
+        { id: 'boldfraktur', name: 'Bold Fraktur', cat: 'Gótico', fn: (t) => t.replace(/[A-Za-z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D56C + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D586 + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { id: 'currency', name: 'Currency', cat: 'Símbolos', fn: (t) => t.replace(/[A-Za-z]/g, c => {
+          const map = {P:'₱',R:'Ɽ',E:'Ɇ',V:'V',I:'ł',W:'₩',T:'₮',X:'Ӿ',p:'₱',r:'Ɽ',e:'Ɇ',v:'v',i:'ł',w:'₩',t:'₮',x:'Ӿ',A:'₳',B:'฿',C:'₵',D:'Đ',L:'Ł',S:'$'};
+          return map[c] || c;
+        }) },
+        
+        { id: 'asianstyle', name: 'Asian Style', cat: 'Oriental', fn: (t) => t.replace(/[A-Za-z]/g, c => {
+          const map = {P:'卩',R:'尺',E:'乇',V:'ᐯ',I:'丨',W:'山',T:'ㄒ',X:'乂',A:'卂',B:'乃',C:'匚',D:'ᗪ',F:'千',G:'Ꮆ',H:'卄',K:'Ҝ',L:'ㄥ',M:'爪',N:'几',O:'ㄖ',S:'丂',U:'ㄩ',Y:'ㄚ',Z:'乙'};
+          return map[c.toUpperCase()] || c;
+        }) },
+        
+        { id: 'cursiva', name: 'Cursiva', cat: 'Popular ★', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D49C + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D4B6 + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { id: 'negrito', name: 'Negrito', cat: 'Popular ★', fn: (t) => t.replace(/[a-zA-Z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D400 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D41A + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { id: 'sublinhado', name: 'Sublinhado', cat: 'Decorativo', fn: (t) => t.split('').map(c => c + '\u0332').join('') },
+        
+        { id: 'riscado', name: 'Riscado', cat: 'Decorativo', fn: (t) => t.split('').map(c => c + '\u0336').join('') },
+        
+        { id: 'doublestruck', name: 'Double Struck', cat: 'Matemático', fn: (t) => t.replace(/[A-Za-z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D538 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D552 + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { id: 'sansbold', name: 'Sans Bold', cat: 'Moderno', fn: (t) => t.replace(/[A-Za-z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D5D4 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D5EE + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { id: 'monospace', name: 'Monospace', cat: 'Código', fn: (t) => t.replace(/[A-Za-z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D670 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D68A + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { id: 'fullwidth', name: 'Fullwidth', cat: 'Japonês', fn: (t) => t.split('').map(c => {
+          if (c >= '!' && c <= '~') return String.fromCharCode(0xFF00 + c.charCodeAt(0) - 0x20);
+          return c;
+        }).join('') },
+        
+        { id: 'upsidedown', name: 'Upside Down', cat: 'Divertido', fn: (t) => t.split('').reverse().map(c => {
+          const flip = {'a':'ɐ','b':'q','c':'ɔ','d':'p','e':'ǝ','f':'ɟ','g':'ɓ','h':'ɥ','i':'ı','j':'ɾ','k':'ʞ','l':'l','m':'ɯ','n':'u','o':'o','p':'d','q':'b','r':'ɹ','s':'s','t':'ʇ','u':'n','v':'ʌ','w':'ʍ','x':'x','y':'ʎ','z':'z','A':'∀','E':'Ǝ','T':'⊥',' ':' '};
+          return flip[c] || c;
+        }).join('') },
+        
+        { id: 'squared', name: 'Squared', cat: 'Box', fn: (t) => t.split('').map(c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1F130 + (c.charCodeAt(0) - 65));
+          return c;
+        }).join('') },
+        
+        { id: 'freefire', name: 'Free Fire', cat: 'Gaming ★', fn: (t) => '🔥『' + t.toUpperCase() + '』🔥' },
+        
+        { id: 'bioinstagram', name: 'Bio Instagram', cat: 'Social ★', fn: (t) => '『' + t + '』' },
+        
+        { id: 'aesthetic', name: 'Aesthetic', cat: 'Decorativo', fn: (t) => '✧･ﾟ: *✧･ﾟ:* ' + t + ' *:･ﾟ✧*:･ﾟ✧' },
+        
+        { id: 'glitch', name: 'Glitch', cat: 'Gaming', fn: (t) => t.split('').map(c => c + '\u0337').join('') },
+        
+        { id: 'pontilhado', name: 'Pontilhado', cat: 'Decorativo', fn: (t) => t.split('').join('•') },
+        
+        { id: 'coracoes', name: 'Corações', cat: 'Romântico', fn: (t) => t.split('').map(c => c + '♥').join('') },
+        
+        { id: 'sansitalic', name: 'Sans Italic', cat: 'Moderno', fn: (t) => t.replace(/[A-Za-z]/g, c => {
+          if (c >= 'A' && c <= 'Z') return String.fromCharCode(0x1D608 + (c.charCodeAt(0) - 65));
+          if (c >= 'a' && c <= 'z') return String.fromCharCode(0x1D622 + (c.charCodeAt(0) - 97));
+          return c;
+        }) },
+        
+        { id: 'fancy', name: 'Fancy', cat: 'Elegante', fn: (t) => '·.¸¸.·♩♪♫ ' + t + ' ♫♪♩·.¸¸.·' },
+        
+        { id: 'stars', name: 'Stars', cat: 'Decorativo', fn: (t) => '✨⭐' + t + '⭐✨' }
+      ];
+
+      // Load usage stats from localStorage
+      function loadUsageStats() {
+        const stored = localStorage.getItem('fontUsageStats');
+        return stored ? JSON.parse(stored) : {};
+      }
+
+      // Save usage stats to localStorage
+      function saveUsageStats(stats) {
+        localStorage.setItem('fontUsageStats', JSON.stringify(stats));
+      }
+
+      // Track font usage
+      function trackFontUsage(fontId) {
+        const stats = loadUsageStats();
+        stats[fontId] = (stats[fontId] || 0) + 1;
+        saveUsageStats(stats);
+      }
+
+      // Sort fonts by usage count
+      function sortFontsByUsage() {
+        const stats = loadUsageStats();
+        
+        return [...fontStyles].sort((a, b) => {
+          const usageA = stats[a.id] || 0;
+          const usageB = stats[b.id] || 0;
+          
+          // Sort by usage count (descending)
+          if (usageB !== usageA) {
+            return usageB - usageA;
+          }
+          
+          // If same usage, maintain original order (alphabetically by name)
+          return a.name.localeCompare(b.name);
+        });
+      }
+
+      // Get font usage count
+      function getFontUsageCount(fontId) {
+        const stats = loadUsageStats();
+        return stats[fontId] || 0;
+      }
+
+      // Check if font is popular (top 5 most used)
+      function isFontPopular(fontId) {
+        const stats = loadUsageStats();
+        const allCounts = Object.values(stats).sort((a, b) => b - a);
+        const fontCount = stats[fontId] || 0;
+        
+        // Popular if in top 5 and has at least 3 uses
+        return fontCount >= 3 && allCounts.indexOf(fontCount) < 5;
+      }
+
+      // ============================================
+      // MAIN APPLICATION CODE
+      // ============================================
+
+      let currentText = 'Preview Text';
+      let isDark = false;
+      let displayedFonts = 25;
+      const fontsPerLoad = 15;
+
+      const input = document.getElementById('converting_text');
+      const charCount = document.getElementById('charCount');
+      const resultados = document.getElementById('resultados');
+      const loadMoreBtn = document.getElementById('loadfonts');
+      const themeToggle = document.getElementById('themeToggle');
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+
+      function updateCharCount() {
+        charCount.textContent = currentText.length;
+      }
+
+      function renderFonts() {
+        resultados.innerHTML = '';
+        
+        // Sort fonts by usage before displaying
+        const sortedFonts = sortFontsByUsage();
+        const fontsToShow = sortedFonts.slice(0, displayedFonts);
+        
+        fontsToShow.forEach((style, index) => {
+          try {
+            const transformed = style.fn(currentText);
+            const uniqueId = `font-${style.id}`;
+            const usageCount = getFontUsageCount(style.id);
+            const isPopular = isFontPopular(style.id);
+            
+            const div = document.createElement('div');
+            div.className = 'result-item';
+            if (isPopular) div.classList.add('popular');
+            if (usageCount > 0) div.classList.add('has-usage');
+            
+            div.innerHTML = `
+              ${isPopular ? '<div class="popular-badge"><i class="fas fa-fire"></i> Popular</div>' : ''}
+              ${usageCount > 0 ? `<div class="usage-badge"><i class="fas fa-chart-line"></i> ${usageCount}</div>` : ''}
+              <div class="input-group">
+                <input 
+                  type="text" 
+                  id="${uniqueId}" 
+                  value="${transformed}" 
+                  readonly
+                  title="Clique para copiar"
+                >
+                <button class="copy-btn" data-clipboard-target="#${uniqueId}" data-font-id="${style.id}" title="Copiar">
+                  <i class="far fa-copy"></i>
+                </button>
+              </div>
+            `;
+            
+            resultados.appendChild(div);
+          } catch (e) {
+            console.error('Error rendering font:', style.name, e);
+          }
+        });
+
+        if (displayedFonts >= fontStyles.length) {
+          loadMoreBtn.style.display = 'none';
+        } else {
+          loadMoreBtn.style.display = 'block';
+        }
+
+        initClipboard();
+      }
+
+      let clipboard;
+      function initClipboard() {
+        if (clipboard) {
+          clipboard.destroy();
+        }
+        
+        clipboard = new ClipboardJS('.copy-btn');
+        
+        clipboard.on('success', function(e) {
+          const btn = e.trigger;
+          const icon = btn.querySelector('i');
+          const originalClass = icon.className;
+          const fontId = btn.getAttribute('data-font-id');
+          
+          // Track the usage
+          if (fontId) {
+            trackFontUsage(fontId);
+            
+            // Re-render fonts to update the order
+            setTimeout(() => {
+              renderFonts();
+            }, 100);
+          }
+          
+          btn.classList.add('copied');
+          icon.className = 'fas fa-check';
+          
+          setTimeout(() => {
+            btn.classList.remove('copied');
+            icon.className = originalClass;
+          }, 1500);
+          
+          e.clearSelection();
+        });
+      }
+
+      input.addEventListener('input', function(e) {
+        currentText = e.target.value || 'Preview Text';
+        updateCharCount();
+        renderFonts();
+      });
+
+      loadMoreBtn.addEventListener('click', function() {
+        displayedFonts += fontsPerLoad;
+        renderFonts();
+        
+        setTimeout(() => {
+          const lastItem = resultados.lastElementChild;
+          if (lastItem) {
+            lastItem.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        }, 100);
+      });
+
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+        
+        const icon = this.querySelector('i');
+        const text = document.getElementById('themeText');
+        
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+          text.setAttribute('data-i18n', 'theme-light');
+          text.textContent = translations[currentLanguage]['theme-light'];
+        } else {
+          icon.className = 'fas fa-moon';
+          text.setAttribute('data-i18n', 'theme-dark');
+          text.textContent = translations[currentLanguage]['theme-dark'];
+        }
+      });
+
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      updateCharCount();
+      renderFonts();
+
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra a psicologia por trás da caligrafia. Por que cada pessoa tem uma letra diferente e o que isso revela sobre personalidade.">
+  <meta name="keywords" content="psicologia caligrafia, letra personalidade, caligrafia diferente, grafologia, escrita manual">
+  <title>A Psicologia da Escrita: Por Que Cada Pessoa Tem Uma Letra Diferente?</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.8;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Language Selector */
+    .language-selector {
+      position: relative;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: var(--transition);
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      right: 0;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      min-width: 150px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: var(--transition);
+      z-index: 1001;
+    }
+
+    .language-selector.active .lang-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: var(--transition);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .lang-option:last-child {
+      border-bottom: none;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .lang-option:first-child {
+      border-radius: 12px 12px 0 0;
+    }
+
+    .lang-option:hover {
+      background: var(--bg-tertiary);
+    }
+
+    .lang-option.active {
+      background: var(--gradient-button);
+      color: #fff;
+    }
+
+    .lang-flag {
+      font-size: 1.3rem;
+    }
+
+    .theme-toggle {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    /* Article Header */
+    .article-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 3rem 0;
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .article-category {
+      display: inline-block;
+      background: var(--gradient-button);
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .article-title {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1.2;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1.5rem;
+      padding: 0 1rem;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      color: var(--text-tertiary);
+      font-size: 0.95rem;
+    }
+
+    .article-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .article-meta-item i {
+      color: var(--accent-primary);
+    }
+
+    /* Language Badge */
+    .lang-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(34, 21, 224, 0.1);
+      color: var(--accent-primary);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 2px solid var(--accent-primary);
+    }
+
+    /* Article Content */
+    .article-content {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 2rem;
+    }
+
+    .article-content h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 3rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 3px solid var(--accent-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .article-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .article-content h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .article-content p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .article-content ul {
+      margin-left: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .article-content li {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.75rem;
+      line-height: 1.8;
+    }
+
+    .article-content strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .article-content em {
+      font-style: italic;
+      color: var(--accent-primary);
+    }
+
+    /* Psychology Box */
+    .psychology-box {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(168, 85, 247, 0.1));
+      border-left: 4px solid #8b5cf6;
+      padding: 2rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .psychology-box h4 {
+      color: #8b5cf6;
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .psychology-box p {
+      margin-bottom: 0;
+    }
+
+    /* Personality Grid */
+    .personality-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .personality-card {
+      background: var(--bg-tertiary);
+      border: 2px solid var(--border-light);
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: var(--transition);
+    }
+
+    .personality-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent-primary);
+    }
+
+    .personality-card h4 {
+      color: var(--accent-primary);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .personality-card p {
+      font-size: 0.95rem;
+      margin-bottom: 0;
+    }
+
+    /* Quote Box */
+    .quote-box {
+      background: var(--bg-tertiary);
+      border-left: 4px solid var(--accent-primary);
+      padding: 2rem;
+      margin: 2rem 0;
+      font-style: italic;
+      position: relative;
+    }
+
+    .quote-box::before {
+      content: '"';
+      font-size: 4rem;
+      color: var(--accent-primary);
+      opacity: 0.2;
+      position: absolute;
+      top: 0;
+      left: 1rem;
+      line-height: 1;
+    }
+
+    .quote-box p {
+      font-size: 1.2rem;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+      padding-left: 2rem;
+    }
+
+    .quote-author {
+      text-align: right;
+      font-size: 0.9rem;
+      color: var(--text-tertiary);
+      padding-right: 1rem;
+    }
+
+    /* Fact Box */
+    .fact-box {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.1));
+      border-left: 4px solid #10b981;
+      padding: 1.5rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .fact-box h4 {
+      color: #10b981;
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .fact-box p {
+      margin-bottom: 0;
+    }
+
+    /* CTA Box */
+    .cta-box {
+      background: var(--gradient-primary);
+      color: white;
+      border-radius: 20px;
+      padding: 3rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .cta-box h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    .cta-box p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+      color: white;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: white;
+      color: var(--accent-primary);
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 3px solid white;
+    }
+
+    .cta-button:hover {
+      background: transparent;
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Back to Blog Button */
+    .back-to-blog {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--bg-secondary);
+      color: var(--accent-hover);
+      border: 2px solid var(--border-light);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+      margin-bottom: 2rem;
+    }
+
+    .back-to-blog:hover {
+      background: var(--gradient-button);
+      color: white;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Share Section */
+    .share-section {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      margin-top: 3rem;
+    }
+
+    .share-section h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .share-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 2px solid;
+    }
+
+    .share-btn.twitter {
+      background: #1DA1F2;
+      color: white;
+      border-color: #1DA1F2;
+    }
+
+    .share-btn.twitter:hover {
+      background: #0d8bd9;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.facebook {
+      background: #4267B2;
+      color: white;
+      border-color: #4267B2;
+    }
+
+    .share-btn.facebook:hover {
+      background: #365899;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.whatsapp {
+      background: #25D366;
+      color: white;
+      border-color: #25D366;
+    }
+
+    .share-btn.whatsapp:hover {
+      background: #1ebc57;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent-primary);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-tertiary);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(177, 47, 247, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Language transition */
+    .lang-transition {
+      animation: langChange 0.3s ease;
+    }
+
+    @keyframes langChange {
+      0% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      50% {
+        opacity: 0.5;
+        transform: translateY(-5px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      .article-container {
+        padding: 2rem 1rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-content {
+        padding: 1.5rem;
+      }
+
+      .article-content h2 {
+        font-size: 1.6rem;
+      }
+
+      .article-content h3 {
+        font-size: 1.3rem;
+      }
+
+      .personality-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="text-fonts.html">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+          <li><a href="symbols.html">Símbolos</a></li>
+          <li><a href="custom.html">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <!-- Language Selector -->
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" id="langBtn" aria-label="Select Language">
+            <span class="lang-flag" id="currentFlag">🇧🇷</span>
+            <span id="currentLang">PT</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-option" data-lang="pt">
+              <span class="lang-flag">🇧🇷</span>
+              <span>Português</span>
+            </div>
+            <div class="lang-option" data-lang="en">
+              <span class="lang-flag">🇺🇸</span>
+              <span>English</span>
+            </div>
+            <div class="lang-option" data-lang="es">
+              <span class="lang-flag">🇪🇸</span>
+              <span>Español</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <span>Dark</span>
+        </button>
+        <button class="mobile-menu-icon" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Article -->
+  <div class="article-container">
+    <a href="blog.html" class="back-to-blog">
+      <i class="fas fa-arrow-left"></i>
+      <span data-i18n="back">Voltar ao Blog</span>
+    </a>
+
+    <!-- Article Header -->
+    <div class="article-header">
+      <span class="article-category"><i class="fas fa-brain"></i> <span data-i18n="category">PSICOLOGIA</span></span>
+      <h1 class="article-title" data-i18n="title">A Psicologia da Escrita: Por Que Cada Pessoa Tem Uma Letra Diferente?</h1>
+      <div class="article-meta">
+        <span class="article-meta-item">
+          <i class="fas fa-calendar-alt"></i>
+          <span data-i18n="date">19 de Fevereiro, 2026</span>
+        </span>
+        <span class="article-meta-item">
+          <i class="fas fa-clock"></i>
+          <span data-i18n="readtime">9 min de leitura</span>
+        </span>
+        <span class="lang-badge">
+          <i class="fas fa-globe"></i>
+          <span data-i18n="multilang">Disponível em 3 idiomas</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Article Content -->
+    <div class="article-content">
+      <section id="intro">
+        <p data-i18n="intro">Nossa caligrafia é como uma impressão digital - única e impossível de replicar perfeitamente. Mas você já parou para pensar por que cada pessoa escreve de um jeito diferente? A resposta envolve psicologia, neurociência, personalidade e até a história de vida de cada um. Vamos explorar esse fascinante mundo!</p>
+      </section>
+
+      <section id="personalidade">
+        <h2><i class="fas fa-user-circle"></i> <span data-i18n="h2-1">Por que as pessoas têm letras diferentes?</span></h2>
+        
+        <p data-i18n="p1">Isso é fascinante. Nossa letra é quase uma extensão da personalidade. Quem é mais apressado geralmente tem uma caligrafia mais fechada; quem é mais calmo, capricha nos detalhes. Fora que a gente aprende a escrever vendo exemplos diferentes – professor, amigos, familiares – e vai misturando tudo.</p>
+
+        <div class="quote-box">
+          <p data-i18n="quote1">"A caligrafia é a geometria da alma manifestada através de gestos físicos."</p>
+          <div class="quote-author" data-i18n="quote-author1">— Plato</div>
+        </div>
+
+        <h3 data-i18n="h3-1">Fatores que Influenciam Nossa Caligrafia:</h3>
+
+        <div class="personality-grid">
+          <div class="personality-card">
+            <h4><i class="fas fa-brain"></i> <span data-i18n="factor1-title">Desenvolvimento Motor</span></h4>
+            <p data-i18n="factor1-text">A forma como desenvolvemos nossas habilidades motoras finas na infância impacta diretamente nossa escrita.</p>
+          </div>
+
+          <div class="personality-card">
+            <h4><i class="fas fa-graduation-cap"></i> <span data-i18n="factor2-title">Aprendizagem</span></h4>
+            <p data-i18n="factor2-text">Cada pessoa aprende com professores diferentes, absorvendo variações únicas de cada estilo de ensino.</p>
+          </div>
+
+          <div class="personality-card">
+            <h4><i class="fas fa-users"></i> <span data-i18n="factor3-title">Influências Sociais</span></h4>
+            <p data-i18n="factor3-text">Tendemos a copiar aspectos da letra de pessoas que admiramos - pais, professores, amigos.</p>
+          </div>
+
+          <div class="personality-card">
+            <h4><i class="fas fa-heartbeat"></i> <span data-i18n="factor4-title">Estado Emocional</span></h4>
+            <p data-i18n="factor4-text">Nosso humor e estado emocional do momento afetam diretamente como escrevemos.</p>
+          </div>
+
+          <div class="personality-card">
+            <h4><i class="fas fa-bolt"></i> <span data-i18n="factor5-title">Pressa vs. Calma</span></h4>
+            <p data-i18n="factor5-text">Pessoas mais apressadas desenvolvem letras mais rápidas e menos elaboradas.</p>
+          </div>
+
+          <div class="personality-card">
+            <h4><i class="fas fa-star"></i> <span data-i18n="factor6-title">Personalidade</span></h4>
+            <p data-i18n="factor6-text">Introvertidos tendem a letras menores, extrovertidos a letras maiores e mais expansivas.</p>
+          </div>
+        </div>
+
+        <div class="psychology-box">
+          <h4><i class="fas fa-microscope"></i> <span data-i18n="science-title">O Que a Ciência Diz</span></h4>
+          <p data-i18n="science-text">Estudos em neurociência mostram que a escrita manual ativa múltiplas áreas do cérebro simultaneamente, incluindo as responsáveis por memória, linguagem e coordenação motora. Cada pessoa desenvolve um "padrão neural" único para a escrita!</p>
+        </div>
+      </section>
+
+      <section id="contexto">
+        <h2><i class="fas fa-comments"></i> <span data-i18n="h2-2">Por que escrevemos com letras diferentes em situações diferentes?</span></h2>
+        
+        <p data-i18n="p2">Além da personalidade, tem o contexto. Numa carta pra alguém especial, a gente capricha. Num bilhete rápido, é a letra mais feia do mundo. É o cérebro dizendo: "essa situação pede mais cuidado, essa aqui pode ser no automático". E a mão obedece.</p>
+
+        <h3 data-i18n="h3-2">Situações que Mudam Nossa Escrita:</h3>
+
+        <ul>
+          <li data-i18n="li1"><strong>Documentos Importantes:</strong> Assinando contratos ou documentos oficiais, caprichamos mais e escrevemos mais devagar.</li>
+          <li data-i18n="li2"><strong>Recados Rápidos:</strong> Bilhetes para família ou lembretes pessoais são escritos no "piloto automático".</li>
+          <li data-i18n="li3"><strong>Cartas Românticas:</strong> Dedicamos atenção especial, cada letra é cuidadosamente formada.</li>
+          <li data-i18n="li4"><strong>Notas de Aula:</strong> Velocidade é prioridade - a letra perde ornamentação.</li>
+          <li data-i18n="li5"><strong>Diários Pessoais:</strong> Totalmente relaxada, mostra nossa escrita mais "natural".</li>
+        </ul>
+
+        <div class="fact-box">
+          <h4><i class="fas fa-lightbulb"></i> <span data-i18n="insight-title">Insight Psicológico</span></h4>
+          <p data-i18n="insight-text">A grafologia (estudo da escrita manual) sugere que podemos ter até 3 ou 4 "personalidades" de escrita diferentes dependendo do contexto emocional e situacional. Isso não indica múltiplas personalidades, mas sim a complexidade do nosso cérebro adaptando-se a diferentes necessidades!</p>
+        </div>
+
+        <h3 data-i18n="h3-3">O Cérebro no Controle</h3>
+
+        <p data-i18n="p3">Quando escrevemos, três sistemas trabalham juntos:</p>
+
+        <ul>
+          <li data-i18n="li6"><strong>Sistema Consciente:</strong> Decide o que escrever e monitora a qualidade</li>
+          <li data-i18n="li7"><strong>Sistema Motor:</strong> Executa os movimentos automáticos da escrita</li>
+          <li data-i18n="li8"><strong>Sistema Emocional:</strong> Influencia velocidade, pressão e estilo</li>
+        </ul>
+
+        <p data-i18n="p4">Dependendo da situação, um sistema tem mais controle que os outros. Em momentos de pressa, o sistema motor assume totalmente. Em momentos importantes, o consciente supervisiona cada movimento.</p>
+      </section>
+
+      <section id="artistas">
+        <h2><i class="fas fa-palette"></i> <span data-i18n="h2-3">Pessoas que fazem letras diferentes</span></h2>
+        
+        <p data-i18n="p5">Conhece alguém que tem uma caligrafia que parece até impressa? Ou aqueles artistas de rua que escrevem de um jeito único? Essas pessoas são verdadeiras inspirações. Muitas viram até profissionais, criando fontes digitais que a gente baixa e usa no computador.</p>
+
+        <h3 data-i18n="h3-4">Tipos de Mestres da Caligrafia:</h3>
+
+        <div class="personality-grid">
+          <div class="personality-card">
+            <h4><i class="fas fa-pen-fancy"></i> <span data-i18n="type1-title">Calígrafos Clássicos</span></h4>
+            <p data-i18n="type1-text">Dominam estilos históricos como gótico, cursiva inglesa e letra de mão italiana. Perfeição técnica absoluta.</p>
+          </div>
+
+          <div class="personality-card">
+            <h4><i class="fas fa-spray-can"></i> <span data-i18n="type2-title">Artistas de Lettering</span></h4>
+            <p data-i18n="type2-text">Criam letras como arte visual, cada palavra é uma composição única. Muito popular em design gráfico.</p>
+          </div>
+
+          <div class="personality-card">
+            <h4><i class="fas fa-code"></i> <span data-i18n="type3-title">Type Designers</span></h4>
+            <p data-i18n="type3-text">Criam fontes digitais profissionais. Suas criações são usadas por milhões diariamente sem saberem.</p>
+          </div>
+
+          <div class="personality-card">
+            <h4><i class="fas fa-pencil-alt"></i> <span data-i18n="type4-title">Grafologistas</span></h4>
+            <p data-i18n="type4-text">Estudam a escrita para entender personalidade e comportamento. Usado em seleções de emprego.</p>
+          </div>
+        </div>
+
+        <div class="quote-box">
+          <p data-i18n="quote2">"Caligrafia é pintura escondida, design visual disfarçado de comunicação."</p>
+          <div class="quote-author" data-i18n="quote-author2">— Hermann Zapf, Criador da Fonte Palatino</div>
+        </div>
+
+        <h3 data-i18n="h3-5">Como Desenvolver Uma Letra Única:</h3>
+
+        <ul>
+          <li data-i18n="li9"><strong>Prática Consciente:</strong> Reserve 15 minutos diários para escrever devagar, prestando atenção em cada letra.</li>
+          <li data-i18n="li10"><strong>Estude Estilos:</strong> Analise caligrafias que admira e tente entender o que as torna especiais.</li>
+          <li data-i18n="li11"><strong>Experimente Ferramentas:</strong> Canetas diferentes, lápis, pincéis - cada um traz um resultado único.</li>
+          <li data-i18n="li12"><strong>Aceite Sua Naturalidade:</strong> Não force um estilo que não é seu. Refine o que já é natural em você.</li>
+        </ul>
+
+        <div class="psychology-box">
+          <h4><i class="fas fa-award"></i> <span data-i18n="career-title">Transformando Letra em Carreira</span></h4>
+          <p data-i18n="career-text">Muitos profissionais hoje ganham a vida com caligrafia: designers de fontes, calígrafos para eventos (casamentos, convites), professores de lettering, criadores de conteúdo sobre caligrafia, e designers gráficos especializados em tipografia. A valorização do feito à mão criou um mercado crescente!</p>
+        </div>
+      </section>
+
+      <section id="conclusao">
+        <h2><i class="fas fa-heart"></i> <span data-i18n="h2-4">Conclusão: Sua Letra, Sua História</span></h2>
+        
+        <p data-i18n="p6">No final, nossa caligrafia é uma jornada pessoal. Ela carrega nossa história, personalidade, emoções e experiências. Em um mundo cada vez mais digital, a escrita manual se torna ainda mais especial - uma conexão direta entre mente e papel, sem intermediários.</p>
+
+        <p data-i18n="p7">Seja sua letra bonita ou "feia", organizada ou caótica, ela é única. É sua assinatura no mundo, literalmente. E isso é algo para celebrar, não para se envergonhar. Afinal, não existe letra errada - apenas letras diferentes, cada uma contando sua própria história.</p>
+
+        <div class="fact-box">
+          <h4><i class="fas fa-infinity"></i> <span data-i18n="final-title">Pensamento Final</span></h4>
+          <p data-i18n="final-text">Estudos mostram que escrever à mão melhora memória, criatividade e aprendizado. Então, mesmo que sua letra não seja "perfeita", o ato de escrever manual beneficia seu cérebro de formas que digitar não consegue!</p>
+        </div>
+      </section>
+
+      <!-- CTA Box -->
+      <div class="cta-box">
+        <h3><i class="fas fa-magic"></i> <span data-i18n="cta-title">Crie Sua Assinatura Digital Única!</span></h3>
+        <p data-i18n="cta-text">Explore diferentes estilos e encontre o que combina com sua personalidade!</p>
+        <a href="index.html" class="cta-button">
+          <i class="fas fa-pencil-alt"></i>
+          <span data-i18n="cta-button">Começar Agora</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Share Section -->
+    <div class="share-section">
+      <h3><i class="fas fa-share-alt"></i> <span data-i18n="share-title">Gostou do artigo? Compartilhe!</span></h3>
+      <div class="share-buttons">
+        <a href="https://twitter.com/intent/tweet?text=A Psicologia da Escrita&url=" class="share-btn twitter" target="_blank" rel="noopener">
+          <i class="fab fa-twitter"></i>
+          Twitter
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=" class="share-btn facebook" target="_blank" rel="noopener">
+          <i class="fab fa-facebook-f"></i>
+          Facebook
+        </a>
+        <a href="https://wa.me/?text=A Psicologia da Escrita " class="share-btn whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="menu-footer">
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="about.html">Sobre nós</a>
+      <a href="contact.html">Contate-nos</a>
+    </div>
+    <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // Multilingual system will continue in next message due to length
+      // ============================================
+      // MULTILINGUAL SYSTEM
+      // ============================================
+
+      const translations = {
+        pt: {
+          'back': 'Voltar ao Blog',
+          'category': 'PSICOLOGIA',
+          'title': 'A Psicologia da Escrita: Por Que Cada Pessoa Tem Uma Letra Diferente?',
+          'date': '19 de Fevereiro, 2026',
+          'readtime': '9 min de leitura',
+          'multilang': 'Disponível em 3 idiomas',
+          'intro': 'Nossa caligrafia é como uma impressão digital - única e impossível de replicar perfeitamente. Mas você já parou para pensar por que cada pessoa escreve de um jeito diferente? A resposta envolve psicologia, neurociência, personalidade e até a história de vida de cada um. Vamos explorar esse fascinante mundo!',
+          'h2-1': 'Por que as pessoas têm letras diferentes?',
+          'p1': 'Isso é fascinante. Nossa letra é quase uma extensão da personalidade. Quem é mais apressado geralmente tem uma caligrafia mais fechada; quem é mais calmo, capricha nos detalhes. Fora que a gente aprende a escrever vendo exemplos diferentes – professor, amigos, familiares – e vai misturando tudo.',
+          'quote1': '"A caligrafia é a geometria da alma manifestada através de gestos físicos."',
+          'quote-author1': '— Plato',
+          'h3-1': 'Fatores que Influenciam Nossa Caligrafia:',
+          'factor1-title': 'Desenvolvimento Motor',
+          'factor1-text': 'A forma como desenvolvemos nossas habilidades motoras finas na infância impacta diretamente nossa escrita.',
+          'factor2-title': 'Aprendizagem',
+          'factor2-text': 'Cada pessoa aprende com professores diferentes, absorvendo variações únicas de cada estilo de ensino.',
+          'factor3-title': 'Influências Sociais',
+          'factor3-text': 'Tendemos a copiar aspectos da letra de pessoas que admiramos - pais, professores, amigos.',
+          'factor4-title': 'Estado Emocional',
+          'factor4-text': 'Nosso humor e estado emocional do momento afetam diretamente como escrevemos.',
+          'factor5-title': 'Pressa vs. Calma',
+          'factor5-text': 'Pessoas mais apressadas desenvolvem letras mais rápidas e menos elaboradas.',
+          'factor6-title': 'Personalidade',
+          'factor6-text': 'Introvertidos tendem a letras menores, extrovertidos a letras maiores e mais expansivas.',
+          'science-title': 'O Que a Ciência Diz',
+          'science-text': 'Estudos em neurociência mostram que a escrita manual ativa múltiplas áreas do cérebro simultaneamente, incluindo as responsáveis por memória, linguagem e coordenação motora. Cada pessoa desenvolve um "padrão neural" único para a escrita!',
+          'h2-2': 'Por que escrevemos com letras diferentes em situações diferentes?',
+          'p2': 'Além da personalidade, tem o contexto. Numa carta pra alguém especial, a gente capricha. Num bilhete rápido, é a letra mais feia do mundo. É o cérebro dizendo: "essa situação pede mais cuidado, essa aqui pode ser no automático". E a mão obedece.',
+          'h3-2': 'Situações que Mudam Nossa Escrita:',
+          'li1': '<strong>Documentos Importantes:</strong> Assinando contratos ou documentos oficiais, caprichamos mais e escrevemos mais devagar.',
+          'li2': '<strong>Recados Rápidos:</strong> Bilhetes para família ou lembretes pessoais são escritos no "piloto automático".',
+          'li3': '<strong>Cartas Românticas:</strong> Dedicamos atenção especial, cada letra é cuidadosamente formada.',
+          'li4': '<strong>Notas de Aula:</strong> Velocidade é prioridade - a letra perde ornamentação.',
+          'li5': '<strong>Diários Pessoais:</strong> Totalmente relaxada, mostra nossa escrita mais "natural".',
+          'insight-title': 'Insight Psicológico',
+          'insight-text': 'A grafologia (estudo da escrita manual) sugere que podemos ter até 3 ou 4 "personalidades" de escrita diferentes dependendo do contexto emocional e situacional. Isso não indica múltiplas personalidades, mas sim a complexidade do nosso cérebro adaptando-se a diferentes necessidades!',
+          'h3-3': 'O Cérebro no Controle',
+          'p3': 'Quando escrevemos, três sistemas trabalham juntos:',
+          'li6': '<strong>Sistema Consciente:</strong> Decide o que escrever e monitora a qualidade',
+          'li7': '<strong>Sistema Motor:</strong> Executa os movimentos automáticos da escrita',
+          'li8': '<strong>Sistema Emocional:</strong> Influencia velocidade, pressão e estilo',
+          'p4': 'Dependendo da situação, um sistema tem mais controle que os outros. Em momentos de pressa, o sistema motor assume totalmente. Em momentos importantes, o consciente supervisiona cada movimento.',
+          'h2-3': 'Pessoas que fazem letras diferentes',
+          'p5': 'Conhece alguém que tem uma caligrafia que parece até impressa? Ou aqueles artistas de rua que escrevem de um jeito único? Essas pessoas são verdadeiras inspirações. Muitas viram até profissionais, criando fontes digitais que a gente baixa e usa no computador.',
+          'h3-4': 'Tipos de Mestres da Caligrafia:',
+          'type1-title': 'Calígrafos Clássicos',
+          'type1-text': 'Dominam estilos históricos como gótico, cursiva inglesa e letra de mão italiana. Perfeição técnica absoluta.',
+          'type2-title': 'Artistas de Lettering',
+          'type2-text': 'Criam letras como arte visual, cada palavra é uma composição única. Muito popular em design gráfico.',
+          'type3-title': 'Type Designers',
+          'type3-text': 'Criam fontes digitais profissionais. Suas criações são usadas por milhões diariamente sem saberem.',
+          'type4-title': 'Grafologistas',
+          'type4-text': 'Estudam a escrita para entender personalidade e comportamento. Usado em seleções de emprego.',
+          'quote2': '"Caligrafia é pintura escondida, design visual disfarçado de comunicação."',
+          'quote-author2': '— Hermann Zapf, Criador da Fonte Palatino',
+          'h3-5': 'Como Desenvolver Uma Letra Única:',
+          'li9': '<strong>Prática Consciente:</strong> Reserve 15 minutos diários para escrever devagar, prestando atenção em cada letra.',
+          'li10': '<strong>Estude Estilos:</strong> Analise caligrafias que admira e tente entender o que as torna especiais.',
+          'li11': '<strong>Experimente Ferramentas:</strong> Canetas diferentes, lápis, pincéis - cada um traz um resultado único.',
+          'li12': '<strong>Aceite Sua Naturalidade:</strong> Não force um estilo que não é seu. Refine o que já é natural em você.',
+          'career-title': 'Transformando Letra em Carreira',
+          'career-text': 'Muitos profissionais hoje ganham a vida com caligrafia: designers de fontes, calígrafos para eventos (casamentos, convites), professores de lettering, criadores de conteúdo sobre caligrafia, e designers gráficos especializados em tipografia. A valorização do feito à mão criou um mercado crescente!',
+          'h2-4': 'Conclusão: Sua Letra, Sua História',
+          'p6': 'No final, nossa caligrafia é uma jornada pessoal. Ela carrega nossa história, personalidade, emoções e experiências. Em um mundo cada vez mais digital, a escrita manual se torna ainda mais especial - uma conexão direta entre mente e papel, sem intermediários.',
+          'p7': 'Seja sua letra bonita ou "feia", organizada ou caótica, ela é única. É sua assinatura no mundo, literalmente. E isso é algo para celebrar, não para se envergonhar. Afinal, não existe letra errada - apenas letras diferentes, cada uma contando sua própria história.',
+          'final-title': 'Pensamento Final',
+          'final-text': 'Estudos mostram que escrever à mão melhora memória, criatividade e aprendizado. Então, mesmo que sua letra não seja "perfeita", o ato de escrever manual beneficia seu cérebro de formas que digitar não consegue!',
+          'cta-title': 'Crie Sua Assinatura Digital Única!',
+          'cta-text': 'Explore diferentes estilos e encontre o que combina com sua personalidade!',
+          'cta-button': 'Começar Agora',
+          'share-title': 'Gostou do artigo? Compartilhe!'
+        },
+        en: {
+          'back': 'Back to Blog',
+          'category': 'PSYCHOLOGY',
+          'title': 'The Psychology of Writing: Why Does Everyone Have Different Handwriting?',
+          'date': 'February 19, 2026',
+          'readtime': '9 min read',
+          'multilang': 'Available in 3 languages',
+          'intro': 'Our handwriting is like a fingerprint - unique and impossible to replicate perfectly. But have you ever thought about why each person writes differently? The answer involves psychology, neuroscience, personality and even each person\'s life story. Let\'s explore this fascinating world!',
+          'h2-1': 'Why do people have different handwriting?',
+          'p1': 'This is fascinating. Our handwriting is almost an extension of personality. Those who are more rushed generally have tighter handwriting; those who are calmer pay attention to details. Plus, we learn to write by seeing different examples – teachers, friends, family – and we mix it all together.',
+          'quote1': '"Handwriting is the geometry of the soul manifested through physical gestures."',
+          'quote-author1': '— Plato',
+          'h3-1': 'Factors That Influence Our Handwriting:',
+          'factor1-title': 'Motor Development',
+          'factor1-text': 'The way we develop our fine motor skills in childhood directly impacts our writing.',
+          'factor2-title': 'Learning',
+          'factor2-text': 'Each person learns with different teachers, absorbing unique variations from each teaching style.',
+          'factor3-title': 'Social Influences',
+          'factor3-text': 'We tend to copy aspects of handwriting from people we admire - parents, teachers, friends.',
+          'factor4-title': 'Emotional State',
+          'factor4-text': 'Our mood and emotional state at the moment directly affect how we write.',
+          'factor5-title': 'Rush vs. Calm',
+          'factor5-text': 'More rushed people develop faster and less elaborate handwriting.',
+          'factor6-title': 'Personality',
+          'factor6-text': 'Introverts tend to smaller letters, extroverts to larger and more expansive letters.',
+          'science-title': 'What Science Says',
+          'science-text': 'Neuroscience studies show that manual writing activates multiple brain areas simultaneously, including those responsible for memory, language and motor coordination. Each person develops a unique "neural pattern" for writing!',
+          'h2-2': 'Why do we write with different handwriting in different situations?',
+          'p2': 'Besides personality, there\'s context. In a letter to someone special, we take care. In a quick note, it\'s the ugliest handwriting in the world. It\'s the brain saying: "this situation needs more care, this one can be on autopilot." And the hand obeys.',
+          'h3-2': 'Situations That Change Our Writing:',
+          'li1': '<strong>Important Documents:</strong> Signing contracts or official documents, we take more care and write more slowly.',
+          'li2': '<strong>Quick Messages:</strong> Notes for family or personal reminders are written on "autopilot".',
+          'li3': '<strong>Love Letters:</strong> We dedicate special attention, each letter is carefully formed.',
+          'li4': '<strong>Class Notes:</strong> Speed is priority - the handwriting loses ornamentation.',
+          'li5': '<strong>Personal Diaries:</strong> Totally relaxed, shows our most "natural" writing.',
+          'insight-title': 'Psychological Insight',
+          'insight-text': 'Graphology (the study of handwriting) suggests we can have up to 3 or 4 different writing "personalities" depending on emotional and situational context. This doesn\'t indicate multiple personalities, but rather the complexity of our brain adapting to different needs!',
+          'h3-3': 'The Brain in Control',
+          'p3': 'When we write, three systems work together:',
+          'li6': '<strong>Conscious System:</strong> Decides what to write and monitors quality',
+          'li7': '<strong>Motor System:</strong> Executes automatic writing movements',
+          'li8': '<strong>Emotional System:</strong> Influences speed, pressure and style',
+          'p4': 'Depending on the situation, one system has more control than others. In moments of rush, the motor system takes over completely. In important moments, consciousness supervises each movement.',
+          'h2-3': 'People who make different handwriting',
+          'p5': 'Know someone who has handwriting that looks printed? Or those street artists who write in a unique way? These people are true inspirations. Many even become professionals, creating digital fonts that we download and use on computers.',
+          'h3-4': 'Types of Calligraphy Masters:',
+          'type1-title': 'Classical Calligraphers',
+          'type1-text': 'Master historical styles like Gothic, English cursive and Italian handwriting. Absolute technical perfection.',
+          'type2-title': 'Lettering Artists',
+          'type2-text': 'Create letters as visual art, each word is a unique composition. Very popular in graphic design.',
+          'type3-title': 'Type Designers',
+          'type3-text': 'Create professional digital fonts. Their creations are used by millions daily without knowing.',
+          'type4-title': 'Graphologists',
+          'type4-text': 'Study writing to understand personality and behavior. Used in job selections.',
+          'quote2': '"Calligraphy is hidden painting, visual design disguised as communication."',
+          'quote-author2': '— Hermann Zapf, Creator of Palatino Font',
+          'h3-5': 'How to Develop Unique Handwriting:',
+          'li9': '<strong>Conscious Practice:</strong> Reserve 15 minutes daily to write slowly, paying attention to each letter.',
+          'li10': '<strong>Study Styles:</strong> Analyze handwriting you admire and try to understand what makes them special.',
+          'li11': '<strong>Experiment with Tools:</strong> Different pens, pencils, brushes - each brings a unique result.',
+          'li12': '<strong>Accept Your Naturalness:</strong> Don\'t force a style that isn\'t yours. Refine what\'s already natural in you.',
+          'career-title': 'Turning Handwriting into Career',
+          'career-text': 'Many professionals today make a living from calligraphy: font designers, calligraphers for events (weddings, invitations), lettering teachers, calligraphy content creators, and graphic designers specialized in typography. The appreciation of handmade has created a growing market!',
+          'h2-4': 'Conclusion: Your Handwriting, Your Story',
+          'p6': 'In the end, our handwriting is a personal journey. It carries our history, personality, emotions and experiences. In an increasingly digital world, manual writing becomes even more special - a direct connection between mind and paper, without intermediaries.',
+          'p7': 'Whether your handwriting is beautiful or "ugly," organized or chaotic, it is unique. It\'s your signature in the world, literally. And that\'s something to celebrate, not to be ashamed of. After all, there\'s no wrong handwriting - just different handwriting, each telling its own story.',
+          'final-title': 'Final Thought',
+          'final-text': 'Studies show that writing by hand improves memory, creativity and learning. So even if your handwriting isn\'t "perfect," the act of manual writing benefits your brain in ways that typing cannot!',
+          'cta-title': 'Create Your Unique Digital Signature!',
+          'cta-text': 'Explore different styles and find what matches your personality!',
+          'cta-button': 'Start Now',
+          'share-title': 'Liked the article? Share it!'
+        },
+        es: {
+          'back': 'Volver al Blog',
+          'category': 'PSICOLOGÍA',
+          'title': 'La Psicología de la Escritura: ¿Por Qué Cada Persona Tiene Una Letra Diferente?',
+          'date': '19 de Febrero, 2026',
+          'readtime': '9 min de lectura',
+          'multilang': 'Disponible en 3 idiomas',
+          'intro': 'Nuestra caligrafía es como una huella digital - única e imposible de replicar perfectamente. ¿Pero alguna vez pensaste por qué cada persona escribe diferente? La respuesta involucra psicología, neurociencia, personalidad e incluso la historia de vida de cada uno. ¡Exploremos este fascinante mundo!',
+          'h2-1': '¿Por qué las personas tienen letras diferentes?',
+          'p1': 'Esto es fascinante. Nuestra letra es casi una extensión de la personalidad. Quien es más apurado generalmente tiene una caligrafía más cerrada; quien es más calmado, se esmera en los detalles. Además que aprendemos a escribir viendo ejemplos diferentes – profesor, amigos, familiares – y vamos mezclando todo.',
+          'quote1': '"La caligrafía es la geometría del alma manifestada a través de gestos físicos."',
+          'quote-author1': '— Platón',
+          'h3-1': 'Factores que Influencian Nuestra Caligrafía:',
+          'factor1-title': 'Desarrollo Motor',
+          'factor1-text': 'La forma como desarrollamos nuestras habilidades motoras finas en la infancia impacta directamente nuestra escritura.',
+          'factor2-title': 'Aprendizaje',
+          'factor2-text': 'Cada persona aprende con profesores diferentes, absorbiendo variaciones únicas de cada estilo de enseñanza.',
+          'factor3-title': 'Influencias Sociales',
+          'factor3-text': 'Tendemos a copiar aspectos de la letra de personas que admiramos - padres, profesores, amigos.',
+          'factor4-title': 'Estado Emocional',
+          'factor4-text': 'Nuestro humor y estado emocional del momento afectan directamente cómo escribimos.',
+          'factor5-title': 'Prisa vs. Calma',
+          'factor5-text': 'Personas más apresuradas desarrollan letras más rápidas y menos elaboradas.',
+          'factor6-title': 'Personalidad',
+          'factor6-text': 'Introvertidos tienden a letras menores, extrovertidos a letras mayores y más expansivas.',
+          'science-title': 'Lo Que Dice la Ciencia',
+          'science-text': 'Estudios en neurociencia muestran que la escritura manual activa múltiples áreas del cerebro simultáneamente, incluyendo las responsables por memoria, lenguaje y coordinación motora. ¡Cada persona desarrolla un "patrón neural" único para la escritura!',
+          'h2-2': '¿Por qué escribimos con letras diferentes en situaciones diferentes?',
+          'p2': 'Además de la personalidad, está el contexto. En una carta para alguien especial, nos esmeramos. En una nota rápida, es la letra más fea del mundo. Es el cerebro diciendo: "esta situación pide más cuidado, esta aquí puede ser en automático". Y la mano obedece.',
+          'h3-2': 'Situaciones que Cambian Nuestra Escritura:',
+          'li1': '<strong>Documentos Importantes:</strong> Firmando contratos o documentos oficiales, nos esmeramos más y escribimos más despacio.',
+          'li2': '<strong>Recados Rápidos:</strong> Notas para familia o recordatorios personales son escritos en "piloto automático".',
+          'li3': '<strong>Cartas Románticas:</strong> Dedicamos atención especial, cada letra es cuidadosamente formada.',
+          'li4': '<strong>Notas de Clase:</strong> Velocidad es prioridad - la letra pierde ornamentación.',
+          'li5': '<strong>Diarios Personales:</strong> Totalmente relajada, muestra nuestra escritura más "natural".',
+          'insight-title': 'Insight Psicológico',
+          'insight-text': 'La grafología (estudio de la escritura manual) sugiere que podemos tener hasta 3 o 4 "personalidades" de escritura diferentes dependiendo del contexto emocional y situacional. ¡Esto no indica múltiples personalidades, sino la complejidad de nuestro cerebro adaptándose a diferentes necesidades!',
+          'h3-3': 'El Cerebro en Control',
+          'p3': 'Cuando escribimos, tres sistemas trabajan juntos:',
+          'li6': '<strong>Sistema Consciente:</strong> Decide qué escribir y monitorea la calidad',
+          'li7': '<strong>Sistema Motor:</strong> Ejecuta los movimientos automáticos de la escritura',
+          'li8': '<strong>Sistema Emocional:</strong> Influencia velocidad, presión y estilo',
+          'p4': 'Dependiendo de la situación, un sistema tiene más control que los otros. En momentos de prisa, el sistema motor asume totalmente. En momentos importantes, el consciente supervisa cada movimiento.',
+          'h2-3': 'Personas que hacen letras diferentes',
+          'p5': '¿Conoces a alguien que tiene una caligrafía que parece hasta impresa? ¿O aquellos artistas de calle que escriben de un modo único? Estas personas son verdaderas inspiraciones. Muchas se vuelven hasta profesionales, creando fuentes digitales que descargamos y usamos en la computadora.',
+          'h3-4': 'Tipos de Maestros de la Caligrafía:',
+          'type1-title': 'Calígrafos Clásicos',
+          'type1-text': 'Dominan estilos históricos como gótico, cursiva inglesa y letra de mano italiana. Perfección técnica absoluta.',
+          'type2-title': 'Artistas de Lettering',
+          'type2-text': 'Crean letras como arte visual, cada palabra es una composición única. Muy popular en diseño gráfico.',
+          'type3-title': 'Type Designers',
+          'type3-text': 'Crean fuentes digitales profesionales. Sus creaciones son usadas por millones diariamente sin saberlo.',
+          'type4-title': 'Grafologistas',
+          'type4-text': 'Estudian la escritura para entender personalidad y comportamiento. Usado en selecciones de empleo.',
+          'quote2': '"Caligrafía es pintura escondida, diseño visual disfrazado de comunicación."',
+          'quote-author2': '— Hermann Zapf, Creador de la Fuente Palatino',
+          'h3-5': 'Cómo Desarrollar Una Letra Única:',
+          'li9': '<strong>Práctica Consciente:</strong> Reserva 15 minutos diarios para escribir despacio, prestando atención en cada letra.',
+          'li10': '<strong>Estudia Estilos:</strong> Analiza caligrafías que admiras e intenta entender qué las torna especiales.',
+          'li11': '<strong>Experimenta Herramientas:</strong> Plumas diferentes, lápices, pinceles - cada uno trae un resultado único.',
+          'li12': '<strong>Acepta Tu Naturalidad:</strong> No fuerces un estilo que no es tuyo. Refina lo que ya es natural en ti.',
+          'career-title': 'Transformando Letra en Carrera',
+          'career-text': 'Muchos profesionales hoy ganan la vida con caligrafía: diseñadores de fuentes, calígrafos para eventos (bodas, invitaciones), profesores de lettering, creadores de contenido sobre caligrafía, y diseñadores gráficos especializados en tipografía. ¡La valorización de lo hecho a mano creó un mercado creciente!',
+          'h2-4': 'Conclusión: Tu Letra, Tu Historia',
+          'p6': 'Al final, nuestra caligrafía es un viaje personal. Lleva nuestra historia, personalidad, emociones y experiencias. En un mundo cada vez más digital, la escritura manual se vuelve aún más especial - una conexión directa entre mente y papel, sin intermediarios.',
+          'p7': 'Sea tu letra bonita o "fea", organizada o caótica, es única. Es tu firma en el mundo, literalmente. Y eso es algo para celebrar, no para avergonzarse. Al final, no existe letra equivocada - apenas letras diferentes, cada una contando su propia historia.',
+          'final-title': 'Pensamiento Final',
+          'final-text': '¡Estudios muestran que escribir a mano mejora memoria, creatividad y aprendizaje. Entonces, aunque tu letra no sea "perfecta", el acto de escribir manual beneficia tu cerebro de formas que digitar no consigue!',
+          'cta-title': '¡Crea Tu Firma Digital Única!',
+          'cta-text': '¡Explora diferentes estilos y encuentra lo que combina con tu personalidad!',
+          'cta-button': 'Comenzar Ahora',
+          'share-title': '¿Te gustó el artículo? ¡Compártelo!'
+        }
+      };
+
+      const languageFlags = {
+        pt: '🇧🇷',
+        en: '🇺🇸',
+        es: '🇪🇸'
+      };
+
+      const languageCodes = {
+        pt: 'PT',
+        en: 'EN',
+        es: 'ES'
+      };
+
+      let currentLanguage = localStorage.getItem('articleLanguage') || 'pt';
+
+      function changeLanguage(lang) {
+        currentLanguage = lang;
+        localStorage.setItem('articleLanguage', lang);
+        
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es-ES' : 'en-US';
+        document.body.classList.add('lang-transition');
+
+        // Update all text elements
+        document.querySelectorAll('[data-i18n]').forEach(element => {
+          const key = element.getAttribute('data-i18n');
+          if (translations[lang][key]) {
+            // Use innerHTML for elements that may contain HTML
+            if (key.startsWith('li') || key.startsWith('factor') || key.startsWith('type') || 
+                key.startsWith('science-') || key.startsWith('insight-') || key.startsWith('career-') || 
+                key.startsWith('final-') || key.startsWith('quote')) {
+              element.innerHTML = translations[lang][key];
+            } else {
+              element.textContent = translations[lang][key];
+            }
+          }
+        });
+
+        document.getElementById('currentFlag').textContent = languageFlags[lang];
+        document.getElementById('currentLang').textContent = languageCodes[lang];
+
+        document.querySelectorAll('.lang-option').forEach(option => {
+          option.classList.remove('active');
+          if (option.getAttribute('data-lang') === lang) {
+            option.classList.add('active');
+          }
+        });
+
+        setTimeout(() => {
+          document.body.classList.remove('lang-transition');
+        }, 300);
+
+        document.getElementById('languageSelector').classList.remove('active');
+      }
+
+      // Initialize language
+      changeLanguage(currentLanguage);
+
+      // Language selector events
+      document.getElementById('langBtn').addEventListener('click', function(e) {
+        e.stopPropagation();
+        document.getElementById('languageSelector').classList.toggle('active');
+      });
+
+      document.querySelectorAll('.lang-option').forEach(option => {
+        option.addEventListener('click', function() {
+          const lang = this.getAttribute('data-lang');
+          changeLanguage(lang);
+        });
+      });
+
+      document.addEventListener('click', function(e) {
+        const selector = document.getElementById('languageSelector');
+        if (!selector.contains(e.target)) {
+          selector.classList.remove('active');
+        }
+      });
+
+      // Theme toggle
+      let isDark = false;
+      const themeToggle = document.getElementById('themeToggle');
+      
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+        
+        const icon = this.querySelector('i');
+        const text = this.querySelector('span');
+        
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+          text.textContent = 'Light';
+        } else {
+          icon.className = 'fas fa-moon';
+          text.textContent = 'Dark';
+        }
+      });
+
+      // Back to top
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    })();
+  </script>
+</body>
+</html>

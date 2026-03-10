@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2Y5F0B1VWS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2Y5F0B1VWS');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Política de Privacidade - Letras Diferentes. Saiba como protegemos seus dados e respeitamos sua privacidade.">
+  <title>Política de Privacidade - Letras Diferentes</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .theme-toggle {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Container */
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    /* Page Header */
+    .page-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 3rem 0;
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .page-header-icon {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .page-header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1rem;
+    }
+
+    .page-header p {
+      font-size: 1.2rem;
+      color: var(--text-secondary);
+    }
+
+    .last-updated {
+      display: inline-block;
+      background: var(--bg-tertiary);
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      color: var(--text-tertiary);
+      font-size: 0.9rem;
+      margin-top: 1rem;
+      border: 1px solid var(--border-light);
+    }
+
+    /* Content Section */
+    .content-section {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 2.5rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .content-section h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 3px solid var(--accent-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .content-section h3 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .content-section p {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .content-section ul {
+      margin-left: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .content-section ul li {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.75rem;
+      line-height: 1.8;
+    }
+
+    .content-section strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .highlight-box {
+      background: var(--bg-tertiary);
+      border-left: 4px solid var(--accent-primary);
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin: 2rem 0;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0;
+    }
+
+    /* Contact Box */
+    .contact-box {
+      background: var(--gradient-primary);
+      color: white;
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    .contact-box h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-box p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      opacity: 0.95;
+    }
+
+    .contact-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 0.75rem 2rem;
+      border-radius: 50px;
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+      border: 2px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .contact-email:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent-primary);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-tertiary);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(177, 47, 247, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      .page-header h1 {
+        font-size: 2rem;
+      }
+
+      .content-section {
+        padding: 1.5rem;
+      }
+
+      .content-section h2 {
+        font-size: 1.5rem;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="text-fonts.html">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+          <li><a href="symbols.html">Símbolos</a></li>
+          <li><a href="custom.html">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i>
+          <span>Dark</span>
+        </button>
+        <button class="mobile-menu-icon">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Page Header -->
+    <div class="page-header">
+      <div class="page-header-icon">
+        <i class="fas fa-shield-alt"></i>
+      </div>
+      <h1>Política de Privacidade</h1>
+      <p>Sua privacidade é nossa prioridade</p>
+      <div class="last-updated">
+        <i class="far fa-calendar-alt"></i> Última atualização: 16 de fevereiro de 2026
+      </div>
+    </div>
+
+    <!-- Introduction -->
+    <div class="content-section">
+      <h2><i class="fas fa-info-circle"></i> Introdução</h2>
+      <p>
+        Bem-vindo à Política de Privacidade do <strong>Letras Diferentes</strong>. Esta política descreve como coletamos, usamos, armazenamos e protegemos suas informações quando você utiliza nosso site e serviços.
+      </p>
+      <p>
+        Ao acessar ou usar o Letras Diferentes, você concorda com os termos descritos nesta Política de Privacidade. Se você não concorda com algum aspecto desta política, recomendamos que não utilize nossos serviços.
+      </p>
+    </div>
+
+    <!-- Information We Collect -->
+    <div class="content-section">
+      <h2><i class="fas fa-database"></i> Informações que Coletamos</h2>
+      
+      <h3>1. Informações Fornecidas por Você</h3>
+      <ul>
+        <li><strong>Comentários:</strong> Nome e e-mail quando você deixa comentários no site</li>
+        <li><strong>Contato:</strong> Informações de contato quando você nos envia mensagens</li>
+        <li><strong>Preferências:</strong> Configurações de idioma e tema salvos no seu navegador</li>
+      </ul>
+
+      <h3>2. Informações Coletadas Automaticamente</h3>
+      <ul>
+        <li><strong>Dados de Uso:</strong> Páginas visitadas, tempo de permanência, cliques e interações</li>
+        <li><strong>Informações do Dispositivo:</strong> Tipo de dispositivo, sistema operacional, navegador</li>
+        <li><strong>Endereço IP:</strong> Para fins de segurança e análise de tráfego</li>
+        <li><strong>Cookies:</strong> Pequenos arquivos armazenados no seu navegador para melhorar a experiência</li>
+      </ul>
+
+      <h3>3. Dados Armazenados Localmente</h3>
+      <ul>
+        <li><strong>LocalStorage:</strong> Estilos personalizados salvos, preferências de idioma e tema</li>
+        <li><strong>Importante:</strong> Estes dados permanecem apenas no seu dispositivo e não são enviados para nossos servidores</li>
+      </ul>
+    </div>
+
+    <!-- How We Use Information -->
+    <div class="content-section">
+      <h2><i class="fas fa-tasks"></i> Como Usamos Suas Informações</h2>
+      <p>Utilizamos as informações coletadas para os seguintes propósitos:</p>
+      <ul>
+        <li><strong>Fornecer e Melhorar Serviços:</strong> Processar suas solicitações e melhorar a funcionalidade do site</li>
+        <li><strong>Personalização:</strong> Lembrar suas preferências de idioma, tema e estilos salvos</li>
+        <li><strong>Análise:</strong> Entender como os usuários interagem com o site para melhorias futuras</li>
+        <li><strong>Segurança:</strong> Proteger contra fraudes, abuso e atividades maliciosas</li>
+        <li><strong>Comunicação:</strong> Responder a perguntas, comentários e solicitações de suporte</li>
+        <li><strong>Conformidade Legal:</strong> Cumprir obrigações legais e regulatórias</li>
+      </ul>
+    </div>
+
+    <!-- Cookies -->
+    <div class="content-section">
+      <h2><i class="fas fa-cookie-bite"></i> Cookies e Tecnologias Similares</h2>
+      <p>
+        Utilizamos cookies e tecnologias similares para melhorar sua experiência no site. Os cookies são pequenos arquivos de texto armazenados no seu dispositivo que nos permitem reconhecer você e lembrar suas preferências.
+      </p>
+
+      <h3>Tipos de Cookies que Usamos:</h3>
+      <ul>
+        <li><strong>Cookies Essenciais:</strong> Necessários para o funcionamento básico do site</li>
+        <li><strong>Cookies de Preferências:</strong> Lembram suas escolhas de idioma e tema</li>
+        <li><strong>Cookies de Análise:</strong> Nos ajudam a entender como você usa o site</li>
+      </ul>
+
+      <div class="highlight-box">
+        <p><strong><i class="fas fa-lightbulb"></i> Você pode controlar cookies:</strong> A maioria dos navegadores permite que você recuse cookies ou alerte quando um cookie está sendo enviado. No entanto, alguns recursos do site podem não funcionar corretamente sem cookies.</p>
+      </div>
+    </div>
+
+    <!-- Data Sharing -->
+    <div class="content-section">
+      <h2><i class="fas fa-share-alt"></i> Compartilhamento de Dados</h2>
+      <p>
+        <strong>Não vendemos suas informações pessoais.</strong> Podemos compartilhar suas informações apenas nas seguintes circunstâncias:
+      </p>
+      <ul>
+        <li><strong>Provedores de Serviços:</strong> Com empresas que nos ajudam a operar o site (hospedagem, análise)</li>
+        <li><strong>Requisitos Legais:</strong> Quando exigido por lei ou para proteger nossos direitos</li>
+        <li><strong>Transferências de Negócios:</strong> Em caso de fusão, aquisição ou venda de ativos</li>
+        <li><strong>Com Seu Consentimento:</strong> Quando você nos autoriza expressamente</li>
+      </ul>
+    </div>
+
+    <!-- Data Security -->
+    <div class="content-section">
+      <h2><i class="fas fa-lock"></i> Segurança dos Dados</h2>
+      <p>
+        Levamos a segurança de suas informações muito a sério. Implementamos medidas de segurança técnicas e organizacionais apropriadas para proteger seus dados contra acesso não autorizado, alteração, divulgação ou destruição.
+      </p>
+
+      <h3>Medidas de Segurança:</h3>
+      <ul>
+        <li>Criptografia SSL/TLS para transmissão de dados</li>
+        <li>Proteção contra ataques cibernéticos</li>
+        <li>Acesso restrito a informações pessoais</li>
+        <li>Monitoramento regular de vulnerabilidades</li>
+      </ul>
+
+      <div class="highlight-box">
+        <p><strong><i class="fas fa-exclamation-triangle"></i> Importante:</strong> Nenhum método de transmissão pela Internet ou armazenamento eletrônico é 100% seguro. Embora nos esforcemos para proteger suas informações, não podemos garantir segurança absoluta.</p>
+      </div>
+    </div>
+
+    <!-- Your Rights -->
+    <div class="content-section">
+      <h2><i class="fas fa-user-shield"></i> Seus Direitos</h2>
+      <p>Você tem os seguintes direitos em relação aos seus dados pessoais:</p>
+      <ul>
+        <li><strong>Acesso:</strong> Solicitar uma cópia dos dados que temos sobre você</li>
+        <li><strong>Correção:</strong> Solicitar a correção de informações imprecisas</li>
+        <li><strong>Exclusão:</strong> Solicitar a exclusão de suas informações pessoais</li>
+        <li><strong>Portabilidade:</strong> Receber seus dados em um formato estruturado e legível</li>
+        <li><strong>Objeção:</strong> Opor-se ao processamento de seus dados para certos fins</li>
+        <li><strong>Retirada de Consentimento:</strong> Retirar seu consentimento a qualquer momento</li>
+      </ul>
+
+      <p>Para exercer qualquer destes direitos, entre em contato conosco através do e-mail: <strong>info@geradoresbr.online</strong></p>
+    </div>
+
+    <!-- Children's Privacy -->
+    <div class="content-section">
+      <h2><i class="fas fa-child"></i> Privacidade de Menores</h2>
+      <p>
+        Nosso serviço não é direcionado a menores de 13 anos. Não coletamos intencionalmente informações pessoais de crianças menores de 13 anos. Se você é pai ou responsável e está ciente de que seu filho nos forneceu informações pessoais, entre em contato conosco para que possamos tomar as medidas necessárias.
+      </p>
+    </div>
+
+    <!-- Changes to Policy -->
+    <div class="content-section">
+      <h2><i class="fas fa-edit"></i> Alterações nesta Política</h2>
+      <p>
+        Podemos atualizar nossa Política de Privacidade periodicamente. Notificaremos você sobre quaisquer alterações publicando a nova Política de Privacidade nesta página e atualizando a data de "última atualização" no topo desta política.
+      </p>
+      <p>
+        Recomendamos que você revise esta Política de Privacidade periodicamente para quaisquer alterações. As alterações são efetivas quando publicadas nesta página.
+      </p>
+    </div>
+
+    <!-- Third-Party Links -->
+    <div class="content-section">
+      <h2><i class="fas fa-link"></i> Links para Sites de Terceiros</h2>
+      <p>
+        Nosso site pode conter links para sites de terceiros. Não somos responsáveis pelas práticas de privacidade ou pelo conteúdo desses sites. Recomendamos que você leia as políticas de privacidade de qualquer site de terceiros que você visitar.
+      </p>
+    </div>
+
+    <!-- LGPD Compliance -->
+    <div class="content-section">
+      <h2><i class="fas fa-gavel"></i> Conformidade com a LGPD</h2>
+      <p>
+        Esta Política de Privacidade está em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD)</strong> do Brasil. Respeitamos todos os direitos dos titulares de dados conforme estabelecido pela legislação brasileira.
+      </p>
+      <p>
+        Se você tiver dúvidas sobre como processamos seus dados pessoais ou quiser exercer seus direitos sob a LGPD, entre em contato conosco.
+      </p>
+    </div>
+
+    <!-- Contact Box -->
+    <div class="contact-box">
+      <h3><i class="fas fa-envelope"></i> Dúvidas sobre Privacidade?</h3>
+      <p>Se você tiver perguntas ou preocupações sobre esta Política de Privacidade, entre em contato conosco:</p>
+      <a href="mailto:info@geradoresbr.online" class="contact-email">
+        <i class="fas fa-paper-plane"></i>
+        info@geradoresbr.online
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="menu-footer">
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="about.html">Sobre nós</a>
+      <a href="contact.html">Contate-nos</a>
+    </div>
+    <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top-btn">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // Theme toggle
+      let isDark = false;
+      const themeToggle = document.getElementById('themeToggle');
+      
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+        
+        const icon = this.querySelector('i');
+        const text = this.querySelector('span');
+        
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+          text.textContent = 'Light';
+        } else {
+          icon.className = 'fas fa-moon';
+          text.textContent = 'Dark';
+        }
+      });
+
+      // Back to top
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    })();
+  </script>
+</body>
+</html>

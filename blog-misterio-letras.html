@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra os mistérios e curiosidades sobre as letras e alfabetos. Aprenda por que existem diferentes formatos e a história por trás delas.">
+  <meta name="keywords" content="história das letras, curiosidades letras, alfabeto, tipografia, letras russas, letras k y w">
+  <title>O Mistério das Letras: Por Que Elas São Tão Diferentes?</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.8;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Language Selector */
+    .language-selector {
+      position: relative;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: var(--transition);
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      right: 0;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      min-width: 150px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: var(--transition);
+      z-index: 1001;
+    }
+
+    .language-selector.active .lang-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: var(--transition);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .lang-option:last-child {
+      border-bottom: none;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .lang-option:first-child {
+      border-radius: 12px 12px 0 0;
+    }
+
+    .lang-option:hover {
+      background: var(--bg-tertiary);
+    }
+
+    .lang-option.active {
+      background: var(--gradient-button);
+      color: #fff;
+    }
+
+    .lang-flag {
+      font-size: 1.3rem;
+    }
+
+    .theme-toggle {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    /* Article Header */
+    .article-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 3rem 0;
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .article-category {
+      display: inline-block;
+      background: var(--gradient-button);
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .article-title {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1.2;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1.5rem;
+      padding: 0 1rem;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      color: var(--text-tertiary);
+      font-size: 0.95rem;
+    }
+
+    .article-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .article-meta-item i {
+      color: var(--accent-primary);
+    }
+
+    /* Language Badge */
+    .lang-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(34, 21, 224, 0.1);
+      color: var(--accent-primary);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 2px solid var(--accent-primary);
+    }
+
+    /* Article Content */
+    .article-content {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 2rem;
+    }
+
+    .article-content h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 3rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 3px solid var(--accent-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .article-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .article-content p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .article-content strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .article-content em {
+      font-style: italic;
+      color: var(--accent-primary);
+    }
+
+    /* Fun Fact Box */
+    .fun-fact-box {
+      background: linear-gradient(135deg, rgba(255, 193, 7, 0.1), rgba(255, 152, 0, 0.1));
+      border-left: 4px solid #ffc107;
+      padding: 2rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .fun-fact-box h4 {
+      color: #ff9800;
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .fun-fact-box p {
+      margin-bottom: 0;
+    }
+
+    /* Alphabet Display Box */
+    .alphabet-box {
+      background: var(--bg-tertiary);
+      border: 2px solid var(--border-light);
+      border-radius: 12px;
+      padding: 2rem;
+      margin: 2rem 0;
+      text-align: center;
+    }
+
+    .alphabet-box .letters {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.5rem;
+      color: var(--accent-primary);
+      margin: 1rem 0;
+    }
+
+    .alphabet-box .caption {
+      font-size: 0.9rem;
+      color: var(--text-tertiary);
+      font-style: italic;
+    }
+
+    /* Timeline Box */
+    .timeline-box {
+      background: var(--bg-tertiary);
+      border-left: 4px solid var(--accent-primary);
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin: 2rem 0;
+    }
+
+    .timeline-item {
+      margin-bottom: 1.5rem;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-item strong {
+      display: block;
+      color: var(--accent-primary);
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    /* CTA Box */
+    .cta-box {
+      background: var(--gradient-primary);
+      color: white;
+      border-radius: 20px;
+      padding: 3rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .cta-box h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    .cta-box p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+      color: white;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: white;
+      color: var(--accent-primary);
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 3px solid white;
+    }
+
+    .cta-button:hover {
+      background: transparent;
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Back to Blog Button */
+    .back-to-blog {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--bg-secondary);
+      color: var(--accent-hover);
+      border: 2px solid var(--border-light);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+      margin-bottom: 2rem;
+    }
+
+    .back-to-blog:hover {
+      background: var(--gradient-button);
+      color: white;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Share Section */
+    .share-section {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      margin-top: 3rem;
+    }
+
+    .share-section h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .share-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 2px solid;
+    }
+
+    .share-btn.twitter {
+      background: #1DA1F2;
+      color: white;
+      border-color: #1DA1F2;
+    }
+
+    .share-btn.twitter:hover {
+      background: #0d8bd9;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.facebook {
+      background: #4267B2;
+      color: white;
+      border-color: #4267B2;
+    }
+
+    .share-btn.facebook:hover {
+      background: #365899;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.whatsapp {
+      background: #25D366;
+      color: white;
+      border-color: #25D366;
+    }
+
+    .share-btn.whatsapp:hover {
+      background: #1ebc57;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent-primary);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-tertiary);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(177, 47, 247, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Language transition */
+    .lang-transition {
+      animation: langChange 0.3s ease;
+    }
+
+    @keyframes langChange {
+      0% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      50% {
+        opacity: 0.5;
+        transform: translateY(-5px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      .article-container {
+        padding: 2rem 1rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-content {
+        padding: 1.5rem;
+      }
+
+      .article-content h2 {
+        font-size: 1.6rem;
+      }
+
+      .alphabet-box .letters {
+        font-size: 1.5rem;
+        letter-spacing: 0.3rem;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="text-fonts.html">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+          <li><a href="symbols.html">Símbolos</a></li>
+          <li><a href="custom.html">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <!-- Language Selector -->
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" id="langBtn" aria-label="Select Language">
+            <span class="lang-flag" id="currentFlag">🇧🇷</span>
+            <span id="currentLang">PT</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-option" data-lang="pt">
+              <span class="lang-flag">🇧🇷</span>
+              <span>Português</span>
+            </div>
+            <div class="lang-option" data-lang="en">
+              <span class="lang-flag">🇺🇸</span>
+              <span>English</span>
+            </div>
+            <div class="lang-option" data-lang="es">
+              <span class="lang-flag">🇪🇸</span>
+              <span>Español</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <span>Dark</span>
+        </button>
+        <button class="mobile-menu-icon" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Article -->
+  <div class="article-container">
+    <a href="blog.html" class="back-to-blog">
+      <i class="fas fa-arrow-left"></i>
+      <span data-i18n="back">Voltar ao Blog</span>
+    </a>
+
+    <!-- Article Header -->
+    <div class="article-header">
+      <span class="article-category"><i class="fas fa-history"></i> <span data-i18n="category">CURIOSIDADES</span></span>
+      <h1 class="article-title" data-i18n="title">O Mistério das Letras: Por Que Elas São Tão Diferentes?</h1>
+      <div class="article-meta">
+        <span class="article-meta-item">
+          <i class="fas fa-calendar-alt"></i>
+          <span data-i18n="date">19 de Fevereiro, 2026</span>
+        </span>
+        <span class="article-meta-item">
+          <i class="fas fa-clock"></i>
+          <span data-i18n="readtime">7 min de leitura</span>
+        </span>
+        <span class="lang-badge">
+          <i class="fas fa-globe"></i>
+          <span data-i18n="multilang">Disponível em 3 idiomas</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Article Content -->
+    <div class="article-content">
+      <section id="intro">
+        <p data-i18n="intro">Já parou pra pensar nisso? A gente vive cercado por letras de todos os tipos e nunca questiona. Na real, essa diversidade toda existe por causa da história, da tecnologia e até da arte. Cada fonte carrega um pouco da época em que foi criada.</p>
+      </section>
+
+      <section id="formatos">
+        <h2><i class="fas fa-font"></i> <span data-i18n="h2-1">Porque existem diferentes formatos de letras?</span></h2>
+        
+        <p data-i18n="p1">As letras evoluíram ao longo de milênios. Tudo começou com símbolos simples esculpidos em pedra pelos antigos. Com o passar do tempo, esses símbolos foram se transformando para se adequar às diferentes necessidades e tecnologias disponíveis.</p>
+
+        <div class="timeline-box">
+          <div class="timeline-item">
+            <strong data-i18n="timeline1-title">📜 Antiguidade (3000 a.C. - 500 d.C.)</strong>
+            <p data-i18n="timeline1-text">Hieróglifos egípcios, escrita cuneiforme e alfabeto fenício. Letras esculpidas em pedra e papiro.</p>
+          </div>
+          <div class="timeline-item">
+            <strong data-i18n="timeline2-title">✍️ Idade Média (500 - 1450)</strong>
+            <p data-i18n="timeline2-text">Manuscritos feitos à mão por monges. Cada escriba tinha seu próprio estilo de caligrafia.</p>
+          </div>
+          <div class="timeline-item">
+            <strong data-i18n="timeline3-title">🖨️ Era da Imprensa (1450 - 1900)</strong>
+            <p data-i18n="timeline3-text">Gutenberg inventa a imprensa. Surgem as primeiras tipografias padronizadas.</p>
+          </div>
+          <div class="timeline-item">
+            <strong data-i18n="timeline4-title">💻 Era Digital (1900 - Hoje)</strong>
+            <p data-i18n="timeline4-text">Máquinas de escrever, computadores e fontes digitais. Milhares de estilos disponíveis.</p>
+          </div>
+        </div>
+
+        <p data-i18n="p2">As letras mais antigas imitavam a caligrafia manual. Depois vieram as máquinas de escrever, que exigiam letras com espaçamento igual. Por fim, os computadores liberaram a criatividade total – hoje existem milhares de fontes diferentes!</p>
+
+        <div class="fun-fact-box">
+          <h4><i class="fas fa-lightbulb"></i> <span data-i18n="fact1-title">Curiosidade Fascinante</span></h4>
+          <p data-i18n="fact1-text">A fonte Times New Roman foi criada em 1931 especificamente para o jornal The Times de Londres. O objetivo era criar uma fonte que fosse legível mesmo em papel de jornal de baixa qualidade!</p>
+        </div>
+      </section>
+
+      <section id="kyw">
+        <h2><i class="fas fa-question-circle"></i> <span data-i18n="h2-2">Por que as letras K, Y e W são diferentes?</span></h2>
+        
+        <div class="alphabet-box">
+          <div class="letters">K Y W</div>
+          <div class="caption" data-i18n="alphabet-caption">As três letras "estrangeiras" do alfabeto português</div>
+        </div>
+
+        <p data-i18n="p3">Essas três sempre causam curiosidade. No português, elas não são nativas da nossa língua – entraram depois, principalmente por causa de palavras estrangeiras e nomes próprios. Por isso meio que "estranhamos" quando aparecem.</p>
+
+        <p data-i18n="p4">A história é interessante: até 1943, o alfabeto português oficial tinha apenas 23 letras. O K, Y e W eram considerados "letras estrangeiras" e só eram usados em palavras de origem estrangeira, como "kilômetro", "yoga" e "web".</p>
+
+        <div class="fun-fact-box">
+          <h4><i class="fas fa-star"></i> <span data-i18n="fact2-title">Marco Histórico</span></h4>
+          <p data-i18n="fact2-text">Em 2009, com o Acordo Ortográfico, o K, Y e W foram oficialmente incorporados ao alfabeto português, que passou a ter 26 letras. Hoje fazem parte oficial do nosso alfabeto, então já estão mais do que bem-vindas!</p>
+        </div>
+
+        <p data-i18n="p5">Alguns usos comuns dessas letras:</p>
+        <ul>
+          <li data-i18n="li1"><strong>K:</strong> Quilômetro, ketchup, karaokê, karma</li>
+          <li data-i18n="li2"><strong>Y:</strong> Yoga, byte, yakisoba, hobby</li>
+          <li data-i18n="li3"><strong>W:</strong> Web, show, software, windsurf</li>
+        </ul>
+      </section>
+
+      <section id="russo">
+        <h2><i class="fas fa-globe-europe"></i> <span data-i18n="h2-3">Por que as letras russas são diferentes?</span></h2>
+        
+        <div class="alphabet-box">
+          <div class="letters">А Б В Г Д Е Ж З</div>
+          <div class="caption" data-i18n="alphabet-caption2">Alfabeto Cirílico - parece familiar, mas é diferente</div>
+        </div>
+
+        <p data-i18n="p6">Elas são de outra família, a cirílica. Foi criada há séculos pra escrever as línguas eslavas. Algumas letras lembram as nossas, mas têm sons completamente diferentes. É tipo um primo distante do nosso alfabeto – parece familiar, mas é outra história.</p>
+
+        <p data-i18n="p7">O alfabeto cirílico foi desenvolvido no século IX pelos irmãos Cirilo e Metódio, missionários bizantinos. Eles basearam o novo alfabeto no grego, mas adaptaram para representar os sons das línguas eslavas.</p>
+
+        <div class="fun-fact-box">
+          <h4><i class="fas fa-exclamation-triangle"></i> <span data-i18n="fact3-title">Falsos Amigos</span></h4>
+          <p data-i18n="fact3-text">Cuidado! A letra "P" no russo cirílico é pronunciada como nosso "R"! E o "B" cirílico soa como nosso "V". Por isso é tão confuso para quem está acostumado com o alfabeto latino.</p>
+        </div>
+
+        <p data-i18n="p8">Algumas comparações interessantes:</p>
+        <ul>
+          <li data-i18n="li4"><strong>А (cirílico)</strong> = A (latino) - <em>Mesmo som!</em></li>
+          <li data-i18n="li5"><strong>Р (cirílico)</strong> = R (latino) - <em>Parece P mas soa como R</em></li>
+          <li data-i18n="li6"><strong>Н (cirílico)</strong> = N (latino) - <em>Parece H mas soa como N</em></li>
+          <li data-i18n="li7"><strong>В (cirílico)</strong> = V (latino) - <em>Parece B mas soa como V</em></li>
+        </ul>
+
+        <p data-i18n="p9">Hoje, o alfabeto cirílico é usado por mais de 250 milhões de pessoas em vários países, incluindo Rússia, Ucrânia, Bulgária, Sérvia e muitos outros.</p>
+      </section>
+
+      <section id="conclusao">
+        <h2><i class="fas fa-book-open"></i> <span data-i18n="h2-4">Conclusão: Um Mundo de Letras</span></h2>
+        
+        <p data-i18n="p10">As letras são muito mais do que simples símbolos – elas carregam história, cultura e evolução humana. Cada alfabeto, cada fonte, cada estilo conta uma história diferente sobre a época e o povo que o criou.</p>
+
+        <p data-i18n="p11">Da próxima vez que você usar letras diferentes para personalizar seu perfil ou criar um texto estilizado, lembre-se: você está participando de uma tradição milenar de transformar a escrita em arte!</p>
+      </section>
+
+      <!-- CTA Box -->
+      <div class="cta-box">
+        <h3><i class="fas fa-magic"></i> <span data-i18n="cta-title">Crie Suas Próprias Letras Diferentes!</span></h3>
+        <p data-i18n="cta-text">Explore milhares de estilos e transforme seus textos agora mesmo!</p>
+        <a href="index.html" class="cta-button">
+          <i class="fas fa-pencil-alt"></i>
+          <span data-i18n="cta-button">Começar Agora</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Share Section -->
+    <div class="share-section">
+      <h3><i class="fas fa-share-alt"></i> <span data-i18n="share-title">Gostou do artigo? Compartilhe!</span></h3>
+      <div class="share-buttons">
+        <a href="https://twitter.com/intent/tweet?text=O Mistério das Letras&url=" class="share-btn twitter" target="_blank" rel="noopener">
+          <i class="fab fa-twitter"></i>
+          Twitter
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=" class="share-btn facebook" target="_blank" rel="noopener">
+          <i class="fab fa-facebook-f"></i>
+          Facebook
+        </a>
+        <a href="https://wa.me/?text=O Mistério das Letras " class="share-btn whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="menu-footer">
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="about.html">Sobre nós</a>
+      <a href="contact.html">Contate-nos</a>
+    </div>
+    <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // ============================================
+      // MULTILINGUAL SYSTEM
+      // ============================================
+
+      const translations = {
+        pt: {
+          'back': 'Voltar ao Blog',
+          'category': 'CURIOSIDADES',
+          'title': 'O Mistério das Letras: Por Que Elas São Tão Diferentes?',
+          'date': '19 de Fevereiro, 2026',
+          'readtime': '7 min de leitura',
+          'multilang': 'Disponível em 3 idiomas',
+          'intro': 'Já parou pra pensar nisso? A gente vive cercado por letras de todos os tipos e nunca questiona. Na real, essa diversidade toda existe por causa da história, da tecnologia e até da arte. Cada fonte carrega um pouco da época em que foi criada.',
+          'h2-1': 'Porque existem diferentes formatos de letras?',
+          'p1': 'As letras evoluíram ao longo de milênios. Tudo começou com símbolos simples esculpidos em pedra pelos antigos. Com o passar do tempo, esses símbolos foram se transformando para se adequar às diferentes necessidades e tecnologias disponíveis.',
+          'timeline1-title': '📜 Antiguidade (3000 a.C. - 500 d.C.)',
+          'timeline1-text': 'Hieróglifos egípcios, escrita cuneiforme e alfabeto fenício. Letras esculpidas em pedra e papiro.',
+          'timeline2-title': '✍️ Idade Média (500 - 1450)',
+          'timeline2-text': 'Manuscritos feitos à mão por monges. Cada escriba tinha seu próprio estilo de caligrafia.',
+          'timeline3-title': '🖨️ Era da Imprensa (1450 - 1900)',
+          'timeline3-text': 'Gutenberg inventa a imprensa. Surgem as primeiras tipografias padronizadas.',
+          'timeline4-title': '💻 Era Digital (1900 - Hoje)',
+          'timeline4-text': 'Máquinas de escrever, computadores e fontes digitais. Milhares de estilos disponíveis.',
+          'p2': 'As letras mais antigas imitavam a caligrafia manual. Depois vieram as máquinas de escrever, que exigiam letras com espaçamento igual. Por fim, os computadores liberaram a criatividade total – hoje existem milhares de fontes diferentes!',
+          'fact1-title': 'Curiosidade Fascinante',
+          'fact1-text': 'A fonte Times New Roman foi criada em 1931 especificamente para o jornal The Times de Londres. O objetivo era criar uma fonte que fosse legível mesmo em papel de jornal de baixa qualidade!',
+          'h2-2': 'Por que as letras K, Y e W são diferentes?',
+          'alphabet-caption': 'As três letras "estrangeiras" do alfabeto português',
+          'p3': 'Essas três sempre causam curiosidade. No português, elas não são nativas da nossa língua – entraram depois, principalmente por causa de palavras estrangeiras e nomes próprios. Por isso meio que "estranhamos" quando aparecem.',
+          'p4': 'A história é interessante: até 1943, o alfabeto português oficial tinha apenas 23 letras. O K, Y e W eram considerados "letras estrangeiras" e só eram usados em palavras de origem estrangeira, como "kilômetro", "yoga" e "web".',
+          'fact2-title': 'Marco Histórico',
+          'fact2-text': 'Em 2009, com o Acordo Ortográfico, o K, Y e W foram oficialmente incorporados ao alfabeto português, que passou a ter 26 letras. Hoje fazem parte oficial do nosso alfabeto, então já estão mais do que bem-vindas!',
+          'p5': 'Alguns usos comuns dessas letras:',
+          'li1': '<strong>K:</strong> Quilômetro, ketchup, karaokê, karma',
+          'li2': '<strong>Y:</strong> Yoga, byte, yakisoba, hobby',
+          'li3': '<strong>W:</strong> Web, show, software, windsurf',
+          'h2-3': 'Por que as letras russas são diferentes?',
+          'alphabet-caption2': 'Alfabeto Cirílico - parece familiar, mas é diferente',
+          'p6': 'Elas são de outra família, a cirílica. Foi criada há séculos pra escrever as línguas eslavas. Algumas letras lembram as nossas, mas têm sons completamente diferentes. É tipo um primo distante do nosso alfabeto – parece familiar, mas é outra história.',
+          'p7': 'O alfabeto cirílico foi desenvolvido no século IX pelos irmãos Cirilo e Metódio, missionários bizantinos. Eles basearam o novo alfabeto no grego, mas adaptaram para representar os sons das línguas eslavas.',
+          'fact3-title': 'Falsos Amigos',
+          'fact3-text': 'Cuidado! A letra "P" no russo cirílico é pronunciada como nosso "R"! E o "B" cirílico soa como nosso "V". Por isso é tão confuso para quem está acostumado com o alfabeto latino.',
+          'p8': 'Algumas comparações interessantes:',
+          'li4': '<strong>А (cirílico)</strong> = A (latino) - <em>Mesmo som!</em>',
+          'li5': '<strong>Р (cirílico)</strong> = R (latino) - <em>Parece P mas soa como R</em>',
+          'li6': '<strong>Н (cirílico)</strong> = N (latino) - <em>Parece H mas soa como N</em>',
+          'li7': '<strong>В (cirílico)</strong> = V (latino) - <em>Parece B mas soa como V</em>',
+          'p9': 'Hoje, o alfabeto cirílico é usado por mais de 250 milhões de pessoas em vários países, incluindo Rússia, Ucrânia, Bulgária, Sérvia e muitos outros.',
+          'h2-4': 'Conclusão: Um Mundo de Letras',
+          'p10': 'As letras são muito mais do que simples símbolos – elas carregam história, cultura e evolução humana. Cada alfabeto, cada fonte, cada estilo conta uma história diferente sobre a época e o povo que o criou.',
+          'p11': 'Da próxima vez que você usar letras diferentes para personalizar seu perfil ou criar um texto estilizado, lembre-se: você está participando de uma tradição milenar de transformar a escrita em arte!',
+          'cta-title': 'Crie Suas Próprias Letras Diferentes!',
+          'cta-text': 'Explore milhares de estilos e transforme seus textos agora mesmo!',
+          'cta-button': 'Começar Agora',
+          'share-title': 'Gostou do artigo? Compartilhe!'
+        },
+        en: {
+          'back': 'Back to Blog',
+          'category': 'CURIOSITIES',
+          'title': 'The Mystery of Letters: Why Are They So Different?',
+          'date': 'February 19, 2026',
+          'readtime': '7 min read',
+          'multilang': 'Available in 3 languages',
+          'intro': 'Ever thought about this? We live surrounded by all types of letters and never question it. In reality, all this diversity exists because of history, technology, and even art. Each font carries a bit of the era in which it was created.',
+          'h2-1': 'Why do different letter formats exist?',
+          'p1': 'Letters evolved over millennia. It all started with simple symbols carved in stone by the ancients. Over time, these symbols transformed to fit different needs and available technologies.',
+          'timeline1-title': '📜 Antiquity (3000 BC - 500 AD)',
+          'timeline1-text': 'Egyptian hieroglyphs, cuneiform writing, and Phoenician alphabet. Letters carved in stone and papyrus.',
+          'timeline2-title': '✍️ Middle Ages (500 - 1450)',
+          'timeline2-text': 'Manuscripts made by hand by monks. Each scribe had their own calligraphy style.',
+          'timeline3-title': '🖨️ Printing Era (1450 - 1900)',
+          'timeline3-text': 'Gutenberg invents the printing press. First standardized typographies emerge.',
+          'timeline4-title': '💻 Digital Era (1900 - Today)',
+          'timeline4-text': 'Typewriters, computers, and digital fonts. Thousands of styles available.',
+          'p2': 'The oldest letters imitated manual calligraphy. Then came typewriters, which required letters with equal spacing. Finally, computers freed total creativity – today there are thousands of different fonts!',
+          'fact1-title': 'Fascinating Curiosity',
+          'fact1-text': 'Times New Roman font was created in 1931 specifically for The Times newspaper in London. The goal was to create a font that would be legible even on low-quality newsprint!',
+          'h2-2': 'Why are the letters K, Y, and W different?',
+          'alphabet-caption': 'The three "foreign" letters in Portuguese alphabet',
+          'p3': 'These three always spark curiosity. In Portuguese, they are not native to our language – they came later, mainly because of foreign words and proper names. That\'s why we find them somewhat strange.',
+          'p4': 'The story is interesting: until 1943, the official Portuguese alphabet had only 23 letters. K, Y, and W were considered "foreign letters" and were only used in words of foreign origin, like "kilometer," "yoga," and "web."',
+          'fact2-title': 'Historical Milestone',
+          'fact2-text': 'In 2009, with the Orthographic Agreement, K, Y, and W were officially incorporated into the Portuguese alphabet, which now has 26 letters. Today they are an official part of our alphabet, so they are more than welcome!',
+          'p5': 'Some common uses of these letters:',
+          'li1': '<strong>K:</strong> Kilometer, ketchup, karaoke, karma',
+          'li2': '<strong>Y:</strong> Yoga, byte, yakisoba, hobby',
+          'li3': '<strong>W:</strong> Web, show, software, windsurf',
+          'h2-3': 'Why are Russian letters different?',
+          'alphabet-caption2': 'Cyrillic Alphabet - looks familiar but is different',
+          'p6': 'They belong to another family, Cyrillic. It was created centuries ago to write Slavic languages. Some letters look like ours but have completely different sounds. It\'s like a distant cousin of our alphabet – looks familiar but is another story.',
+          'p7': 'The Cyrillic alphabet was developed in the 9th century by brothers Cyril and Methodius, Byzantine missionaries. They based the new alphabet on Greek but adapted it to represent the sounds of Slavic languages.',
+          'fact3-title': 'False Friends',
+          'fact3-text': 'Watch out! The letter "P" in Russian Cyrillic is pronounced like our "R"! And the Cyrillic "B" sounds like our "V". That\'s why it\'s so confusing for those accustomed to the Latin alphabet.',
+          'p8': 'Some interesting comparisons:',
+          'li4': '<strong>А (Cyrillic)</strong> = A (Latin) - <em>Same sound!</em>',
+          'li5': '<strong>Р (Cyrillic)</strong> = R (Latin) - <em>Looks like P but sounds like R</em>',
+          'li6': '<strong>Н (Cyrillic)</strong> = N (Latin) - <em>Looks like H but sounds like N</em>',
+          'li7': '<strong>В (Cyrillic)</strong> = V (Latin) - <em>Looks like B but sounds like V</em>',
+          'p9': 'Today, the Cyrillic alphabet is used by over 250 million people in various countries, including Russia, Ukraine, Bulgaria, Serbia, and many others.',
+          'h2-4': 'Conclusion: A World of Letters',
+          'p10': 'Letters are much more than simple symbols – they carry history, culture, and human evolution. Each alphabet, each font, each style tells a different story about the era and people who created it.',
+          'p11': 'Next time you use different letters to customize your profile or create a stylized text, remember: you are participating in a millennial tradition of transforming writing into art!',
+          'cta-title': 'Create Your Own Different Letters!',
+          'cta-text': 'Explore thousands of styles and transform your texts right now!',
+          'cta-button': 'Start Now',
+          'share-title': 'Liked the article? Share it!'
+        },
+        es: {
+          'back': 'Volver al Blog',
+          'category': 'CURIOSIDADES',
+          'title': 'El Misterio de las Letras: ¿Por Qué Son Tan Diferentes?',
+          'date': '19 de Febrero, 2026',
+          'readtime': '7 min de lectura',
+          'multilang': 'Disponible en 3 idiomas',
+          'intro': '¿Alguna vez pensaste en esto? Vivimos rodeados de todo tipo de letras y nunca cuestionamos. En realidad, toda esta diversidad existe por la historia, la tecnología e incluso el arte. Cada fuente lleva un poco de la época en que fue creada.',
+          'h2-1': '¿Por qué existen diferentes formatos de letras?',
+          'p1': 'Las letras evolucionaron a lo largo de milenios. Todo comenzó con símbolos simples tallados en piedra por los antiguos. Con el tiempo, estos símbolos se transformaron para adaptarse a diferentes necesidades y tecnologías disponibles.',
+          'timeline1-title': '📜 Antigüedad (3000 a.C. - 500 d.C.)',
+          'timeline1-text': 'Jeroglíficos egipcios, escritura cuneiforme y alfabeto fenicio. Letras talladas en piedra y papiro.',
+          'timeline2-title': '✍️ Edad Media (500 - 1450)',
+          'timeline2-text': 'Manuscritos hechos a mano por monjes. Cada escriba tenía su propio estilo de caligrafía.',
+          'timeline3-title': '🖨️ Era de la Imprenta (1450 - 1900)',
+          'timeline3-text': 'Gutenberg inventa la imprenta. Surgen las primeras tipografías estandarizadas.',
+          'timeline4-title': '💻 Era Digital (1900 - Hoy)',
+          'timeline4-text': 'Máquinas de escribir, computadoras y fuentes digitales. Miles de estilos disponibles.',
+          'p2': 'Las letras más antiguas imitaban la caligrafía manual. Luego vinieron las máquinas de escribir, que requerían letras con espaciado igual. Finalmente, las computadoras liberaron la creatividad total – ¡hoy existen miles de fuentes diferentes!',
+          'fact1-title': 'Curiosidad Fascinante',
+          'fact1-text': '¡La fuente Times New Roman fue creada en 1931 específicamente para el periódico The Times de Londres. El objetivo era crear una fuente que fuera legible incluso en papel de periódico de baja calidad!',
+          'h2-2': '¿Por qué las letras K, Y y W son diferentes?',
+          'alphabet-caption': 'Las tres letras "extranjeras" del alfabeto portugués',
+          'p3': 'Estas tres siempre causan curiosidad. En portugués, no son nativas de nuestra lengua – entraron después, principalmente por palabras extranjeras y nombres propios. Por eso nos resultan algo extrañas.',
+          'p4': 'La historia es interesante: hasta 1943, el alfabeto portugués oficial tenía solo 23 letras. K, Y y W eran consideradas "letras extranjeras" y solo se usaban en palabras de origen extranjero, como "kilómetro", "yoga" y "web".',
+          'fact2-title': 'Hito Histórico',
+          'fact2-text': 'En 2009, con el Acuerdo Ortográfico, K, Y y W fueron oficialmente incorporadas al alfabeto portugués, que pasó a tener 26 letras. ¡Hoy forman parte oficial de nuestro alfabeto, así que son más que bienvenidas!',
+          'p5': 'Algunos usos comunes de estas letras:',
+          'li1': '<strong>K:</strong> Kilómetro, ketchup, karaoke, karma',
+          'li2': '<strong>Y:</strong> Yoga, byte, yakisoba, hobby',
+          'li3': '<strong>W:</strong> Web, show, software, windsurf',
+          'h2-3': '¿Por qué las letras rusas son diferentes?',
+          'alphabet-caption2': 'Alfabeto Cirílico - parece familiar pero es diferente',
+          'p6': 'Pertenecen a otra familia, la cirílica. Fue creada hace siglos para escribir las lenguas eslavas. Algunas letras se parecen a las nuestras, pero tienen sonidos completamente diferentes. Es como un primo lejano de nuestro alfabeto – parece familiar, pero es otra historia.',
+          'p7': 'El alfabeto cirílico fue desarrollado en el siglo IX por los hermanos Cirilo y Metodio, misioneros bizantinos. Basaron el nuevo alfabeto en el griego pero lo adaptaron para representar los sonidos de las lenguas eslavas.',
+          'fact3-title': 'Falsos Amigos',
+          'fact3-text': '¡Cuidado! ¡La letra "P" en el cirílico ruso se pronuncia como nuestra "R"! Y la "B" cirílica suena como nuestra "V". Por eso es tan confuso para quienes están acostumbrados al alfabeto latino.',
+          'p8': 'Algunas comparaciones interesantes:',
+          'li4': '<strong>А (cirílico)</strong> = A (latino) - <em>¡Mismo sonido!</em>',
+          'li5': '<strong>Р (cirílico)</strong> = R (latino) - <em>Parece P pero suena como R</em>',
+          'li6': '<strong>Н (cirílico)</strong> = N (latino) - <em>Parece H pero suena como N</em>',
+          'li7': '<strong>В (cirílico)</strong> = V (latino) - <em>Parece B pero suena como V</em>',
+          'p9': 'Hoy, el alfabeto cirílico es usado por más de 250 millones de personas en varios países, incluyendo Rusia, Ucrania, Bulgaria, Serbia y muchos otros.',
+          'h2-4': 'Conclusión: Un Mundo de Letras',
+          'p10': 'Las letras son mucho más que simples símbolos – llevan historia, cultura y evolución humana. Cada alfabeto, cada fuente, cada estilo cuenta una historia diferente sobre la época y el pueblo que lo creó.',
+          'p11': '¡La próxima vez que uses letras diferentes para personalizar tu perfil o crear un texto estilizado, recuerda: estás participando en una tradición milenaria de transformar la escritura en arte!',
+          'cta-title': '¡Crea Tus Propias Letras Diferentes!',
+          'cta-text': '¡Explora miles de estilos y transforma tus textos ahora mismo!',
+          'cta-button': 'Comenzar Ahora',
+          'share-title': '¿Te gustó el artículo? ¡Compártelo!'
+        }
+      };
+
+      const languageFlags = {
+        pt: '🇧🇷',
+        en: '🇺🇸',
+        es: '🇪🇸'
+      };
+
+      const languageCodes = {
+        pt: 'PT',
+        en: 'EN',
+        es: 'ES'
+      };
+
+      let currentLanguage = localStorage.getItem('articleLanguage') || 'pt';
+
+      function changeLanguage(lang) {
+        currentLanguage = lang;
+        localStorage.setItem('articleLanguage', lang);
+        
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es-ES' : 'en-US';
+        document.body.classList.add('lang-transition');
+
+        // Update all text elements
+        document.querySelectorAll('[data-i18n]').forEach(element => {
+          const key = element.getAttribute('data-i18n');
+          if (translations[lang][key]) {
+            // Use innerHTML for elements that may contain HTML
+            if (key.startsWith('li') || key.startsWith('timeline') || key.startsWith('fact')) {
+              element.innerHTML = translations[lang][key];
+            } else {
+              element.textContent = translations[lang][key];
+            }
+          }
+        });
+
+        document.getElementById('currentFlag').textContent = languageFlags[lang];
+        document.getElementById('currentLang').textContent = languageCodes[lang];
+
+        document.querySelectorAll('.lang-option').forEach(option => {
+          option.classList.remove('active');
+          if (option.getAttribute('data-lang') === lang) {
+            option.classList.add('active');
+          }
+        });
+
+        setTimeout(() => {
+          document.body.classList.remove('lang-transition');
+        }, 300);
+
+        document.getElementById('languageSelector').classList.remove('active');
+      }
+
+      // Initialize language
+      changeLanguage(currentLanguage);
+
+      // Language selector events
+      document.getElementById('langBtn').addEventListener('click', function(e) {
+        e.stopPropagation();
+        document.getElementById('languageSelector').classList.toggle('active');
+      });
+
+      document.querySelectorAll('.lang-option').forEach(option => {
+        option.addEventListener('click', function() {
+          const lang = this.getAttribute('data-lang');
+          changeLanguage(lang);
+        });
+      });
+
+      document.addEventListener('click', function(e) {
+        const selector = document.getElementById('languageSelector');
+        if (!selector.contains(e.target)) {
+          selector.classList.remove('active');
+        }
+      });
+
+      // Theme toggle
+      let isDark = false;
+      const themeToggle = document.getElementById('themeToggle');
+      
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+        
+        const icon = this.querySelector('i');
+        const text = this.querySelector('span');
+        
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+          text.textContent = 'Light';
+        } else {
+          icon.className = 'fas fa-moon';
+          text.textContent = 'Dark';
+        }
+      });
+
+      // Back to top
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    })();
+  </script>
+</body>
+</html>

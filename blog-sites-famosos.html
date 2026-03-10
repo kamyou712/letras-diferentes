@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conheça os principais sites de letras diferentes: Invertexto, 4devs, Messletters, Piliapp e mais. Guia completo com reviews e comparações.">
+  <meta name="keywords" content="invertexto letras diferentes, 4devs letras, messletters, piliapp, sites de fontes">
+  <title>Principais Sites de Letras Diferentes: Invertexto, 4devs, Messletters 2026</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #f8f9fa;
+      --bg-secondary: #ffffff;
+      --bg-card: #fafbfc;
+      --text-primary: #2d3748;
+      --text-secondary: #4a5568;
+      --text-light: #718096;
+      --accent: #667eea;
+      --accent-light: #764ba2;
+      --border: #e2e8f0;
+      --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+    }
+
+    .dark {
+      --bg-primary: #1a202c;
+      --bg-secondary: #2d3748;
+      --bg-card: #374151;
+      --text-primary: #f7fafc;
+      --text-secondary: #e2e8f0;
+      --text-light: #cbd5e0;
+      --border: #4a5568;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.7;
+      transition: all 0.3s ease;
+    }
+
+    /* Header - Same as blog.html */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1500px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: all 0.3s ease;
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover,
+    .header__bottom--menu ul li a.active {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .language-selector {
+      position: relative;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      right: 0;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      box-shadow: var(--shadow-lg);
+      min-width: 150px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: all 0.3s ease;
+      z-index: 1001;
+    }
+
+    .language-selector.active .lang-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: all 0.3s ease;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lang-option:last-child {
+      border-bottom: none;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .lang-option:first-child {
+      border-radius: 12px 12px 0 0;
+    }
+
+    .lang-option:hover {
+      background: var(--bg-card);
+    }
+
+    .lang-option.active {
+      background: var(--gradient-primary);
+      color: #fff;
+    }
+
+    .lang-flag {
+      font-size: 1.0rem;
+    }
+
+    .theme-toggle {
+      margin-left: 0.75rem;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+      padding: 0.5rem;
+    }
+
+    /* Mobile Menu */
+    .mobile-menu-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 999;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .mobile-menu-overlay.active {
+      display: block;
+      opacity: 1;
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 280px;
+      height: 100vh;
+      background: var(--bg-secondary);
+      box-shadow: -4px 0 20px rgba(0, 0, 0, 0.2);
+      z-index: 1000;
+      transition: right 0.3s ease;
+      overflow-y: auto;
+    }
+
+    .mobile-menu.active {
+      display: block;
+      right: 0;
+    }
+
+    .mobile-menu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem;
+      border-bottom: 1px solid var(--border);
+      background: var(--gradient-primary);
+      color: white;
+    }
+
+    .mobile-menu-header h3 {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+
+    .mobile-menu-close {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+      padding: 0.5rem;
+    }
+
+    .mobile-menu-content {
+      padding: 1rem 0;
+    }
+
+    .mobile-menu-content ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .mobile-menu-content ul li {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-menu-content ul li a {
+      display: block;
+      padding: 1rem 1.5rem;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .mobile-menu-content ul li a:hover,
+    .mobile-menu-content ul li a.active {
+      background: var(--bg-card);
+      color: var(--accent);
+      padding-left: 2rem;
+    }
+
+    /* Container */
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      margin-bottom: 2rem;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      transition: all 0.3s;
+    }
+
+    .back-link:hover {
+      background: var(--bg-card);
+    }
+
+    /* Article Header */
+    .article-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 2rem;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .category {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--accent), var(--accent-light));
+      color: white;
+      padding: 0.4rem 1rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 1rem;
+      line-height: 1.3;
+    }
+
+    .meta {
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+
+    /* Article Content */
+    .article-content {
+      background: var(--bg-secondary);
+      padding: 2.5rem;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 2.5rem 0 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 3px solid var(--accent);
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    h3 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin: 2rem 0 1rem;
+    }
+
+    p {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.25rem;
+      line-height: 1.8;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 2px solid transparent;
+      transition: all 0.3s;
+    }
+
+    a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    /* Site Cards */
+    .site-cards {
+      display: grid;
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .site-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: all 0.3s;
+    }
+
+    .site-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--accent);
+    }
+
+    .site-card h4 {
+      color: var(--accent);
+      font-size: 1.3rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .site-card p {
+      margin-bottom: 0.75rem;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .feature-tag {
+      background: rgba(102, 126, 234, 0.1);
+      color: var(--accent);
+      padding: 0.3rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    /* Info Box */
+    .info-box {
+      background: linear-gradient(135deg, rgba(102, 126, 234, 0.08), rgba(118, 75, 162, 0.08));
+      border-left: 4px solid var(--accent);
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin: 2rem 0;
+    }
+
+    .info-box h4 {
+      color: var(--accent);
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* CTA */
+    .cta {
+      background: linear-gradient(135deg, var(--accent), var(--accent-light));
+      color: white;
+      padding: 2.5rem;
+      border-radius: 12px;
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .cta h3 {
+      color: white;
+      margin: 0 0 1rem 0;
+    }
+
+    .cta p {
+      color: rgba(255, 255, 255, 0.95);
+      margin-bottom: 1.5rem;
+    }
+
+    .cta-button {
+      background: white;
+      color: var(--accent);
+      padding: 0.9rem 2rem;
+      border-radius: 30px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.3s;
+      border: none;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Footer - Same as blog.html */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-light);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-light));
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow);
+      transition: all 0.3s ease;
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      .article-content {
+        padding: 1.5rem;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header - Same as blog.html -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html" class="active">Blog</a></li>
+          <li><a href="text-fonts.html">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+          <li><a href="symbols.html">Símbolos</a></li>
+          <li><a href="custom.html">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" id="langBtn" aria-label="Select Language">
+            <span class="lang-flag" id="currentFlag">🇧🇷</span>
+            <span id="currentLang">PT</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-option active" data-lang="pt">
+              <span class="lang-flag">🇧🇷</span>
+              <span>Português</span>
+            </div>
+            <div class="lang-option" data-lang="en">
+              <span class="lang-flag">🇺🇸</span>
+              <span>English</span>
+            </div>
+            <div class="lang-option" data-lang="es">
+              <span class="lang-flag">🇪🇸</span>
+              <span>Español</span>
+            </div>
+          </div>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <span>Dark</span>
+        </button>
+        <button class="mobile-menu-icon" id="mobileMenuIcon" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+  <!-- Mobile Menu Sidebar -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-header">
+      <h3>Menu</h3>
+      <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    <div class="mobile-menu-content">
+      <ul>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="text-fonts.html">Fontes De Texto</a></li>
+        <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+        <li><a href="symbols.html">Símbolos</a></li>
+        <li><a href="custom.html">Personalizadas</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container">
+    <a href="blog.html" class="back-link">
+      <i class="fas fa-arrow-left"></i> Voltar ao Blog
+    </a>
+
+    <!-- Article Header -->
+    <div class="article-header">
+      <span class="category"><i class="fas fa-globe"></i> SITES</span>
+      <h1>Conhecendo os Principais Sites de Letras Diferentes</h1>
+      <div class="meta">
+        <i class="far fa-calendar"></i> 22 Fev 2026 • <i class="far fa-clock"></i> 8 min
+      </div>
+    </div>
+
+    <!-- Article Content -->
+    <article class="article-content">
+      <section>
+        <h2><i class="fas fa-rocket"></i> Introdução</h2>
+        <p>Existem diversos sites especializados em gerar letras diferentes para você usar em redes sociais, jogos e mensagens. Neste guia, vamos conhecer os principais e mais populares geradores disponíveis no Brasil e no mundo.</p>
+
+        <p>Cada site tem suas particularidades e pontos fortes. Alguns são mais simples e diretos, outros oferecem recursos extras. Vamos explorar cada um deles em detalhes para você escolher o que melhor atende suas necessidades.</p>
+      </section>
+
+      <section>
+        <h2><i class="fas fa-star"></i> Invertexto</h2>
+        
+        <div class="site-card">
+          <h4><i class="fas fa-globe"></i> Invertexto Letras Diferentes</h4>
+          <p>O Invertexto é um dos sites mais conhecidos no Brasil quando o assunto é letras diferentes. Ele tem uma ferramenta específica pra isso, super simples de usar. Você digita o texto na barra principal e já vê todas as opções com letras diferentes e símbolos na parte de baixo da tela.</p>
+          
+          <p>O processo é bem intuitivo: depois de ver as opções, é só clicar no ícone de prancheta ao lado da letra desejada e colar onde quiser. O site é gratuito, não precisa cadastro, e funciona direto no navegador do computador ou celular.</p>
+
+          <p>Além das letras diferentes, o Invertexto tem várias outras ferramentas úteis como contador de caracteres, conversor de maiúsculas/minúsculas, e gerador de texto aleatório, o que faz dele um site bem completo para quem trabalha com textos.</p>
+
+          <div class="features">
+            <span class="feature-tag">✓ Gratuito</span>
+            <span class="feature-tag">✓ Sem Cadastro</span>
+            <span class="feature-tag">✓ Muitas Fontes</span>
+            <span class="feature-tag">✓ Interface Simples</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2><i class="fas fa-code"></i> 4devs</h2>
+        
+        <div class="site-card">
+          <h4><i class="fas fa-laptop-code"></i> 4devs Letras Diferentes</h4>
+          <p>O 4devs é outro site bastante popular. Além do conversor de letras diferentes, ele tem um monte de ferramentas úteis pra quem mexe com desenvolvimento e design. O conversor de letras deles permite escrever texto com fontes diferentes, bonitas e elegantes pra copiar e usar no Instagram, Twitter, WhatsApp, Facebook, e nicks de Free Fire.</p>
+
+          <p>O diferencial do 4devs é que ele oferece ferramentas para desenvolvedores como geradores de CPF, CNPJ, cartão de crédito (para testes), validadores de documentos, e muito mais. É um site bem completo para quem trabalha com tecnologia.</p>
+
+          <p>Eles têm até uma extensão pra Chrome, então se você usa o navegador no computador, pode deixar a ferramenta sempre à mão na barra de ferramentas. É prático e rápido para quem usa letras diferentes com frequência.</p>
+
+          <div class="features">
+            <span class="feature-tag">✓ Extensão Chrome</span>
+            <span class="feature-tag">✓ Ferramentas Dev</span>
+            <span class="feature-tag">✓ Fácil de Usar</span>
+            <span class="feature-tag">✓ Popular no Brasil</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2><i class="fas fa-comments"></i> Messletters</h2>
+        
+        <div class="site-card">
+          <h4><i class="fas fa-envelope"></i> Letras Diferentes Messletters</h4>
+          <p>Messletters é um site internacional, mas muito usado no Brasil também. O nome já entrega a proposta: letras pra mensagens. Ele tem uma variedade enorme de estilos, desde os mais simples até os mais elaborados.</p>
+
+          <p>É um dos favoritos de quem quer letras diferentes no WhatsApp porque oferece estilos específicos que funcionam muito bem em mensageiros. A interface é limpa e organizada por categorias, facilitando encontrar exatamente o estilo que você procura.</p>
+
+          <p>O Messletters também oferece recursos extras como decorações de texto, bordas, e combinações de símbolos que podem deixar suas mensagens ainda mais únicas e personalizadas.</p>
+
+          <div class="features">
+            <span class="feature-tag">✓ Grande Variedade</span>
+            <span class="feature-tag">✓ Internacional</span>
+            <span class="feature-tag">✓ Para WhatsApp</span>
+            <span class="feature-tag">✓ Decorações Extras</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2><i class="fas fa-layer-group"></i> Piliapp</h2>
+        
+        <div class="site-card">
+          <h4><i class="fas fa-font"></i> Letras Diferentes Piliapp</h4>
+          <p>Piliapp é outro site que aparece muito nas buscas. Ele tem várias ferramentas online, incluindo o gerador de letras diferentes. O diferencial do Piliapp é que ele costuma ter opções de letras que outros sites não têm, como fontes mais específicas de outros alfabetos.</p>
+
+          <p>O site é bem organizado e oferece também outras ferramentas interessantes como emojis, símbolos especiais, e teclados virtuais de diversos idiomas. É uma ótima opção para quem procura algo mais específico ou diferente do comum.</p>
+
+          <p>A interface é multilíngue e funciona perfeitamente em dispositivos móveis, tornando o acesso rápido e conveniente independente de onde você estiver.</p>
+
+          <div class="features">
+            <span class="feature-tag">✓ Fontes Únicas</span>
+            <span class="feature-tag">✓ Outros Alfabetos</span>
+            <span class="feature-tag">✓ Multilíngue</span>
+            <span class="feature-tag">✓ Mobile Friendly</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2><i class="fas fa-balance-scale"></i> Comparação Rápida</h2>
+        
+        <div class="info-box">
+          <h4><i class="fas fa-chart-bar"></i> Qual Escolher?</h4>
+          <p><strong>Invertexto:</strong> Melhor para quem busca simplicidade e ferramentas adicionais de texto em português.</p>
+          <p><strong>4devs:</strong> Ideal para desenvolvedores que precisam de múltiplas ferramentas além das letras.</p>
+          <p><strong>Messletters:</strong> Perfeito para quem quer grande variedade de estilos para mensageiros.</p>
+          <p><strong>Piliapp:</strong> Excelente para estilos únicos e suporte a múltiplos alfabetos.</p>
+        </div>
+
+        <p>Todos esses sites são gratuitos e funcionam bem. A melhor estratégia é experimentar cada um e ver qual interface e seleção de fontes você mais gosta. Você também pode usar nosso próprio <a href="index.html">gerador de letras diferentes</a> que combina o melhor de todos eles!</p>
+      </section>
+
+      <!-- CTA -->
+      <div class="cta">
+        <h3><i class="fas fa-magic"></i> Experimente Nosso Gerador!</h3>
+        <p>Mais de 200 estilos de fontes, interface em português, 100% gratuito</p>
+        <a href="index.html" class="cta-button">Gerar Letras Agora</a>
+      </div>
+    </article>
+  </div>
+
+  <!-- Footer - Same as blog.html -->
+  <footer class="footer">
+    <div class="menu-footer">
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="about.html">Sobre nós</a>
+      <a href="contact.html">Contate-nos</a>
+    </div>
+    <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // Language Selector
+      const langBtn = document.getElementById('langBtn');
+      const languageSelector = document.getElementById('languageSelector');
+      
+      langBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        languageSelector.classList.toggle('active');
+      });
+
+      document.addEventListener('click', function(e) {
+        if (!languageSelector.contains(e.target)) {
+          languageSelector.classList.remove('active');
+        }
+      });
+
+      // Theme Toggle
+      const themeToggle = document.getElementById('themeToggle');
+      let isDark = false;
+
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+        const icon = this.querySelector('i');
+        const text = this.querySelector('span');
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+          text.textContent = 'Light';
+        } else {
+          icon.className = 'fas fa-moon';
+          text.textContent = 'Dark';
+        }
+      });
+
+      // Mobile Menu
+      const mobileMenuIcon = document.getElementById('mobileMenuIcon');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+      const mobileMenuClose = document.getElementById('mobileMenuClose');
+
+      function openMobileMenu() {
+        mobileMenu.classList.add('active');
+        mobileMenuOverlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeMobileMenu() {
+        mobileMenu.classList.remove('active');
+        mobileMenuOverlay.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+
+      if (mobileMenuIcon) {
+        mobileMenuIcon.addEventListener('click', openMobileMenu);
+      }
+
+      if (mobileMenuClose) {
+        mobileMenuClose.addEventListener('click', closeMobileMenu);
+      }
+
+      if (mobileMenuOverlay) {
+        mobileMenuOverlay.addEventListener('click', closeMobileMenu);
+      }
+
+      document.querySelectorAll('.mobile-menu-content a').forEach(link => {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && mobileMenu.classList.contains('active')) {
+          closeMobileMenu();
+        }
+      });
+
+      // Back to Top
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    })();
+  </script>
+</body>
+</html>

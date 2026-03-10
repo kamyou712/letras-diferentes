@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprenda como fazer letras diferentes no teclado do computador e celular. Guia completo com dicas práticas e passo a passo.">
+  <meta name="keywords" content="letras diferentes teclado, como fazer letras diferentes celular, teclado letras especiais, unicode, gboard">
+  <title>Guia Completo: Como Fazer Letras Diferentes no Teclado e no Celular</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.8;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Language Selector */
+    .language-selector {
+      position: relative;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: var(--transition);
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      right: 0;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      min-width: 150px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: var(--transition);
+      z-index: 1001;
+    }
+
+    .language-selector.active .lang-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: var(--transition);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .lang-option:last-child {
+      border-bottom: none;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .lang-option:first-child {
+      border-radius: 12px 12px 0 0;
+    }
+
+    .lang-option:hover {
+      background: var(--bg-tertiary);
+    }
+
+    .lang-option.active {
+      background: var(--gradient-button);
+      color: #fff;
+    }
+
+    .lang-flag {
+      font-size: 1.3rem;
+    }
+
+    .theme-toggle {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    /* Article Header */
+    .article-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 3rem 0;
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .article-category {
+      display: inline-block;
+      background: var(--gradient-button);
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .article-title {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1.2;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1.5rem;
+      padding: 0 1rem;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      color: var(--text-tertiary);
+      font-size: 0.95rem;
+    }
+
+    .article-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .article-meta-item i {
+      color: var(--accent-primary);
+    }
+
+    /* Language Badge */
+    .lang-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(34, 21, 224, 0.1);
+      color: var(--accent-primary);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 2px solid var(--accent-primary);
+    }
+
+    /* Article Content */
+    .article-content {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 2rem;
+    }
+
+    .article-content h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 3rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 3px solid var(--accent-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .article-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .article-content h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .article-content p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .article-content ul, .article-content ol {
+      margin-left: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .article-content li {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.75rem;
+      line-height: 1.8;
+    }
+
+    .article-content strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .article-content code {
+      background: var(--bg-tertiary);
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      font-family: 'Courier New', monospace;
+      font-size: 0.95rem;
+      color: var(--accent-primary);
+    }
+
+    /* Steps Box */
+    .steps-box {
+      background: var(--bg-tertiary);
+      border-left: 4px solid var(--accent-primary);
+      padding: 2rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .steps-box h4 {
+      color: var(--accent-primary);
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .steps-box ol {
+      margin-left: 1.5rem;
+    }
+
+    .steps-box li {
+      font-size: 1.1rem;
+      margin-bottom: 1.2rem;
+      color: var(--text-primary);
+    }
+
+    .steps-box li strong {
+      color: var(--accent-primary);
+    }
+
+    /* Tip Box */
+    .tip-box {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.1));
+      border-left: 4px solid #10b981;
+      padding: 1.5rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .tip-box h4 {
+      color: #10b981;
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .tip-box p {
+      margin-bottom: 0;
+    }
+
+    /* Warning Box */
+    .warning-box {
+      background: #fff3cd;
+      border-left: 4px solid #ffc107;
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin: 2rem 0;
+      color: #856404;
+    }
+
+    .dark .warning-box {
+      background: rgba(255, 193, 7, 0.1);
+      color: #ffc107;
+    }
+
+    .warning-box h4 {
+      color: #ff9800;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .warning-box p {
+      margin-bottom: 0;
+      color: inherit;
+    }
+
+    /* Keyboard Keys Display */
+    .keyboard-keys {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+      margin: 1rem 0;
+      flex-wrap: wrap;
+    }
+
+    .key {
+      background: var(--bg-tertiary);
+      border: 2px solid var(--border-light);
+      border-radius: 6px;
+      padding: 0.5rem 1rem;
+      font-family: 'Courier New', monospace;
+      font-weight: 700;
+      color: var(--text-primary);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .key-plus {
+      color: var(--text-tertiary);
+      font-size: 1.2rem;
+    }
+
+    /* App Card */
+    .app-card {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+    }
+
+    .app-icon {
+      width: 60px;
+      height: 60px;
+      background: var(--gradient-button);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      color: white;
+      flex-shrink: 0;
+    }
+
+    .app-info h4 {
+      margin-bottom: 0.5rem;
+      color: var(--text-primary);
+    }
+
+    .app-info p {
+      margin-bottom: 0;
+      font-size: 0.95rem;
+    }
+
+    /* CTA Box */
+    .cta-box {
+      background: var(--gradient-primary);
+      color: white;
+      border-radius: 20px;
+      padding: 3rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .cta-box h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    .cta-box p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+      color: white;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: white;
+      color: var(--accent-primary);
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 3px solid white;
+    }
+
+    .cta-button:hover {
+      background: transparent;
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Back to Blog Button */
+    .back-to-blog {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--bg-secondary);
+      color: var(--accent-hover);
+      border: 2px solid var(--border-light);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+      margin-bottom: 2rem;
+    }
+
+    .back-to-blog:hover {
+      background: var(--gradient-button);
+      color: white;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Share Section */
+    .share-section {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      margin-top: 3rem;
+    }
+
+    .share-section h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .share-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 2px solid;
+    }
+
+    .share-btn.twitter {
+      background: #1DA1F2;
+      color: white;
+      border-color: #1DA1F2;
+    }
+
+    .share-btn.twitter:hover {
+      background: #0d8bd9;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.facebook {
+      background: #4267B2;
+      color: white;
+      border-color: #4267B2;
+    }
+
+    .share-btn.facebook:hover {
+      background: #365899;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.whatsapp {
+      background: #25D366;
+      color: white;
+      border-color: #25D366;
+    }
+
+    .share-btn.whatsapp:hover {
+      background: #1ebc57;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent-primary);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-tertiary);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(177, 47, 247, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Language transition */
+    .lang-transition {
+      animation: langChange 0.3s ease;
+    }
+
+    @keyframes langChange {
+      0% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      50% {
+        opacity: 0.5;
+        transform: translateY(-5px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      .article-container {
+        padding: 2rem 1rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-content {
+        padding: 1.5rem;
+      }
+
+      .article-content h2 {
+        font-size: 1.6rem;
+      }
+
+      .article-content h3 {
+        font-size: 1.3rem;
+      }
+
+      .app-card {
+        flex-direction: column;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="text-fonts.html">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+          <li><a href="symbols.html">Símbolos</a></li>
+          <li><a href="custom.html">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <!-- Language Selector -->
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" id="langBtn" aria-label="Select Language">
+            <span class="lang-flag" id="currentFlag">🇧🇷</span>
+            <span id="currentLang">PT</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-option" data-lang="pt">
+              <span class="lang-flag">🇧🇷</span>
+              <span>Português</span>
+            </div>
+            <div class="lang-option" data-lang="en">
+              <span class="lang-flag">🇺🇸</span>
+              <span>English</span>
+            </div>
+            <div class="lang-option" data-lang="es">
+              <span class="lang-flag">🇪🇸</span>
+              <span>Español</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <span>Dark</span>
+        </button>
+        <button class="mobile-menu-icon" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Article -->
+  <div class="article-container">
+    <a href="blog.html" class="back-to-blog">
+      <i class="fas fa-arrow-left"></i>
+      <span data-i18n="back">Voltar ao Blog</span>
+    </a>
+
+    <!-- Article Header -->
+    <div class="article-header">
+      <span class="article-category"><i class="fas fa-keyboard"></i> <span data-i18n="category">TUTORIAL</span></span>
+      <h1 class="article-title" data-i18n="title">Guia Completo: Como Fazer Letras Diferentes no Teclado e no Celular</h1>
+      <div class="article-meta">
+        <span class="article-meta-item">
+          <i class="fas fa-calendar-alt"></i>
+          <span data-i18n="date">19 de Fevereiro, 2026</span>
+        </span>
+        <span class="article-meta-item">
+          <i class="fas fa-clock"></i>
+          <span data-i18n="readtime">10 min de leitura</span>
+        </span>
+        <span class="lang-badge">
+          <i class="fas fa-globe"></i>
+          <span data-i18n="multilang">Disponível em 3 idiomas</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Article Content -->
+    <div class="article-content">
+      <section id="intro">
+        <p data-i18n="intro">Quer aprender a criar letras diferentes direto do seu teclado ou celular? Este guia completo vai te mostrar todos os métodos, desde atalhos secretos do Windows até os melhores apps para mobile. Preparado? Vamos lá!</p>
+      </section>
+
+      <section id="teclado-pc">
+        <h2><i class="fas fa-desktop"></i> <span data-i18n="h2-1">Como fazer letras diferentes no teclado do PC?</span></h2>
+        
+        <p data-i18n="p1">Se você está no computador, tem uns atalhos escondidos que pouca gente conhece. Segurar Alt e apertar números diferentes vai revelando símbolos e letras especiais. No dia a dia, porém, o caminho mais fácil é copiar de sites especializados.</p>
+
+        <h3 data-i18n="h3-1">Método 1: Atalhos Alt + Código (Windows)</h3>
+
+        <div class="steps-box">
+          <h4><i class="fas fa-list-ol"></i> <span data-i18n="step-title-1">Passo a Passo:</span></h4>
+          <ol>
+            <li data-i18n="step1"><strong>Ative o Num Lock</strong> - Certifique-se de que o teclado numérico está ativo</li>
+            <li data-i18n="step2"><strong>Segure a tecla Alt</strong> - Mantenha pressionada durante todo o processo</li>
+            <li data-i18n="step3"><strong>Digite o código</strong> - Use apenas o teclado numérico (lateral direita)</li>
+            <li data-i18n="step4"><strong>Solte o Alt</strong> - O símbolo aparecerá automaticamente</li>
+          </ol>
+        </div>
+
+        <p data-i18n="p2">Exemplos de códigos úteis:</p>
+        <ul>
+          <li data-i18n="li1"><code>Alt + 0169</code> = © (Copyright)</li>
+          <li data-i18n="li2"><code>Alt + 0153</code> = ™ (Trademark)</li>
+          <li data-i18n="li3"><code>Alt + 0176</code> = ° (Grau)</li>
+          <li data-i18n="li4"><code>Alt + 0177</code> = ± (Mais ou menos)</li>
+          <li data-i18n="li5"><code>Alt + 3</code> = ♥ (Coração)</li>
+        </ul>
+
+        <h3 data-i18n="h3-2">Método 2: Mapa de Caracteres (Windows)</h3>
+
+        <div class="steps-box">
+          <h4><i class="fas fa-map"></i> <span data-i18n="step-title-2">Como Acessar:</span></h4>
+          <ol>
+            <li data-i18n="step5">Abra o menu Iniciar e pesquise por "Mapa de Caracteres"</li>
+            <li data-i18n="step6">Navegue pelos milhares de símbolos disponíveis</li>
+            <li data-i18n="step7">Clique no símbolo desejado</li>
+            <li data-i18n="step8">Clique em "Selecionar" e depois "Copiar"</li>
+            <li data-i18n="step9">Cole onde quiser com <code>Ctrl+V</code></li>
+          </ol>
+        </div>
+
+        <h3 data-i18n="h3-3">Método 3: Geradores Online (Mais Fácil!)</h3>
+
+        <p data-i18n="p3">Você digita normal, o site transforma, e é só colar onde quiser. Este é, de longe, o método mais prático e rápido para criar textos com estilos únicos.</p>
+
+        <div class="tip-box">
+          <h4><i class="fas fa-lightbulb"></i> <span data-i18n="tip-title-1">Dica Profissional</span></h4>
+          <p data-i18n="tip-text-1">Salve seus estilos favoritos em um documento de texto para reutilizar rapidamente sempre que precisar!</p>
+        </div>
+      </section>
+
+      <section id="teclado-celular">
+        <h2><i class="fas fa-mobile-alt"></i> <span data-i18n="h2-2">Como fazer letras diferentes no teclado do celular?</span></h2>
+        
+        <p data-i18n="p4">No celular é ainda mais rápido. Tem apps que são verdadeiros canivetes suíços das letras estilizadas. Mas se não quiser instalar nada, dá pra baixar teclados alternativos que já vêm com opções de fontes diferentes.</p>
+
+        <h3 data-i18n="h3-4">Opção 1: Teclados Especiais</h3>
+
+        <div class="app-card">
+          <div class="app-icon">
+            <i class="fab fa-google"></i>
+          </div>
+          <div class="app-info">
+            <h4 data-i18n="app1-name">Gboard (Google)</h4>
+            <p data-i18n="app1-desc">O teclado do Google tem emojis, GIFs e alguns símbolos especiais integrados. Gratuito para Android e iOS.</p>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <div class="app-icon">
+            <i class="fas fa-keyboard"></i>
+          </div>
+          <div class="app-info">
+            <h4 data-i18n="app2-name">SwiftKey</h4>
+            <p data-i18n="app2-desc">Teclado inteligente da Microsoft com previsão de texto e acesso fácil a símbolos. Disponível para Android e iOS.</p>
+          </div>
+        </div>
+
+        <div class="steps-box">
+          <h4><i class="fas fa-cog"></i> <span data-i18n="config-title">Como Configurar:</span></h4>
+          <ol>
+            <li data-i18n="config1">Baixe o teclado de sua escolha na Play Store ou App Store</li>
+            <li data-i18n="config2">Vá em Configurações > Idioma e Entrada > Teclado Virtual</li>
+            <li data-i18n="config3">Selecione o novo teclado como padrão</li>
+            <li data-i18n="config4">Explore as opções de símbolos e emojis</li>
+          </ol>
+        </div>
+
+        <h3 data-i18n="h3-5">Opção 2: Apps de Fontes Diferentes</h3>
+
+        <div class="app-card">
+          <div class="app-icon">
+            <i class="fas fa-font"></i>
+          </div>
+          <div class="app-info">
+            <h4 data-i18n="app3-name">Fonts - Letras Diferentes</h4>
+            <p data-i18n="app3-desc">App especializado em criar textos estilizados. Leve, rápido e com centenas de estilos. Salva seus favoritos!</p>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <div class="app-icon">
+            <i class="fas fa-magic"></i>
+          </div>
+          <div class="app-info">
+            <h4 data-i18n="app4-name">Fancy Text Generator</h4>
+            <p data-i18n="app4-desc">Gerador completo com preview em tempo real. Funciona offline e sincroniza seus estilos favoritos.</p>
+          </div>
+        </div>
+
+        <div class="tip-box">
+          <h4><i class="fas fa-star"></i> <span data-i18n="tip-title-2">Melhor Prática</span></h4>
+          <p data-i18n="tip-text-2">Use apps dedicados quando precisar de variedade. Use teclados alternativos quando precisar de rapidez no dia a dia.</p>
+        </div>
+      </section>
+
+      <section id="letras-especiais">
+        <h2><i class="fas fa-gems"></i> <span data-i18n="h2-3">Letras diferentes que não tem no teclado</span></h2>
+        
+        <p data-i18n="p5">Tem letra que a gente nunca vai achar no teclado físico, tipo aquelas bem decoradas, com sombra, ou aquelas de outro alfabeto. Pra essas, o esquema é realmente buscar em sites de fontes ou usar caracteres especiais do Unicode.</p>
+
+        <h3 data-i18n="h3-6">O Que é Unicode?</h3>
+
+        <p data-i18n="p6">Unicode é tipo a biblioteca universal de símbolos que todo celular e computador entende. São mais de 143.000 caracteres incluindo letras de todos os alfabetos do mundo, símbolos matemáticos, emojis e muito mais.</p>
+
+        <div class="tip-box">
+          <h4><i class="fas fa-info-circle"></i> <span data-i18n="fact-title">Você Sabia?</span></h4>
+          <p data-i18n="fact-text">O Unicode inclui até mesmo emojis antigos egípcios (hieróglifos), letras rúnicas vikings e símbolos musicais completos!</p>
+        </div>
+
+        <h3 data-i18n="h3-7">Exemplos de Letras Especiais:</h3>
+
+        <ul>
+          <li data-i18n="li6"><strong>Cursivas:</strong> 𝓗𝓮𝓵𝓵𝓸 𝓦𝓸𝓻𝓵𝓭</li>
+          <li data-i18n="li7"><strong>Negrito:</strong> 𝗛𝗲𝗹𝗹𝗼 𝗪𝗼𝗿𝗹𝗱</li>
+          <li data-i18n="li8"><strong>Círculos:</strong> Ⓗⓔⓛⓛⓞ Ⓦⓞⓡⓛⓓ</li>
+          <li data-i18n="li9"><strong>Quadrados:</strong> 🄷🄴🄻🄻🄾 🅆🄾🅁🄻🄳</li>
+          <li data-i18n="li10"><strong>Gótico:</strong> ℌ𝔢𝔩𝔩𝔬 𝔚𝔬𝔯𝔩𝔡</li>
+        </ul>
+
+        <div class="warning-box">
+          <h4><i class="fas fa-exclamation-triangle"></i> <span data-i18n="warning-title">Atenção!</span></h4>
+          <p data-i18n="warning-text">Nem todos os dispositivos suportam todos os caracteres Unicode. Teste sempre em diferentes aparelhos antes de usar em algo importante!</p>
+        </div>
+      </section>
+
+      <section id="google-fonts">
+        <h2><i class="fab fa-google"></i> <span data-i18n="h2-4">Porque as letras do Google estão diferentes?</span></h2>
+        
+        <p data-i18n="p7">Isso já me pegou também. Do nada o Google resolve mudar a fonte e a gente acha que é coisa do nosso computador. Na verdade, eles fazem testes direto – às vezes é atualização, outras é um experimento pra ver se a gente gosta mais de um visual novo.</p>
+
+        <h3 data-i18n="h3-8">Por Que Isso Acontece?</h3>
+
+        <ul>
+          <li data-i18n="li11"><strong>Testes A/B:</strong> O Google testa diferentes designs com diferentes grupos de usuários</li>
+          <li data-i18n="li12"><strong>Atualizações de UI:</strong> Melhorias contínuas na interface do usuário</li>
+          <li data-i18n="li13"><strong>Novos padrões:</strong> Adaptação a novas tendências de design</li>
+          <li data-i18n="li14"><strong>Acessibilidade:</strong> Fontes mais legíveis para todos os usuários</li>
+        </ul>
+
+        <div class="tip-box">
+          <h4><i class="fas fa-check-circle"></i> <span data-i18n="relax-title">Pode Relaxar</span></h4>
+          <p data-i18n="relax-text">Não é defeito no seu computador ou celular! É o Google experimentando. Geralmente volta ao normal em alguns dias ou você se acostuma com o novo visual.</p>
+        </div>
+
+        <h3 data-i18n="h3-9">Histórico de Mudanças Recentes:</h3>
+
+        <ul>
+          <li data-i18n="li15"><strong>2020:</strong> Google Sans substituiu Product Sans em muitos produtos</li>
+          <li data-i18n="li16"><strong>2021:</strong> Atualização do Material Design com novas tipografias</li>
+          <li data-i18n="li17"><strong>2022:</strong> Refinamento das fontes do Google Workspace</li>
+          <li data-i18n="li18"><strong>2023-2026:</strong> Testes contínuos de legibilidade e acessibilidade</li>
+        </ul>
+      </section>
+
+      <section id="conclusao">
+        <h2><i class="fas fa-flag-checkered"></i> <span data-i18n="h2-5">Conclusão: Domine as Letras Diferentes!</span></h2>
+        
+        <p data-i18n="p8">Agora você tem todas as ferramentas e conhecimentos para criar letras diferentes em qualquer dispositivo. Seja usando atalhos secretos do Windows, apps especializados no celular, ou geradores online, você está pronto para personalizar seus textos!</p>
+
+        <p data-i18n="p9">Lembre-se: a prática leva à perfeição. Experimente diferentes métodos e descubra qual funciona melhor para você. E o mais importante: divirta-se criando textos únicos e expressivos!</p>
+      </section>
+
+      <!-- CTA Box -->
+      <div class="cta-box">
+        <h3><i class="fas fa-rocket"></i> <span data-i18n="cta-title">Pronto para Começar?</span></h3>
+        <p data-i18n="cta-text">Experimente agora nosso gerador online e crie letras diferentes em segundos!</p>
+        <a href="index.html" class="cta-button">
+          <i class="fas fa-pencil-alt"></i>
+          <span data-i18n="cta-button">Gerar Agora</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Share Section -->
+    <div class="share-section">
+      <h3><i class="fas fa-share-alt"></i> <span data-i18n="share-title">Gostou do guia? Compartilhe!</span></h3>
+      <div class="share-buttons">
+        <a href="https://twitter.com/intent/tweet?text=Guia Completo de Letras Diferentes&url=" class="share-btn twitter" target="_blank" rel="noopener">
+          <i class="fab fa-twitter"></i>
+          Twitter
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=" class="share-btn facebook" target="_blank" rel="noopener">
+          <i class="fab fa-facebook-f"></i>
+          Facebook
+        </a>
+        <a href="https://wa.me/?text=Guia Completo de Letras Diferentes " class="share-btn whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="menu-footer">
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="about.html">Sobre nós</a>
+      <a href="contact.html">Contate-nos</a>
+    </div>
+    <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // ============================================
+      // MULTILINGUAL SYSTEM - I'll provide this in the next message
+      // ============================================
+      // ============================================
+      // MULTILINGUAL SYSTEM
+      // ============================================
+
+      const translations = {
+        pt: {
+          'back': 'Voltar ao Blog',
+          'category': 'TUTORIAL',
+          'title': 'Guia Completo: Como Fazer Letras Diferentes no Teclado e no Celular',
+          'date': '19 de Fevereiro, 2026',
+          'readtime': '10 min de leitura',
+          'multilang': 'Disponível em 3 idiomas',
+          'intro': 'Quer aprender a criar letras diferentes direto do seu teclado ou celular? Este guia completo vai te mostrar todos os métodos, desde atalhos secretos do Windows até os melhores apps para mobile. Preparado? Vamos lá!',
+          'h2-1': 'Como fazer letras diferentes no teclado do PC?',
+          'p1': 'Se você está no computador, tem uns atalhos escondidos que pouca gente conhece. Segurar Alt e apertar números diferentes vai revelando símbolos e letras especiais. No dia a dia, porém, o caminho mais fácil é copiar de sites especializados.',
+          'h3-1': 'Método 1: Atalhos Alt + Código (Windows)',
+          'step-title-1': 'Passo a Passo:',
+          'step1': '<strong>Ative o Num Lock</strong> - Certifique-se de que o teclado numérico está ativo',
+          'step2': '<strong>Segure a tecla Alt</strong> - Mantenha pressionada durante todo o processo',
+          'step3': '<strong>Digite o código</strong> - Use apenas o teclado numérico (lateral direita)',
+          'step4': '<strong>Solte o Alt</strong> - O símbolo aparecerá automaticamente',
+          'p2': 'Exemplos de códigos úteis:',
+          'li1': '<code>Alt + 0169</code> = © (Copyright)',
+          'li2': '<code>Alt + 0153</code> = ™ (Trademark)',
+          'li3': '<code>Alt + 0176</code> = ° (Grau)',
+          'li4': '<code>Alt + 0177</code> = ± (Mais ou menos)',
+          'li5': '<code>Alt + 3</code> = ♥ (Coração)',
+          'h3-2': 'Método 2: Mapa de Caracteres (Windows)',
+          'step-title-2': 'Como Acessar:',
+          'step5': 'Abra o menu Iniciar e pesquise por "Mapa de Caracteres"',
+          'step6': 'Navegue pelos milhares de símbolos disponíveis',
+          'step7': 'Clique no símbolo desejado',
+          'step8': 'Clique em "Selecionar" e depois "Copiar"',
+          'step9': 'Cole onde quiser com <code>Ctrl+V</code>',
+          'h3-3': 'Método 3: Geradores Online (Mais Fácil!)',
+          'p3': 'Você digita normal, o site transforma, e é só colar onde quiser. Este é, de longe, o método mais prático e rápido para criar textos com estilos únicos.',
+          'tip-title-1': 'Dica Profissional',
+          'tip-text-1': 'Salve seus estilos favoritos em um documento de texto para reutilizar rapidamente sempre que precisar!',
+          'h2-2': 'Como fazer letras diferentes no teclado do celular?',
+          'p4': 'No celular é ainda mais rápido. Tem apps que são verdadeiros canivetes suíços das letras estilizadas. Mas se não quiser instalar nada, dá pra baixar teclados alternativos que já vêm com opções de fontes diferentes.',
+          'h3-4': 'Opção 1: Teclados Especiais',
+          'app1-name': 'Gboard (Google)',
+          'app1-desc': 'O teclado do Google tem emojis, GIFs e alguns símbolos especiais integrados. Gratuito para Android e iOS.',
+          'app2-name': 'SwiftKey',
+          'app2-desc': 'Teclado inteligente da Microsoft com previsão de texto e acesso fácil a símbolos. Disponível para Android e iOS.',
+          'config-title': 'Como Configurar:',
+          'config1': 'Baixe o teclado de sua escolha na Play Store ou App Store',
+          'config2': 'Vá em Configurações > Idioma e Entrada > Teclado Virtual',
+          'config3': 'Selecione o novo teclado como padrão',
+          'config4': 'Explore as opções de símbolos e emojis',
+          'h3-5': 'Opção 2: Apps de Fontes Diferentes',
+          'app3-name': 'Fonts - Letras Diferentes',
+          'app3-desc': 'App especializado em criar textos estilizados. Leve, rápido e com centenas de estilos. Salva seus favoritos!',
+          'app4-name': 'Fancy Text Generator',
+          'app4-desc': 'Gerador completo com preview em tempo real. Funciona offline e sincroniza seus estilos favoritos.',
+          'tip-title-2': 'Melhor Prática',
+          'tip-text-2': 'Use apps dedicados quando precisar de variedade. Use teclados alternativos quando precisar de rapidez no dia a dia.',
+          'h2-3': 'Letras diferentes que não tem no teclado',
+          'p5': 'Tem letra que a gente nunca vai achar no teclado físico, tipo aquelas bem decoradas, com sombra, ou aquelas de outro alfabeto. Pra essas, o esquema é realmente buscar em sites de fontes ou usar caracteres especiais do Unicode.',
+          'h3-6': 'O Que é Unicode?',
+          'p6': 'Unicode é tipo a biblioteca universal de símbolos que todo celular e computador entende. São mais de 143.000 caracteres incluindo letras de todos os alfabetos do mundo, símbolos matemáticos, emojis e muito mais.',
+          'fact-title': 'Você Sabia?',
+          'fact-text': 'O Unicode inclui até mesmo emojis antigos egípcios (hieróglifos), letras rúnicas vikings e símbolos musicais completos!',
+          'h3-7': 'Exemplos de Letras Especiais:',
+          'li6': '<strong>Cursivas:</strong> 𝓗𝓮𝓵𝓵𝓸 𝓦𝓸𝓻𝓵𝓭',
+          'li7': '<strong>Negrito:</strong> 𝗛𝗲𝗹𝗹𝗼 𝗪𝗼𝗿𝗹𝗱',
+          'li8': '<strong>Círculos:</strong> Ⓗⓔⓛⓛⓞ Ⓦⓞⓡⓛⓓ',
+          'li9': '<strong>Quadrados:</strong> 🄷🄴🄻🄻🄾 🅆🄾🅁🄻🄳',
+          'li10': '<strong>Gótico:</strong> ℌ𝔢𝔩𝔩𝔬 𝔚𝔬𝔯𝔩𝔡',
+          'warning-title': 'Atenção!',
+          'warning-text': 'Nem todos os dispositivos suportam todos os caracteres Unicode. Teste sempre em diferentes aparelhos antes de usar em algo importante!',
+          'h2-4': 'Porque as letras do Google estão diferentes?',
+          'p7': 'Isso já me pegou também. Do nada o Google resolve mudar a fonte e a gente acha que é coisa do nosso computador. Na verdade, eles fazem testes direto – às vezes é atualização, outras é um experimento pra ver se a gente gosta mais de um visual novo.',
+          'h3-8': 'Por Que Isso Acontece?',
+          'li11': '<strong>Testes A/B:</strong> O Google testa diferentes designs com diferentes grupos de usuários',
+          'li12': '<strong>Atualizações de UI:</strong> Melhorias contínuas na interface do usuário',
+          'li13': '<strong>Novos padrões:</strong> Adaptação a novas tendências de design',
+          'li14': '<strong>Acessibilidade:</strong> Fontes mais legíveis para todos os usuários',
+          'relax-title': 'Pode Relaxar',
+          'relax-text': 'Não é defeito no seu computador ou celular! É o Google experimentando. Geralmente volta ao normal em alguns dias ou você se acostuma com o novo visual.',
+          'h3-9': 'Histórico de Mudanças Recentes:',
+          'li15': '<strong>2020:</strong> Google Sans substituiu Product Sans em muitos produtos',
+          'li16': '<strong>2021:</strong> Atualização do Material Design com novas tipografias',
+          'li17': '<strong>2022:</strong> Refinamento das fontes do Google Workspace',
+          'li18': '<strong>2023-2026:</strong> Testes contínuos de legibilidade e acessibilidade',
+          'h2-5': 'Conclusão: Domine as Letras Diferentes!',
+          'p8': 'Agora você tem todas as ferramentas e conhecimentos para criar letras diferentes em qualquer dispositivo. Seja usando atalhos secretos do Windows, apps especializados no celular, ou geradores online, você está pronto para personalizar seus textos!',
+          'p9': 'Lembre-se: a prática leva à perfeição. Experimente diferentes métodos e descubra qual funciona melhor para você. E o mais importante: divirta-se criando textos únicos e expressivos!',
+          'cta-title': 'Pronto para Começar?',
+          'cta-text': 'Experimente agora nosso gerador online e crie letras diferentes em segundos!',
+          'cta-button': 'Gerar Agora',
+          'share-title': 'Gostou do guia? Compartilhe!'
+        },
+        en: {
+          'back': 'Back to Blog',
+          'category': 'TUTORIAL',
+          'title': 'Complete Guide: How to Make Different Letters on Keyboard and Mobile',
+          'date': 'February 19, 2026',
+          'readtime': '10 min read',
+          'multilang': 'Available in 3 languages',
+          'intro': 'Want to learn how to create different letters directly from your keyboard or mobile? This complete guide will show you all methods, from Windows secret shortcuts to the best mobile apps. Ready? Let\'s go!',
+          'h2-1': 'How to make different letters on PC keyboard?',
+          'p1': 'If you\'re on a computer, there are hidden shortcuts that few people know. Holding Alt and pressing different numbers reveals special symbols and letters. In daily use, however, the easiest way is to copy from specialized websites.',
+          'h3-1': 'Method 1: Alt + Code Shortcuts (Windows)',
+          'step-title-1': 'Step by Step:',
+          'step1': '<strong>Activate Num Lock</strong> - Make sure the numeric keypad is active',
+          'step2': '<strong>Hold the Alt key</strong> - Keep it pressed throughout the process',
+          'step3': '<strong>Type the code</strong> - Use only the numeric keypad (right side)',
+          'step4': '<strong>Release Alt</strong> - The symbol will appear automatically',
+          'p2': 'Examples of useful codes:',
+          'li1': '<code>Alt + 0169</code> = © (Copyright)',
+          'li2': '<code>Alt + 0153</code> = ™ (Trademark)',
+          'li3': '<code>Alt + 0176</code> = ° (Degree)',
+          'li4': '<code>Alt + 0177</code> = ± (Plus minus)',
+          'li5': '<code>Alt + 3</code> = ♥ (Heart)',
+          'h3-2': 'Method 2: Character Map (Windows)',
+          'step-title-2': 'How to Access:',
+          'step5': 'Open Start menu and search for "Character Map"',
+          'step6': 'Browse through thousands of available symbols',
+          'step7': 'Click on the desired symbol',
+          'step8': 'Click "Select" and then "Copy"',
+          'step9': 'Paste wherever you want with <code>Ctrl+V</code>',
+          'h3-3': 'Method 3: Online Generators (Easiest!)',
+          'p3': 'You type normally, the site transforms, and you just paste where you want. This is by far the most practical and fast method to create texts with unique styles.',
+          'tip-title-1': 'Pro Tip',
+          'tip-text-1': 'Save your favorite styles in a text document to quickly reuse whenever you need!',
+          'h2-2': 'How to make different letters on mobile keyboard?',
+          'p4': 'On mobile it\'s even faster. There are apps that are true Swiss Army knives of stylized letters. But if you don\'t want to install anything, you can download alternative keyboards that already come with different font options.',
+          'h3-4': 'Option 1: Special Keyboards',
+          'app1-name': 'Gboard (Google)',
+          'app1-desc': 'Google\'s keyboard has emojis, GIFs and some special symbols built in. Free for Android and iOS.',
+          'app2-name': 'SwiftKey',
+          'app2-desc': 'Microsoft\'s intelligent keyboard with text prediction and easy access to symbols. Available for Android and iOS.',
+          'config-title': 'How to Configure:',
+          'config1': 'Download the keyboard of your choice from Play Store or App Store',
+          'config2': 'Go to Settings > Language and Input > Virtual Keyboard',
+          'config3': 'Select the new keyboard as default',
+          'config4': 'Explore symbol and emoji options',
+          'h3-5': 'Option 2: Different Font Apps',
+          'app3-name': 'Fonts - Fancy Letters',
+          'app3-desc': 'Specialized app for creating stylized texts. Lightweight, fast and with hundreds of styles. Saves your favorites!',
+          'app4-name': 'Fancy Text Generator',
+          'app4-desc': 'Complete generator with real-time preview. Works offline and syncs your favorite styles.',
+          'tip-title-2': 'Best Practice',
+          'tip-text-2': 'Use dedicated apps when you need variety. Use alternative keyboards when you need daily speed.',
+          'h2-3': 'Different letters not on the keyboard',
+          'p5': 'There are letters we\'ll never find on the physical keyboard, like those well decorated, with shadow, or those from another alphabet. For these, the scheme is really to look for font sites or use Unicode special characters.',
+          'h3-6': 'What is Unicode?',
+          'p6': 'Unicode is like the universal symbol library that every phone and computer understands. There are over 143,000 characters including letters from all world alphabets, mathematical symbols, emojis and much more.',
+          'fact-title': 'Did You Know?',
+          'fact-text': 'Unicode includes even ancient Egyptian emojis (hieroglyphs), Viking runic letters and complete musical symbols!',
+          'h3-7': 'Examples of Special Letters:',
+          'li6': '<strong>Cursive:</strong> 𝓗𝓮𝓵𝓵𝓸 𝓦𝓸𝓻𝓵𝓭',
+          'li7': '<strong>Bold:</strong> 𝗛𝗲𝗹𝗹𝗼 𝗪𝗼𝗿𝗹𝗱',
+          'li8': '<strong>Circles:</strong> Ⓗⓔⓛⓛⓞ Ⓦⓞⓡⓛⓓ',
+          'li9': '<strong>Squares:</strong> 🄷🄴🄻🄻🄾 🅆🄾🅁🄻🄳',
+          'li10': '<strong>Gothic:</strong> ℌ𝔢𝔩𝔩𝔬 𝔚𝔬𝔯𝔩𝔡',
+          'warning-title': 'Warning!',
+          'warning-text': 'Not all devices support all Unicode characters. Always test on different devices before using for something important!',
+          'h2-4': 'Why are Google\'s letters different?',
+          'p7': 'This caught me too. Out of nowhere Google decides to change the font and we think it\'s our computer. Actually, they constantly run tests – sometimes it\'s an update, other times it\'s an experiment to see if we like a new look better.',
+          'h3-8': 'Why Does This Happen?',
+          'li11': '<strong>A/B Testing:</strong> Google tests different designs with different user groups',
+          'li12': '<strong>UI Updates:</strong> Continuous improvements to user interface',
+          'li13': '<strong>New standards:</strong> Adaptation to new design trends',
+          'li14': '<strong>Accessibility:</strong> More readable fonts for all users',
+          'relax-title': 'You Can Relax',
+          'relax-text': 'It\'s not a defect in your computer or phone! It\'s Google experimenting. Usually returns to normal in a few days or you get used to the new look.',
+          'h3-9': 'Recent Change History:',
+          'li15': '<strong>2020:</strong> Google Sans replaced Product Sans in many products',
+          'li16': '<strong>2021:</strong> Material Design update with new typographies',
+          'li17': '<strong>2022:</strong> Google Workspace font refinement',
+          'li18': '<strong>2023-2026:</strong> Continuous readability and accessibility testing',
+          'h2-5': 'Conclusion: Master Different Letters!',
+          'p8': 'Now you have all the tools and knowledge to create different letters on any device. Whether using Windows secret shortcuts, specialized mobile apps, or online generators, you\'re ready to customize your texts!',
+          'p9': 'Remember: practice makes perfect. Try different methods and discover which works best for you. And most importantly: have fun creating unique and expressive texts!',
+          'cta-title': 'Ready to Start?',
+          'cta-text': 'Try our online generator now and create different letters in seconds!',
+          'cta-button': 'Generate Now',
+          'share-title': 'Liked the guide? Share it!'
+        },
+        es: {
+          'back': 'Volver al Blog',
+          'category': 'TUTORIAL',
+          'title': 'Guía Completa: Cómo Hacer Letras Diferentes en Teclado y Móvil',
+          'date': '19 de Febrero, 2026',
+          'readtime': '10 min de lectura',
+          'multilang': 'Disponible en 3 idiomas',
+          'intro': '¿Quieres aprender a crear letras diferentes directamente desde tu teclado o móvil? Esta guía completa te mostrará todos los métodos, desde atajos secretos de Windows hasta las mejores apps para móvil. ¿Listo? ¡Vamos!',
+          'h2-1': '¿Cómo hacer letras diferentes en el teclado de PC?',
+          'p1': 'Si estás en la computadora, hay atajos ocultos que poca gente conoce. Mantener Alt y presionar diferentes números revela símbolos y letras especiales. En el uso diario, sin embargo, el camino más fácil es copiar de sitios especializados.',
+          'h3-1': 'Método 1: Atajos Alt + Código (Windows)',
+          'step-title-1': 'Paso a Paso:',
+          'step1': '<strong>Activa el Bloqueo Numérico</strong> - Asegúrate de que el teclado numérico esté activo',
+          'step2': '<strong>Mantén la tecla Alt</strong> - Manténla presionada durante todo el proceso',
+          'step3': '<strong>Escribe el código</strong> - Usa solo el teclado numérico (lado derecho)',
+          'step4': '<strong>Suelta Alt</strong> - El símbolo aparecerá automáticamente',
+          'p2': 'Ejemplos de códigos útiles:',
+          'li1': '<code>Alt + 0169</code> = © (Copyright)',
+          'li2': '<code>Alt + 0153</code> = ™ (Trademark)',
+          'li3': '<code>Alt + 0176</code> = ° (Grado)',
+          'li4': '<code>Alt + 0177</code> = ± (Más menos)',
+          'li5': '<code>Alt + 3</code> = ♥ (Corazón)',
+          'h3-2': 'Método 2: Mapa de Caracteres (Windows)',
+          'step-title-2': 'Cómo Acceder:',
+          'step5': 'Abre el menú Inicio y busca "Mapa de Caracteres"',
+          'step6': 'Navega por miles de símbolos disponibles',
+          'step7': 'Haz clic en el símbolo deseado',
+          'step8': 'Haz clic en "Seleccionar" y luego "Copiar"',
+          'step9': 'Pega donde quieras con <code>Ctrl+V</code>',
+          'h3-3': 'Método 3: Generadores Online (¡Más Fácil!)',
+          'p3': 'Escribes normalmente, el sitio transforma, y solo pegas donde quieras. Este es, de lejos, el método más práctico y rápido para crear textos con estilos únicos.',
+          'tip-title-1': 'Consejo Profesional',
+          'tip-text-1': '¡Guarda tus estilos favoritos en un documento de texto para reutilizar rápidamente siempre que necesites!',
+          'h2-2': '¿Cómo hacer letras diferentes en el teclado del móvil?',
+          'p4': 'En el móvil es aún más rápido. Hay apps que son verdaderas navajas suizas de letras estilizadas. Pero si no quieres instalar nada, puedes descargar teclados alternativos que ya vienen con opciones de fuentes diferentes.',
+          'h3-4': 'Opción 1: Teclados Especiales',
+          'app1-name': 'Gboard (Google)',
+          'app1-desc': 'El teclado de Google tiene emojis, GIFs y algunos símbolos especiales integrados. Gratis para Android e iOS.',
+          'app2-name': 'SwiftKey',
+          'app2-desc': 'Teclado inteligente de Microsoft con predicción de texto y acceso fácil a símbolos. Disponible para Android e iOS.',
+          'config-title': 'Cómo Configurar:',
+          'config1': 'Descarga el teclado de tu elección en Play Store o App Store',
+          'config2': 'Ve a Configuración > Idioma y Entrada > Teclado Virtual',
+          'config3': 'Selecciona el nuevo teclado como predeterminado',
+          'config4': 'Explora las opciones de símbolos y emojis',
+          'h3-5': 'Opción 2: Apps de Fuentes Diferentes',
+          'app3-name': 'Fonts - Letras Diferentes',
+          'app3-desc': 'App especializada en crear textos estilizados. Ligera, rápida y con cientos de estilos. ¡Guarda tus favoritos!',
+          'app4-name': 'Fancy Text Generator',
+          'app4-desc': 'Generador completo con vista previa en tiempo real. Funciona sin conexión y sincroniza tus estilos favoritos.',
+          'tip-title-2': 'Mejor Práctica',
+          'tip-text-2': 'Usa apps dedicadas cuando necesites variedad. Usa teclados alternativos cuando necesites rapidez diaria.',
+          'h2-3': 'Letras diferentes que no están en el teclado',
+          'p5': 'Hay letras que nunca encontraremos en el teclado físico, como aquellas bien decoradas, con sombra, o aquellas de otro alfabeto. Para estas, el esquema es realmente buscar en sitios de fuentes o usar caracteres especiales Unicode.',
+          'h3-6': '¿Qué es Unicode?',
+          'p6': 'Unicode es como la biblioteca universal de símbolos que todo teléfono y computadora entiende. Son más de 143,000 caracteres incluyendo letras de todos los alfabetos del mundo, símbolos matemáticos, emojis y mucho más.',
+          'fact-title': '¿Sabías?',
+          'fact-text': '¡Unicode incluye incluso emojis antiguos egipcios (jeroglíficos), letras rúnicas vikingas y símbolos musicales completos!',
+          'h3-7': 'Ejemplos de Letras Especiales:',
+          'li6': '<strong>Cursivas:</strong> 𝓗𝓮𝓵𝓵𝓸 𝓦𝓸𝓻𝓵𝓭',
+          'li7': '<strong>Negrita:</strong> 𝗛𝗲𝗹𝗹𝗼 𝗪𝗼𝗿𝗹𝗱',
+          'li8': '<strong>Círculos:</strong> Ⓗⓔⓛⓛⓞ Ⓦⓞⓡⓛⓓ',
+          'li9': '<strong>Cuadrados:</strong> 🄷🄴🄻🄻🄾 🅆🄾🅁🄻🄳',
+          'li10': '<strong>Gótico:</strong> ℌ𝔢𝔩𝔩𝔬 𝔚𝔬𝔯𝔩𝔡',
+          'warning-title': '¡Atención!',
+          'warning-text': '¡No todos los dispositivos soportan todos los caracteres Unicode. Prueba siempre en diferentes dispositivos antes de usar para algo importante!',
+          'h2-4': '¿Por qué las letras de Google están diferentes?',
+          'p7': 'Esto también me atrapó. De la nada Google decide cambiar la fuente y pensamos que es cosa de nuestra computadora. En realidad, hacen pruebas constantemente – a veces es una actualización, otras veces es un experimento para ver si nos gusta más un nuevo aspecto.',
+          'h3-8': '¿Por Qué Sucede Esto?',
+          'li11': '<strong>Pruebas A/B:</strong> Google prueba diferentes diseños con diferentes grupos de usuarios',
+          'li12': '<strong>Actualizaciones de UI:</strong> Mejoras continuas en la interfaz de usuario',
+          'li13': '<strong>Nuevos estándares:</strong> Adaptación a nuevas tendencias de diseño',
+          'li14': '<strong>Accesibilidad:</strong> Fuentes más legibles para todos los usuarios',
+          'relax-title': 'Puedes Relajarte',
+          'relax-text': '¡No es un defecto en tu computadora o teléfono! Es Google experimentando. Generalmente vuelve a la normalidad en unos días o te acostumbras al nuevo aspecto.',
+          'h3-9': 'Historial de Cambios Recientes:',
+          'li15': '<strong>2020:</strong> Google Sans reemplazó Product Sans en muchos productos',
+          'li16': '<strong>2021:</strong> Actualización de Material Design con nuevas tipografías',
+          'li17': '<strong>2022:</strong> Refinamiento de fuentes de Google Workspace',
+          'li18': '<strong>2023-2026:</strong> Pruebas continuas de legibilidad y accesibilidad',
+          'h2-5': 'Conclusión: ¡Domina las Letras Diferentes!',
+          'p8': 'Ahora tienes todas las herramientas y conocimientos para crear letras diferentes en cualquier dispositivo. Ya sea usando atajos secretos de Windows, apps especializadas para móvil, o generadores online, ¡estás listo para personalizar tus textos!',
+          'p9': 'Recuerda: la práctica lleva a la perfección. Prueba diferentes métodos y descubre cuál funciona mejor para ti. Y lo más importante: ¡diviértete creando textos únicos y expresivos!',
+          'cta-title': '¿Listo para Comenzar?',
+          'cta-text': '¡Prueba ahora nuestro generador online y crea letras diferentes en segundos!',
+          'cta-button': 'Generar Ahora',
+          'share-title': '¿Te gustó la guía? ¡Compártela!'
+        }
+      };
+
+      const languageFlags = {
+        pt: '🇧🇷',
+        en: '🇺🇸',
+        es: '🇪🇸'
+      };
+
+      const languageCodes = {
+        pt: 'PT',
+        en: 'EN',
+        es: 'ES'
+      };
+
+      let currentLanguage = localStorage.getItem('articleLanguage') || 'pt';
+
+      function changeLanguage(lang) {
+        currentLanguage = lang;
+        localStorage.setItem('articleLanguage', lang);
+        
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es-ES' : 'en-US';
+        document.body.classList.add('lang-transition');
+
+        // Update all text elements
+        document.querySelectorAll('[data-i18n]').forEach(element => {
+          const key = element.getAttribute('data-i18n');
+          if (translations[lang][key]) {
+            // Use innerHTML for elements that may contain HTML
+            if (key.startsWith('li') || key.startsWith('step') || key.startsWith('config') || 
+                key.startsWith('app') || key.startsWith('tip-') || key.startsWith('warning-') || 
+                key.startsWith('fact-') || key.startsWith('relax-')) {
+              element.innerHTML = translations[lang][key];
+            } else {
+              element.textContent = translations[lang][key];
+            }
+          }
+        });
+
+        document.getElementById('currentFlag').textContent = languageFlags[lang];
+        document.getElementById('currentLang').textContent = languageCodes[lang];
+
+        document.querySelectorAll('.lang-option').forEach(option => {
+          option.classList.remove('active');
+          if (option.getAttribute('data-lang') === lang) {
+            option.classList.add('active');
+          }
+        });
+
+        setTimeout(() => {
+          document.body.classList.remove('lang-transition');
+        }, 300);
+
+        document.getElementById('languageSelector').classList.remove('active');
+      }
+
+      // Initialize language
+      changeLanguage(currentLanguage);
+
+      // Language selector events
+      document.getElementById('langBtn').addEventListener('click', function(e) {
+        e.stopPropagation();
+        document.getElementById('languageSelector').classList.toggle('active');
+      });
+
+      document.querySelectorAll('.lang-option').forEach(option => {
+        option.addEventListener('click', function() {
+          const lang = this.getAttribute('data-lang');
+          changeLanguage(lang);
+        });
+      });
+
+      document.addEventListener('click', function(e) {
+        const selector = document.getElementById('languageSelector');
+        if (!selector.contains(e.target)) {
+          selector.classList.remove('active');
+        }
+      });
+
+      // Theme toggle
+      let isDark = false;
+      const themeToggle = document.getElementById('themeToggle');
+      
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+        
+        const icon = this.querySelector('i');
+        const text = this.querySelector('span');
+        
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+          text.textContent = 'Light';
+        } else {
+          icon.className = 'fas fa-moon';
+          text.textContent = 'Dark';
+        }
+      });
+
+      // Back to top
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra os melhores geradores de letras diferentes: sites e apps gratuitos para copiar e colar. Guia completo com reviews, tutoriais e comparações.">
+  <meta name="keywords" content="gerador de letras diferentes, site de letras diferentes, app letras diferentes, copiar e colar fontes, letras estilizadas online">
+  <title>Os Melhores Geradores de Letras Diferentes 2026: Sites e Apps Para Copiar e Colar</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.8;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Language Selector */
+    .language-selector {
+      position: relative;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: var(--transition);
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      right: 0;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      min-width: 150px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: var(--transition);
+      z-index: 1001;
+    }
+
+    .language-selector.active .lang-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: var(--transition);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .lang-option:last-child {
+      border-bottom: none;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .lang-option:first-child {
+      border-radius: 12px 12px 0 0;
+    }
+
+    .lang-option:hover {
+      background: var(--bg-tertiary);
+    }
+
+    .lang-option.active {
+      background: var(--gradient-button);
+      color: #fff;
+    }
+
+    .lang-flag {
+      font-size: 1.3rem;
+    }
+
+    .theme-toggle {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    /* Article Header */
+    .article-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 3rem 0;
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .article-category {
+      display: inline-block;
+      background: var(--gradient-button);
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .article-title {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1.2;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1.5rem;
+      padding: 0 1rem;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      color: var(--text-tertiary);
+      font-size: 0.95rem;
+    }
+
+    .article-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .article-meta-item i {
+      color: var(--accent-primary);
+    }
+
+    /* Language Badge */
+    .lang-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(34, 21, 224, 0.1);
+      color: var(--accent-primary);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 2px solid var(--accent-primary);
+    }
+
+    /* Article Content */
+    .article-content {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 2rem;
+    }
+
+    .article-content h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 3rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 3px solid var(--accent-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .article-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .article-content h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .article-content p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .article-content strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .article-content a {
+      color: var(--accent-primary);
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+      border-bottom: 2px solid transparent;
+    }
+
+    .article-content a:hover {
+      color: var(--accent-secondary);
+      border-bottom-color: var(--accent-secondary);
+    }
+
+    /* Comparison Table */
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 2rem 0;
+      background: var(--bg-tertiary);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .comparison-table thead {
+      background: var(--gradient-primary);
+      color: white;
+    }
+
+    .comparison-table th {
+      padding: 1rem;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    .comparison-table td {
+      padding: 1rem;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .comparison-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .comparison-table tr:hover {
+      background: var(--bg-secondary);
+    }
+
+    /* Rating Stars */
+    .rating {
+      color: #ffd700;
+      font-size: 1.2rem;
+    }
+
+    /* Tool Cards */
+    .tool-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .tool-card {
+      background: var(--bg-tertiary);
+      border: 2px solid var(--border-light);
+      border-radius: 12px;
+      padding: 2rem;
+      transition: var(--transition);
+    }
+
+    .tool-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent-primary);
+    }
+
+    .tool-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .tool-card h4 {
+      color: var(--accent-primary);
+      font-size: 1.3rem;
+      margin: 0;
+    }
+
+    .tool-card .rating {
+      font-size: 1rem;
+    }
+
+    .tool-card-features {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0;
+    }
+
+    .tool-card-features li {
+      padding: 0.5rem 0;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-secondary);
+    }
+
+    .tool-card-features li i {
+      color: #10b981;
+      font-size: 0.9rem;
+    }
+
+    .tool-card-link {
+      display: inline-block;
+      background: var(--gradient-button);
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 1rem;
+      transition: var(--transition);
+    }
+
+    .tool-card-link:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Info Box */
+    .info-box {
+      background: linear-gradient(135deg, rgba(34, 21, 224, 0.05), rgba(223, 1, 216, 0.05));
+      border-left: 4px solid var(--accent-primary);
+      padding: 2rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .info-box h4 {
+      color: var(--accent-primary);
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .info-box ul {
+      margin-left: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .info-box li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Tip Box */
+    .tip-box {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.1));
+      border-left: 4px solid #10b981;
+      padding: 1.5rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .tip-box h4 {
+      color: #10b981;
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* Warning Box */
+    .warning-box {
+      background: linear-gradient(135deg, rgba(255, 193, 7, 0.1), rgba(255, 152, 0, 0.1));
+      border-left: 4px solid #ff9800;
+      padding: 1.5rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .warning-box h4 {
+      color: #ff9800;
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      margin-top: 3rem;
+    }
+
+    .faq-item {
+      background: var(--bg-tertiary);
+      border: 2px solid var(--border-light);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+      transition: var(--transition);
+    }
+
+    .faq-item:hover {
+      border-color: var(--accent-primary);
+    }
+
+    .faq-question {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--accent-primary);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .faq-answer {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+
+    /* CTA Box */
+    .cta-box {
+      background: var(--gradient-primary);
+      color: white;
+      border-radius: 20px;
+      padding: 3rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .cta-box h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    .cta-box p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+      color: white;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: white;
+      color: var(--accent-primary);
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 3px solid white;
+    }
+
+    .cta-button:hover {
+      background: transparent;
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Back to Blog Button */
+    .back-to-blog {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--bg-secondary);
+      color: var(--accent-hover);
+      border: 2px solid var(--border-light);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+      margin-bottom: 2rem;
+    }
+
+    .back-to-blog:hover {
+      background: var(--gradient-button);
+      color: white;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Share Section */
+    .share-section {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      margin-top: 3rem;
+    }
+
+    .share-section h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .share-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 2px solid;
+    }
+
+    .share-btn.twitter {
+      background: #1DA1F2;
+      color: white;
+      border-color: #1DA1F2;
+    }
+
+    .share-btn.twitter:hover {
+      background: #0d8bd9;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.facebook {
+      background: #4267B2;
+      color: white;
+      border-color: #4267B2;
+    }
+
+    .share-btn.facebook:hover {
+      background: #365899;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.whatsapp {
+      background: #25D366;
+      color: white;
+      border-color: #25D366;
+    }
+
+    .share-btn.whatsapp:hover {
+      background: #1ebc57;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent-primary);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-tertiary);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(177, 47, 247, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Language transition */
+    .lang-transition {
+      animation: langChange 0.3s ease;
+    }
+
+    @keyframes langChange {
+      0% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      50% {
+        opacity: 0.5;
+        transform: translateY(-5px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      .article-container {
+        padding: 2rem 1rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-content {
+        padding: 1.5rem;
+      }
+
+      .article-content h2 {
+        font-size: 1.6rem;
+      }
+
+      .tool-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .comparison-table {
+        font-size: 0.85rem;
+      }
+
+      .comparison-table th,
+      .comparison-table td {
+        padding: 0.75rem 0.5rem;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="text-fonts.html">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+          <li><a href="symbols.html">Símbolos</a></li>
+          <li><a href="custom.html">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <!-- Language Selector -->
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" id="langBtn" aria-label="Select Language">
+            <span class="lang-flag" id="currentFlag">🇧🇷</span>
+            <span id="currentLang">PT</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-option" data-lang="pt">
+              <span class="lang-flag">🇧🇷</span>
+              <span>Português</span>
+            </div>
+            <div class="lang-option" data-lang="en">
+              <span class="lang-flag">🇺🇸</span>
+              <span>English</span>
+            </div>
+            <div class="lang-option" data-lang="es">
+              <span class="lang-flag">🇪🇸</span>
+              <span>Español</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <span>Dark</span>
+        </button>
+        <button class="mobile-menu-icon" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Article -->
+  <div class="article-container">
+    <a href="blog.html" class="back-to-blog">
+      <i class="fas fa-arrow-left"></i>
+      <span>Voltar ao Blog</span>
+    </a>
+
+    <!-- Article Header -->
+    <div class="article-header">
+      <span class="article-category"><i class="fas fa-magic"></i> FERRAMENTAS & TUTORIAIS</span>
+      <h1 class="article-title">Os Melhores Geradores de Letras Diferentes 2026: Sites e Apps Para Copiar e Colar</h1>
+      <div class="article-meta">
+        <span class="article-meta-item">
+          <i class="fas fa-calendar-alt"></i>
+          <span>22 de Fevereiro, 2026</span>
+        </span>
+        <span class="article-meta-item">
+          <i class="fas fa-clock"></i>
+          <span>13 min de leitura</span>
+        </span>
+        <span class="lang-badge">
+          <i class="fas fa-globe"></i>
+          <span>Disponível em 3 idiomas</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Article Content -->
+    <article class="article-content">
+      <section id="intro">
+        <h2><i class="fas fa-rocket"></i> Introdução: O Que São Geradores de Letras Diferentes?</h2>
+        
+        <p>Se você está procurando uma forma rápida de transformar seu texto comum em algo estiloso, o gerador de letras diferentes é a ferramenta certa. Basta digitar sua frase e pronto – aparecem várias opções de fontes estilizadas na hora. O melhor é que você não precisa instalar nada, funciona direto no navegador do celular ou computador.</p>
+
+        <p>Neste guia completo, vamos explorar os melhores geradores disponíveis em 2026, tanto sites quanto aplicativos, ajudando você a escolher a ferramenta perfeita para suas necessidades. Se você quer personalizar seu <a href="blog-instagram-letras.html">perfil no Instagram</a>, criar <a href="blog-free-fire-nicks.html">nicks únicos para Free Fire</a>, ou estilizar seu <a href="blog-whatsapp-letras.html">status do WhatsApp</a>, você vai encontrar a ferramenta ideal aqui.</p>
+
+        <div class="info-box">
+          <h4><i class="fas fa-info-circle"></i> Como Funcionam os Geradores?</h4>
+          <p>Os geradores de letras diferentes não criam fontes novas. Na verdade, eles utilizam caracteres Unicode – uma biblioteca universal de símbolos que todos os dispositivos reconhecem. Quando você "transforma" seu texto, o gerador está simplesmente substituindo letras normais por símbolos Unicode que se parecem com letras estilizadas.</p>
+          <p>Por isso funcionam em qualquer lugar: <a href="blog-letras-multiplas-plataformas.html">Facebook, TikTok, Twitter</a>, jogos, e-mails, documentos... Se o sistema aceita texto, aceita esses caracteres especiais!</p>
+        </div>
+      </section>
+
+      <section id="sites">
+        <h2><i class="fas fa-globe-americas"></i> Melhores Sites de Letras Diferentes</h2>
+        
+        <p>Existem vários sites especializados nisso. Alguns são simples, outros têm mais opções, mas todos fazem a mesma mágica: você escreve, escolhe a fonte, copia e cola onde quiser. O segredo por trás disso são os caracteres Unicode, aquela biblioteca universal que todo celular e computador entende.</p>
+
+        <p>O bom dessas ferramentas online é que funcionam em qualquer lugar. Você pode estar no celular, no tablet, no computador da escola ou no trabalho – é só abrir o navegador e acessar. Não precisa baixar aplicativo, não ocupa espaço, não tem atualização.</p>
+
+        <h3><i class="fas fa-star"></i> Top 5 Sites Recomendados</h3>
+
+        <div class="tool-cards">
+          <div class="tool-card">
+            <div class="tool-card-header">
+              <h4>Letras Diferentes (Este Site)</h4>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+            <ul class="tool-card-features">
+              <li><i class="fas fa-check-circle"></i> Mais de 200 estilos de fontes</li>
+              <li><i class="fas fa-check-circle"></i> Interface limpa e intuitiva</li>
+              <li><i class="fas fa-check-circle"></i> 100% gratuito sem anúncios invasivos</li>
+              <li><i class="fas fa-check-circle"></i> Funciona em português, inglês e espanhol</li>
+              <li><i class="fas fa-check-circle"></i> Visualização em tempo real</li>
+            </ul>
+            <a href="index.html" class="tool-card-link">Experimentar Agora</a>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-card-header">
+              <h4>LingoJam</h4>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+            </div>
+            <ul class="tool-card-features">
+              <li><i class="fas fa-check-circle"></i> Grande variedade de estilos</li>
+              <li><i class="fas fa-check-circle"></i> Interface simples</li>
+              <li><i class="fas fa-times-circle" style="color: #ef4444;"></i> Muitos anúncios</li>
+              <li><i class="fas fa-check-circle"></i> Sem necessidade de cadastro</li>
+            </ul>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-card-header">
+              <h4>CoolSymbol</h4>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+            </div>
+            <ul class="tool-card-features">
+              <li><i class="fas fa-check-circle"></i> Muitos símbolos e emojis</li>
+              <li><i class="fas fa-check-circle"></i> Categorias organizadas</li>
+              <li><i class="fas fa-times-circle" style="color: #ef4444;"></i> Interface um pouco confusa</li>
+              <li><i class="fas fa-check-circle"></i> Ferramentas adicionais</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tip-box">
+          <h4><i class="fas fa-lightbulb"></i> Dica: Experimente Vários</h4>
+          <p>Cada gerador tem seu conjunto único de fontes. Vale a pena experimentar vários sites para encontrar aquele estilo perfeito que você está procurando. Salve seus favoritos nos marcadores do navegador para acesso rápido!</p>
+        </div>
+      </section>
+
+      <section id="apps">
+        <h2><i class="fas fa-mobile-alt"></i> Melhores Apps de Letras Diferentes</h2>
+        
+        <p>Se você prefere ter a ferramenta sempre à mão, existem apps específicos pra isso. Na Google Play, tem um app chamado "Letras diferentes e símbolos" que já passa de 10 milhões de downloads. Os usuários elogiam bastante a praticidade.</p>
+
+        <p>Esses aplicativos são verdadeiros canivetes suíços das letras. Você abre, digita, escolhe a fonte, copia. Alguns ainda têm espaço pra salvar suas frases favoritas, então não precisa ficar digitando toda vez.</p>
+
+        <h3><i class="fas fa-android"></i> Apps Para Android</h3>
+
+        <div class="info-box">
+          <h4><i class="fab fa-google-play"></i> Top 3 Apps na Play Store</h4>
+          <ul>
+            <li><strong>Letras Diferentes e Símbolos:</strong> +10M downloads, avaliação 4.5★. Interface simples, muitas fontes, funciona offline.</li>
+            <li><strong>Stylish Text:</strong> +5M downloads, avaliação 4.6★. Design moderno, categorias bem organizadas, tema escuro disponível.</li>
+            <li><strong>Fancy Text Generator:</strong> +1M downloads, avaliação 4.4★. Leve e rápido, ideal para dispositivos com pouco espaço.</li>
+          </ul>
+        </div>
+
+        <h3><i class="fas fa-apple-alt"></i> Apps Para iOS</h3>
+
+        <div class="info-box">
+          <h4><i class="fab fa-app-store-ios"></i> Top 3 Apps na App Store</h4>
+          <ul>
+            <li><strong>Font Keyboard:</strong> Teclado customizado que permite usar fontes diferentes direto enquanto digita.</li>
+            <li><strong>Cool Fonts:</strong> Interface elegante, integração com iMessage, milhares de combinações.</li>
+            <li><strong>Fonts - For Instagram:</strong> Focado em redes sociais, templates prontos para bio e stories.</li>
+          </ul>
+        </div>
+
+        <div class="warning-box">
+          <h4><i class="fas fa-exclamation-triangle"></i> Atenção com Permissões</h4>
+          <p>Alguns apps pedem permissões desnecessárias. Um gerador de letras não precisa acessar sua câmera, microfone ou contatos. Leia sempre as permissões antes de instalar e dê preferência a apps bem avaliados e de desenvolvedores conhecidos.</p>
+        </div>
+      </section>
+
+      <section id="copiar-colar">
+        <h2><i class="fas fa-copy"></i> Método Copiar e Colar: Como Funciona</h2>
+        
+        <p>Esse é o método mais usado: copiar e colar. Você digita sua frase no site, olha as opções, escolhe a que mais gosta, copia e vai pro Instagram, WhatsApp ou jogo colar. É simples, rápido e funciona sempre.</p>
+
+        <p>A busca por "letras diferentes para copiar e colar" é uma das mais comuns. As pessoas querem praticidade: chegar no site, ver as opções, copiar e sair usando. E os sites entregam exatamente isso, sem complicação.</p>
+
+        <h3><i class="fas fa-list-ol"></i> Tutorial Passo a Passo</h3>
+
+        <div class="info-box">
+          <h4><i class="fas fa-graduation-cap"></i> Como Usar Qualquer Gerador</h4>
+          <ol style="margin-left: 1.5rem; margin-top: 1rem;">
+            <li><strong>Acesse o gerador:</strong> Abra o <a href="index.html">site ou app</a> de sua preferência</li>
+            <li><strong>Digite seu texto:</strong> Escreva a frase, palavra ou nick que deseja estilizar</li>
+            <li><strong>Veja os resultados:</strong> O gerador mostra instantaneamente todas as versões disponíveis</li>
+            <li><strong>Escolha seu favorito:</strong> Navegue pelas opções e selecione a que mais gostar</li>
+            <li><strong>Copie:</strong> Na maioria dos sites, há um botão "Copiar" ao lado. Clique ou segure no texto</li>
+            <li><strong>Cole onde quiser:</strong> Vá até a plataforma desejada e cole (Ctrl+V ou segurar > Colar)</li>
+            <li><strong>Pronto!</strong> Seu texto estilizado está pronto para uso</li>
+          </ol>
+        </div>
+
+        <p>Na hora de copiar, a maioria dos sites já tem um botão de "copiar" do lado de cada fonte. É só clicar que o texto vai direto pra área de transferência do celular. Depois é só colar onde quiser.</p>
+
+        <div class="tip-box">
+          <h4><i class="fas fa-mobile-alt"></i> No Celular É Ainda Mais Fácil</h4>
+          <p>No smartphone, o processo é o mesmo. A diferença é que alguns geradores otimizados para mobile deixam o botão de copiar bem maior e fácil de tocar. Alguns até vibram levemente quando você copia, confirmando a ação!</p>
+        </div>
+      </section>
+
+      <section id="comparacao">
+        <h2><i class="fas fa-balance-scale"></i> Comparação: Sites vs Apps</h2>
+        
+        <p>Tanto sites quanto apps têm suas vantagens. A escolha depende de como você pretende usar as letras diferentes. Veja nossa comparação detalhada:</p>
+
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Característica</th>
+              <th>Sites (Navegador)</th>
+              <th>Apps (Instalados)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Instalação</strong></td>
+              <td>Não necessária ✅</td>
+              <td>Requer download ⚠️</td>
+            </tr>
+            <tr>
+              <td><strong>Espaço no Dispositivo</strong></td>
+              <td>Nenhum ✅</td>
+              <td>5-20 MB ⚠️</td>
+            </tr>
+            <tr>
+              <td><strong>Acesso Offline</strong></td>
+              <td>Não ❌</td>
+              <td>Alguns sim ✅</td>
+            </tr>
+            <tr>
+              <td><strong>Velocidade</strong></td>
+              <td>Rápido ✅</td>
+              <td>Muito rápido ✅</td>
+            </tr>
+            <tr>
+              <td><strong>Variedade de Fontes</strong></td>
+              <td>Alta ✅</td>
+              <td>Média a Alta ✅</td>
+            </tr>
+            <tr>
+              <td><strong>Atualizações</strong></td>
+              <td>Automáticas ✅</td>
+              <td>Manuais ⚠️</td>
+            </tr>
+            <tr>
+              <td><strong>Anúncios</strong></td>
+              <td>Variável ⚠️</td>
+              <td>Variável ⚠️</td>
+            </tr>
+            <tr>
+              <td><strong>Privacidade</strong></td>
+              <td>Melhor ✅</td>
+              <td>Depende do app ⚠️</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="info-box">
+          <h4><i class="fas fa-trophy"></i> Veredito</h4>
+          <p><strong>Use Sites quando:</strong> Você precisa de variedade, não quer ocupar espaço no celular, ou usa letras diferentes ocasionalmente.</p>
+          <p><strong>Use Apps quando:</strong> Você usa letras diferentes frequentemente, precisa de acesso offline, ou quer recursos extras como salvamento de favoritos.</p>
+          <p><strong>Melhor opção:</strong> Ter ambos! Use nosso <a href="index.html">site para variedade</a> e um app leve para acesso rápido quando estiver sem internet.</p>
+        </div>
+      </section>
+
+      <section id="dicas">
+        <h2><i class="fas fa-star"></i> Dicas Para Usar Geradores Eficientemente</h2>
+        
+        <p>Pra gerar letras diferentes, o processo é sempre o mesmo: escrever, esperar a mágica acontecer, escolher, copiar. Alguns sites têm mais opções, outros menos, mas todos entregam o básico bem feito.</p>
+
+        <h3><i class="fas fa-check-double"></i> Melhores Práticas</h3>
+
+        <div class="info-box">
+          <h4><i class="fas fa-thumbs-up"></i> 10 Dicas Profissionais</h4>
+          <ol style="margin-left: 1.5rem; margin-top: 1rem;">
+            <li><strong>Teste antes de usar:</strong> Sempre visualize como ficou antes de postar em público</li>
+            <li><strong>Acentos podem falhar:</strong> Algumas fontes não suportam ç, á, é. Teste seu texto completo</li>
+            <li><strong>Menos é mais:</strong> Não use letras diferentes em TUDO. Reserve para momentos especiais</li>
+            <li><strong>Salve seus favoritos:</strong> Anote quais fontes você mais usa para encontrar rápido depois</li>
+            <li><strong>Combine com emojis:</strong> Letras diferentes + emojis estratégicos = resultado perfeito</li>
+            <li><strong>Cuidado com excesso:</strong> Textos muito elaborados podem cansar a leitura</li>
+            <li><strong>Considere o contexto:</strong> Fonte divertida para TikTok, séria para LinkedIn</li>
+            <li><strong>Verifique compatibilidade:</strong> Teste em dispositivos diferentes se possível</li>
+            <li><strong>Use marcadores:</strong> Salve os geradores favoritos no navegador</li>
+            <li><strong>Explore estilos:</strong> Não fique sempre na mesma fonte. Experimente!</li>
+          </ol>
+        </div>
+
+        <h3><i class="fas fa-palette"></i> Tipos de Fontes Disponíveis</h3>
+
+        <p>As opções de letras para copiar são muitas: tem letra cursiva, letra de forma, letra com espaço, letra ao contrário, letra com símbolos, letra com emojis. É só ir testando até achar a que combina com você.</p>
+
+        <div class="tip-box">
+          <h4><i class="fas fa-list"></i> Categorias Populares</h4>
+          <p><strong>Cursiva/Script:</strong> Elegante, para perfis românticos ou sofisticados</p>
+          <p><strong>Negrito/Bold:</strong> Forte e impactante, para chamadas de atenção</p>
+          <p><strong>Gótico/Fraktur:</strong> Misteriosa e intensa, para estilo dark</p>
+          <p><strong>Símbolos Decorativos:</strong> Com ornamentos e detalhes extras</p>
+          <p><strong>Minimalista:</strong> Limpa e moderna, para perfis profissionais</p>
+          <p><strong>Invertida/Espelhada:</strong> Para criar efeitos visuais únicos</p>
+          <p>Veja todos os estilos em detalhes no nosso <a href="blog-guia-completo.html">guia completo de letras diferentes</a>.</p>
+        </div>
+      </section>
+
+      <section id="faq" class="faq-section">
+        <h2><i class="fas fa-question-circle"></i> Perguntas Frequentes (FAQ)</h2>
+        
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-chevron-right"></i>
+            <span>Os geradores de letras diferentes são seguros de usar?</span>
+          </div>
+          <div class="faq-answer">Sim! Os geradores baseados em web que não exigem download são os mais seguros. Eles apenas convertem caracteres Unicode e não armazenam seus dados. Sites como o nosso funcionam apenas do lado do cliente (no seu navegador), então nenhuma informação é enviada para servidores. Para apps, sempre verifique as avaliações e permissões antes de instalar.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-chevron-right"></i>
+            <span>Preciso pagar para usar geradores de letras diferentes?</span>
+          </div>
+          <div class="faq-answer">Não! A grande maioria dos geradores, incluindo o nosso, são 100% gratuitos. Alguns apps podem oferecer versões premium com recursos extras (como remoção de anúncios ou fontes exclusivas), mas as versões gratuitas são mais que suficientes para uso normal. Nunca pague por algo que você pode conseguir de graça!</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-chevron-right"></i>
+            <span>Por que algumas fontes não funcionam em certos lugares?</span>
+          </div>
+          <div class="faq-answer">Isso acontece porque alguns sistemas ou plataformas antigas não suportam todos os caracteres Unicode. A maioria das redes sociais modernas (Instagram, WhatsApp, Facebook, TikTok) suporta perfeitamente. Problemas geralmente ocorrem em sistemas muito antigos ou em alguns jogos com limitações técnicas. Sempre teste antes de usar em algo importante.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-chevron-right"></i>
+            <span>Sites ou apps: qual é melhor?</span>
+          </div>
+          <div class="faq-answer">Depende do seu uso! Sites são melhores para uso ocasional, não ocupam espaço e sempre têm a versão mais atualizada. Apps são ideais se você usa letras diferentes frequentemente e quer acesso rápido, mesmo offline. Nossa recomendação: use nosso <a href="index.html">site para máxima variedade</a> e tenha um app leve como backup para quando estiver sem internet.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-chevron-right"></i>
+            <span>Posso usar letras diferentes em qualquer idioma?</span>
+          </div>
+          <div class="faq-answer">Os geradores funcionam com qualquer alfabeto latino (português, inglês, espanhol, etc.). No entanto, caracteres especiais como ç, á, é, í, ó, ú podem não estar disponíveis em todas as fontes. Sempre teste seu texto completo, especialmente em português, antes de usar. Nosso gerador suporta acentuação na maioria dos estilos!</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-chevron-right"></i>
+            <span>As letras diferentes afetam SEO ou busca em redes sociais?</span>
+          </div>
+          <div class="faq-answer">Sim, podem afetar! Mecanismos de busca e algoritmos de redes sociais têm mais dificuldade em indexar caracteres Unicode especiais. Por isso, recomendamos usar letras diferentes apenas para elementos visuais (nomes, títulos), mas mantenha hashtags, legendas principais e textos de busca em formato normal para melhor descobribilidade.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-chevron-right"></i>
+            <span>Quantas fontes existem disponíveis?</span>
+          </div>
+          <div class="faq-answer">O Unicode contém mais de 143.000 caracteres, mas nem todos são adequados para criar "fontes" legíveis. Um bom gerador oferece entre 50 a 200+ variações utilizáveis. Nosso <a href="index.html">gerador possui mais de 200 estilos diferentes</a>, desde fontes simples até as mais elaboradas com símbolos e decorações.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-chevron-right"></i>
+            <span>É possível criar minhas próprias fontes no gerador?</span>
+          </div>
+          <div class="faq-answer">Não exatamente. Os geradores trabalham com caracteres Unicode pré-existentes, então eles não "criam" fontes novas. O que você pode fazer é combinar diferentes estilos, adicionar símbolos decorativos e emojis para criar uma aparência única. Para fontes verdadeiramente personalizadas, você precisaria de software de design de fontes profissional.</div>
+        </div>
+      </section>
+
+      <section id="conclusao">
+        <h2><i class="fas fa-check-circle"></i> Conclusão: Escolha a Ferramenta Certa Para Você</h2>
+        
+        <p>Os geradores de letras diferentes revolucionaram a forma como nos expressamos online. Seja para personalizar seu <a href="blog-instagram-letras.html">perfil no Instagram</a>, criar <a href="blog-nicks-jogos.html">nicks únicos para jogos</a>, estilizar suas mensagens no <a href="blog-whatsapp-letras.html">WhatsApp</a>, ou até escolher a <a href="blog-letras-multiplas-plataformas.html">fonte perfeita para uma tatuagem</a>, agora você tem todas as ferramentas necessárias.</p>
+
+        <p>O gerador funciona de um jeito simples: você digita o texto, ele converte usando caracteres Unicode. Não é exatamente uma "fonte nova" que tá sendo criada, mas sim uma combinação de símbolos que já existem e se parecem com letras.</p>
+
+        <p>Tem site que se chama editor, mas na verdade é mais um gerador. Você não edita cada letra individualmente, mas sim escolhe entre estilos prontos. Funciona super bem pro dia a dia.</p>
+
+        <div class="info-box">
+          <h4><i class="fas fa-star"></i> Recapitulando: Principais Pontos</h4>
+          <ul>
+            <li><strong>Sites</strong> são ideais para variedade e uso ocasional sem ocupar espaço</li>
+            <li><strong>Apps</strong> são perfeitos para uso frequente e acesso offline</li>
+            <li><strong>Copiar e colar</strong> é o método universal que funciona em qualquer lugar</li>
+            <li><strong>Unicode</strong> é a tecnologia por trás de tudo, garantindo compatibilidade</li>
+            <li><strong>Teste sempre</strong> antes de usar em contextos importantes</li>
+            <li><strong>Segurança</strong> é fundamental - use fontes confiáveis e verificadas</li>
+          </ul>
+        </div>
+
+        <p>Os sites mais conhecidos nessa área são o Invertexto, o 4devs, o LetrasyFuentes, o Piliapp, o Messletters. Cada um tem seu estilo, mas todos cumprem bem o papel de transformar texto normal em letras estilizadas. Mas não se esqueça de experimentar nosso próprio <a href="index.html">gerador otimizado</a> – criado especificamente para falantes de português com suporte completo a acentuação!</p>
+
+        <div class="cta-box">
+          <h3><i class="fas fa-magic"></i> Comece Agora - 100% Gratuito!</h3>
+          <p>Experimente nosso gerador e transforme seus textos em segundos. Mais de 200 estilos, interface intuitiva, zero instalação.</p>
+          <a href="index.html" class="cta-button">
+            <i class="fas fa-rocket"></i>
+            <span>Gerar Letras Diferentes Agora</span>
+          </a>
+        </div>
+      </section>
+    </article>
+
+    <!-- Share Section -->
+    <div class="share-section">
+      <h3><i class="fas fa-share-alt"></i> Gostou do guia? Compartilhe!</h3>
+      <div class="share-buttons">
+        <a href="https://twitter.com/intent/tweet?text=Melhores Geradores de Letras&url=" class="share-btn twitter" target="_blank" rel="noopener">
+          <i class="fab fa-twitter"></i>
+          Twitter
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=" class="share-btn facebook" target="_blank" rel="noopener">
+          <i class="fab fa-facebook-f"></i>
+          Facebook
+        </a>
+        <a href="https://wa.me/?text=Melhores Geradores de Letras " class="share-btn whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="menu-footer">
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="about.html">Sobre nós</a>
+      <a href="contact.html">Contate-nos</a>
+    </div>
+    <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // Theme toggle
+      const themeToggle = document.getElementById('themeToggle');
+      let isDark = false;
+      
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+        const icon = this.querySelector('i');
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+        } else {
+          icon.className = 'fas fa-moon';
+        }
+      });
+
+      // Back to top
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    })();
+  </script>
+</body>
+</html>

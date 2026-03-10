@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprenda a personalizar seu perfil no Instagram com letras diferentes. Guia completo com dicas práticas em múltiplos idiomas.">
+  <meta name="keywords" content="instagram letras diferentes, bio instagram, fontes instagram, personalizar perfil instagram">
+  <title>Como Personalizar Seu Perfil no Instagram com Letras Diferentes</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.8;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Language Selector */
+    .language-selector {
+      position: relative;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: var(--transition);
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      right: 0;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      min-width: 150px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: var(--transition);
+      z-index: 1001;
+    }
+
+    .language-selector.active .lang-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: var(--transition);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .lang-option:last-child {
+      border-bottom: none;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .lang-option:first-child {
+      border-radius: 12px 12px 0 0;
+    }
+
+    .lang-option:hover {
+      background: var(--bg-tertiary);
+    }
+
+    .lang-option.active {
+      background: var(--gradient-button);
+      color: #fff;
+    }
+
+    .lang-flag {
+      font-size: 1.3rem;
+    }
+
+    .theme-toggle {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    /* Article Header */
+    .article-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 3rem 0;
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .article-category {
+      display: inline-block;
+      background: var(--gradient-button);
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .article-title {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1.2;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1.5rem;
+      padding: 0 1rem;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      color: var(--text-tertiary);
+      font-size: 0.95rem;
+    }
+
+    .article-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .article-meta-item i {
+      color: var(--accent-primary);
+    }
+
+    /* Language Badge */
+    .lang-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(34, 21, 224, 0.1);
+      color: var(--accent-primary);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 2px solid var(--accent-primary);
+    }
+
+    /* Article Content */
+    .article-content {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 2rem;
+    }
+
+    .article-content h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 3rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 3px solid var(--accent-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .article-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .article-content h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .article-content p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .article-content strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: var(--bg-tertiary);
+      border-left: 4px solid var(--accent-primary);
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin: 2rem 0;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0;
+    }
+
+    /* CTA Box */
+    .cta-box {
+      background: var(--gradient-primary);
+      color: white;
+      border-radius: 20px;
+      padding: 3rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .cta-box h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    .cta-box p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+      color: white;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: white;
+      color: var(--accent-primary);
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 3px solid white;
+    }
+
+    .cta-button:hover {
+      background: transparent;
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Back to Blog Button */
+    .back-to-blog {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--bg-secondary);
+      color: var(--accent-hover);
+      border: 2px solid var(--border-light);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+      margin-bottom: 2rem;
+    }
+
+    .back-to-blog:hover {
+      background: var(--gradient-button);
+      color: white;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Share Section */
+    .share-section {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      margin-top: 3rem;
+    }
+
+    .share-section h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .share-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 2px solid;
+    }
+
+    .share-btn.twitter {
+      background: #1DA1F2;
+      color: white;
+      border-color: #1DA1F2;
+    }
+
+    .share-btn.twitter:hover {
+      background: #0d8bd9;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.facebook {
+      background: #4267B2;
+      color: white;
+      border-color: #4267B2;
+    }
+
+    .share-btn.facebook:hover {
+      background: #365899;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.whatsapp {
+      background: #25D366;
+      color: white;
+      border-color: #25D366;
+    }
+
+    .share-btn.whatsapp:hover {
+      background: #1ebc57;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent-primary);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-tertiary);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(177, 47, 247, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Language transition */
+    .lang-transition {
+      animation: langChange 0.3s ease;
+    }
+
+    @keyframes langChange {
+      0% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      50% {
+        opacity: 0.5;
+        transform: translateY(-5px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      .article-container {
+        padding: 2rem 1rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-content {
+        padding: 1.5rem;
+      }
+
+      .article-content h2 {
+        font-size: 1.6rem;
+      }
+
+      .article-content h3 {
+        font-size: 1.3rem;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="text-fonts.html">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+          <li><a href="symbols.html">Símbolos</a></li>
+          <li><a href="custom.html">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <!-- Language Selector -->
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" id="langBtn" aria-label="Select Language">
+            <span class="lang-flag" id="currentFlag">🇧🇷</span>
+            <span id="currentLang">PT</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-option" data-lang="pt">
+              <span class="lang-flag">🇧🇷</span>
+              <span>Português</span>
+            </div>
+            <div class="lang-option" data-lang="en">
+              <span class="lang-flag">🇺🇸</span>
+              <span>English</span>
+            </div>
+            <div class="lang-option" data-lang="es">
+              <span class="lang-flag">🇪🇸</span>
+              <span>Español</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <span>Dark</span>
+        </button>
+        <button class="mobile-menu-icon" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Article -->
+  <div class="article-container">
+    <a href="blog.html" class="back-to-blog">
+      <i class="fas fa-arrow-left"></i>
+      <span data-i18n="back">Voltar ao Blog</span>
+    </a>
+
+    <!-- Article Header -->
+    <div class="article-header">
+      <span class="article-category"><i class="fab fa-instagram"></i> INSTAGRAM</span>
+      <h1 class="article-title" data-i18n="title">Como Personalizar Seu Perfil no Instagram com Letras Diferentes</h1>
+      <div class="article-meta">
+        <span class="article-meta-item">
+          <i class="fas fa-calendar-alt"></i>
+          <span data-i18n="date">19 de Fevereiro, 2026</span>
+        </span>
+        <span class="article-meta-item">
+          <i class="fas fa-clock"></i>
+          <span data-i18n="readtime">6 min de leitura</span>
+        </span>
+        <span class="lang-badge">
+          <i class="fas fa-globe"></i>
+          <span data-i18n="multilang">Disponível em 3 idiomas</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Article Content -->
+    <div class="article-content">
+      <section id="intro">
+        <p data-i18n="intro">Sabe aqueles perfis que têm aquele nome todo estilizado, cheio de detalhes? Dá pra fazer isso em segundos. Não precisa baixar nada complicado – existem sites e até o próprio teclado do celular que já ajudam nessa missão. O segredo é usar fontes que o Instagram reconhece, e acredite, tem bastante opção por aí.</p>
+      </section>
+
+      <section id="nome-instagram">
+        <h2><i class="fab fa-instagram"></i> <span data-i18n="h2-1">Como colocar nome no Instagram com letras diferentes?</span></h2>
+        
+        <p data-i18n="p1">Quer deixar seu perfil único? É mais simples do que parece. Você pode usar geradores online de fontes diferentes – basta digitar seu nome, escolher o estilo que mais combina com você e copiar o resultado. Depois, é só colar no campo "Nome" do seu perfil no Instagram.</p>
+
+        <div class="highlight-box">
+          <p data-i18n="tip1"><strong><i class="fas fa-lightbulb"></i> Dica importante:</strong> O seu @ (nome de usuário) não pode ser alterado com letras diferentes, apenas o nome de exibição que aparece no topo do seu perfil.</p>
+        </div>
+
+        <p data-i18n="p2">Lembre-se de que algumas fontes podem não funcionar em todos os dispositivos. Teste antes de definir como oficial para garantir que todos os seus seguidores consigam ver corretamente.</p>
+      </section>
+
+      <section id="bio-instagram">
+        <h2><i class="fas fa-pen-fancy"></i> <span data-i18n="h2-2">Como escrever na bio do Instagram com letras diferentes?</span></h2>
+        
+        <p data-i18n="p3">A bio é o cartão de visitas do perfil, né? Então faz todo sentido querer deixar ela bonita. Tem letras diferenciadas, símbolos, até desenhinhos que dá pra colocar lá. O lance é encontrar fontes que mantenham os acentos das palavras – ninguém quer escrever "coraçao" sem cedilha, certo?</p>
+
+        <p data-i18n="p4">Para criar uma bio impactante:</p>
+
+        <ul>
+          <li data-i18n="li1"><strong>Use fontes legíveis:</strong> Evite exageros que dificultem a leitura</li>
+          <li data-i18n="li2"><strong>Mantenha a identidade:</strong> Escolha estilos que representem sua personalidade</li>
+          <li data-i18n="li3"><strong>Combine com emojis:</strong> Mas sem exagerar – menos é mais</li>
+          <li data-i18n="li4"><strong>Teste em diferentes dispositivos:</strong> Veja como fica em vários celulares</li>
+        </ul>
+
+        <div class="highlight-box">
+          <p data-i18n="tip2"><strong><i class="fas fa-star"></i> Dica profissional:</strong> Crie diferentes versões da sua bio e teste qual gera mais engajamento e seguidores.</p>
+        </div>
+      </section>
+
+      <section id="onde-encontrar">
+        <h2><i class="fas fa-search"></i> <span data-i18n="h2-3">Onde posso encontrar letras diferentes?</span></h2>
+        
+        <p data-i18n="p5">A internet está cheia de cantinhos dedicados a isso. É só procurar por "gerador de letras diferentes" que aparece um monte. O legal é que muitos são gratuitos e super simples: você escreve, escolhe o estilo, copia e pronto. Funciona em redes sociais, bios, comentários, até em jogos.</p>
+
+        <p data-i18n="p6">Algumas opções populares:</p>
+
+        <ul>
+          <li data-i18n="li5"><strong>Geradores online:</strong> Sites especializados em criar fontes personalizadas</li>
+          <li data-i18n="li6"><strong>Aplicativos mobile:</strong> Apps dedicados para Android e iOS</li>
+          <li data-i18n="li7"><strong>Teclados especiais:</strong> Alguns teclados já vêm com fontes integradas</li>
+          <li data-i18n="li8"><strong>Bibliotecas de símbolos:</strong> Coleções de caracteres especiais e emojis</li>
+        </ul>
+      </section>
+
+      <section id="aplicativos">
+        <h2><i class="fas fa-mobile-alt"></i> <span data-i18n="h2-4">Aplicativo que tem letras diferentes</span></h2>
+        
+        <p data-i18n="p7">Tem apps específicos pra isso, tipo "Fonts" ou "Letras Diferentes". Eles são leves e fáceis de usar. Abriu, escolheu a fonte, copiou. E o melhor: a maioria salva as que você mais usa, então nem precisa ficar procurando toda vez.</p>
+
+        <p data-i18n="p8">Vantagens de usar aplicativos:</p>
+
+        <ul>
+          <li data-i18n="li9"><strong>Acesso offline:</strong> Use mesmo sem internet</li>
+          <li data-i18n="li10"><strong>Favoritos salvos:</strong> Guarde seus estilos preferidos</li>
+          <li data-i18n="li11"><strong>Preview em tempo real:</strong> Veja como fica antes de copiar</li>
+          <li data-i18n="li12"><strong>Integração rápida:</strong> Copie direto para suas redes sociais</li>
+        </ul>
+
+        <div class="highlight-box">
+          <p data-i18n="tip3"><strong><i class="fas fa-check-circle"></i> Recomendação:</strong> Escolha apps bem avaliados nas lojas e que não peçam permissões excessivas.</p>
+        </div>
+      </section>
+
+      <section id="conclusao">
+        <h2><i class="fas fa-flag-checkered"></i> <span data-i18n="h2-5">Conclusão: Seu Estilo, Seu Instagram</span></h2>
+        
+        <p data-i18n="p9">Personalizar seu perfil no Instagram com letras diferentes é uma forma simples e eficaz de se destacar. Seja criativo, mas mantenha sempre a legibilidade. Afinal, não adianta ter uma bio super estilizada se ninguém consegue ler!</p>
+
+        <p data-i18n="p10">Experimente diferentes estilos, veja o que combina mais com você e aproveite para dar aquele upgrade no seu perfil. Sua identidade digital começa pela forma como você se apresenta!</p>
+      </section>
+
+      <!-- CTA Box -->
+      <div class="cta-box">
+        <h3><i class="fas fa-magic"></i> <span data-i18n="cta-title">Pronto para Transformar Seu Perfil?</span></h3>
+        <p data-i18n="cta-text">Use nosso gerador gratuito e crie letras diferentes agora mesmo!</p>
+        <a href="index.html" class="cta-button">
+          <i class="fas fa-pencil-alt"></i>
+          <span data-i18n="cta-button">Começar Agora</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Share Section -->
+    <div class="share-section">
+      <h3><i class="fas fa-share-alt"></i> <span data-i18n="share-title">Gostou do artigo? Compartilhe!</span></h3>
+      <div class="share-buttons">
+        <a href="https://twitter.com/intent/tweet?text=Como Personalizar Seu Perfil no Instagram&url=" class="share-btn twitter" target="_blank" rel="noopener">
+          <i class="fab fa-twitter"></i>
+          Twitter
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=" class="share-btn facebook" target="_blank" rel="noopener">
+          <i class="fab fa-facebook-f"></i>
+          Facebook
+        </a>
+        <a href="https://wa.me/?text=Como Personalizar Seu Perfil no Instagram " class="share-btn whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="menu-footer">
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="about.html">Sobre nós</a>
+      <a href="contact.html">Contate-nos</a>
+    </div>
+    <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // ============================================
+      // MULTILINGUAL SYSTEM
+      // ============================================
+
+      const translations = {
+        pt: {
+          'back': 'Voltar ao Blog',
+          'title': 'Como Personalizar Seu Perfil no Instagram com Letras Diferentes',
+          'date': '19 de Fevereiro, 2026',
+          'readtime': '6 min de leitura',
+          'multilang': 'Disponível em 3 idiomas',
+          'intro': 'Sabe aqueles perfis que têm aquele nome todo estilizado, cheio de detalhes? Dá pra fazer isso em segundos. Não precisa baixar nada complicado – existem sites e até o próprio teclado do celular que já ajudam nessa missão. O segredo é usar fontes que o Instagram reconhece, e acredite, tem bastante opção por aí.',
+          'h2-1': 'Como colocar nome no Instagram com letras diferentes?',
+          'p1': 'Quer deixar seu perfil único? É mais simples do que parece. Você pode usar geradores online de fontes diferentes – basta digitar seu nome, escolher o estilo que mais combina com você e copiar o resultado. Depois, é só colar no campo "Nome" do seu perfil no Instagram.',
+          'tip1': '<strong><i class="fas fa-lightbulb"></i> Dica importante:</strong> O seu @ (nome de usuário) não pode ser alterado com letras diferentes, apenas o nome de exibição que aparece no topo do seu perfil.',
+          'p2': 'Lembre-se de que algumas fontes podem não funcionar em todos os dispositivos. Teste antes de definir como oficial para garantir que todos os seus seguidores consigam ver corretamente.',
+          'h2-2': 'Como escrever na bio do Instagram com letras diferentes?',
+          'p3': 'A bio é o cartão de visitas do perfil, né? Então faz todo sentido querer deixar ela bonita. Tem letras diferenciadas, símbolos, até desenhinhos que dá pra colocar lá. O lance é encontrar fontes que mantenham os acentos das palavras – ninguém quer escrever "coraçao" sem cedilha, certo?',
+          'p4': 'Para criar uma bio impactante:',
+          'li1': '<strong>Use fontes legíveis:</strong> Evite exageros que dificultem a leitura',
+          'li2': '<strong>Mantenha a identidade:</strong> Escolha estilos que representem sua personalidade',
+          'li3': '<strong>Combine com emojis:</strong> Mas sem exagerar – menos é mais',
+          'li4': '<strong>Teste em diferentes dispositivos:</strong> Veja como fica em vários celulares',
+          'tip2': '<strong><i class="fas fa-star"></i> Dica profissional:</strong> Crie diferentes versões da sua bio e teste qual gera mais engajamento e seguidores.',
+          'h2-3': 'Onde posso encontrar letras diferentes?',
+          'p5': 'A internet está cheia de cantinhos dedicados a isso. É só procurar por "gerador de letras diferentes" que aparece um monte. O legal é que muitos são gratuitos e super simples: você escreve, escolhe o estilo, copia e pronto. Funciona em redes sociais, bios, comentários, até em jogos.',
+          'p6': 'Algumas opções populares:',
+          'li5': '<strong>Geradores online:</strong> Sites especializados em criar fontes personalizadas',
+          'li6': '<strong>Aplicativos mobile:</strong> Apps dedicados para Android e iOS',
+          'li7': '<strong>Teclados especiais:</strong> Alguns teclados já vêm com fontes integradas',
+          'li8': '<strong>Bibliotecas de símbolos:</strong> Coleções de caracteres especiais e emojis',
+          'h2-4': 'Aplicativo que tem letras diferentes',
+          'p7': 'Tem apps específicos pra isso, tipo "Fonts" ou "Letras Diferentes". Eles são leves e fáceis de usar. Abriu, escolheu a fonte, copiou. E o melhor: a maioria salva as que você mais usa, então nem precisa ficar procurando toda vez.',
+          'p8': 'Vantagens de usar aplicativos:',
+          'li9': '<strong>Acesso offline:</strong> Use mesmo sem internet',
+          'li10': '<strong>Favoritos salvos:</strong> Guarde seus estilos preferidos',
+          'li11': '<strong>Preview em tempo real:</strong> Veja como fica antes de copiar',
+          'li12': '<strong>Integração rápida:</strong> Copie direto para suas redes sociais',
+          'tip3': '<strong><i class="fas fa-check-circle"></i> Recomendação:</strong> Escolha apps bem avaliados nas lojas e que não peçam permissões excessivas.',
+          'h2-5': 'Conclusão: Seu Estilo, Seu Instagram',
+          'p9': 'Personalizar seu perfil no Instagram com letras diferentes é uma forma simples e eficaz de se destacar. Seja criativo, mas mantenha sempre a legibilidade. Afinal, não adianta ter uma bio super estilizada se ninguém consegue ler!',
+          'p10': 'Experimente diferentes estilos, veja o que combina mais com você e aproveite para dar aquele upgrade no seu perfil. Sua identidade digital começa pela forma como você se apresenta!',
+          'cta-title': 'Pronto para Transformar Seu Perfil?',
+          'cta-text': 'Use nosso gerador gratuito e crie letras diferentes agora mesmo!',
+          'cta-button': 'Começar Agora',
+          'share-title': 'Gostou do artigo? Compartilhe!'
+        },
+        en: {
+          'back': 'Back to Blog',
+          'title': 'How to Customize Your Instagram Profile with Different Fonts',
+          'date': 'February 19, 2026',
+          'readtime': '6 min read',
+          'multilang': 'Available in 3 languages',
+          'intro': 'You know those profiles with stylized names full of details? You can do this in seconds. No need to download anything complicated – there are websites and even your phone keyboard that can help. The secret is using fonts that Instagram recognizes, and believe me, there are plenty of options.',
+          'h2-1': 'How to put a name on Instagram with different fonts?',
+          'p1': 'Want to make your profile unique? It\'s simpler than it seems. You can use online font generators – just type your name, choose the style that suits you best, and copy the result. Then just paste it in the "Name" field of your Instagram profile.',
+          'tip1': '<strong><i class="fas fa-lightbulb"></i> Important tip:</strong> Your @ (username) cannot be changed with different fonts, only the display name that appears at the top of your profile.',
+          'p2': 'Remember that some fonts may not work on all devices. Test before setting it as official to ensure all your followers can see it correctly.',
+          'h2-2': 'How to write in Instagram bio with different fonts?',
+          'p3': 'The bio is your profile\'s business card, right? So it makes sense to want to make it beautiful. There are different fonts, symbols, even little drawings you can put there. The trick is to find fonts that maintain word accents – nobody wants to write without proper characters, right?',
+          'p4': 'To create an impactful bio:',
+          'li1': '<strong>Use legible fonts:</strong> Avoid excesses that make reading difficult',
+          'li2': '<strong>Maintain identity:</strong> Choose styles that represent your personality',
+          'li3': '<strong>Combine with emojis:</strong> But don\'t overdo it – less is more',
+          'li4': '<strong>Test on different devices:</strong> See how it looks on various phones',
+          'tip2': '<strong><i class="fas fa-star"></i> Pro tip:</strong> Create different versions of your bio and test which generates more engagement and followers.',
+          'h2-3': 'Where can I find different fonts?',
+          'p5': 'The internet is full of places dedicated to this. Just search for "font generator" and tons will appear. The cool thing is that many are free and super simple: you write, choose the style, copy, and done. Works on social media, bios, comments, even games.',
+          'p6': 'Some popular options:',
+          'li5': '<strong>Online generators:</strong> Specialized websites for creating custom fonts',
+          'li6': '<strong>Mobile apps:</strong> Dedicated apps for Android and iOS',
+          'li7': '<strong>Special keyboards:</strong> Some keyboards come with integrated fonts',
+          'li8': '<strong>Symbol libraries:</strong> Collections of special characters and emojis',
+          'h2-4': 'Apps with different fonts',
+          'p7': 'There are specific apps for this, like "Fonts" or "Fancy Fonts". They\'re lightweight and easy to use. Open, choose the font, copy. And the best part: most save the ones you use most, so you don\'t have to search every time.',
+          'p8': 'Advantages of using apps:',
+          'li9': '<strong>Offline access:</strong> Use even without internet',
+          'li10': '<strong>Saved favorites:</strong> Keep your preferred styles',
+          'li11': '<strong>Real-time preview:</strong> See how it looks before copying',
+          'li12': '<strong>Quick integration:</strong> Copy directly to your social media',
+          'tip3': '<strong><i class="fas fa-check-circle"></i> Recommendation:</strong> Choose well-rated apps in stores that don\'t ask for excessive permissions.',
+          'h2-5': 'Conclusion: Your Style, Your Instagram',
+          'p9': 'Customizing your Instagram profile with different fonts is a simple and effective way to stand out. Be creative, but always maintain readability. After all, there\'s no point in having a super stylized bio if no one can read it!',
+          'p10': 'Try different styles, see what suits you best, and give your profile that upgrade. Your digital identity starts with how you present yourself!',
+          'cta-title': 'Ready to Transform Your Profile?',
+          'cta-text': 'Use our free generator and create different fonts right now!',
+          'cta-button': 'Start Now',
+          'share-title': 'Liked the article? Share it!'
+        },
+        es: {
+          'back': 'Volver al Blog',
+          'title': 'Cómo Personalizar Tu Perfil de Instagram con Letras Diferentes',
+          'date': '19 de Febrero, 2026',
+          'readtime': '6 min de lectura',
+          'multilang': 'Disponible en 3 idiomas',
+          'intro': '¿Sabes esos perfiles que tienen ese nombre todo estilizado, lleno de detalles? Puedes hacer esto en segundos. No necesitas descargar nada complicado – hay sitios web e incluso el teclado de tu celular que pueden ayudar. El secreto es usar fuentes que Instagram reconoce, y créeme, hay muchas opciones.',
+          'h2-1': '¿Cómo poner nombre en Instagram con letras diferentes?',
+          'p1': '¿Quieres hacer tu perfil único? Es más simple de lo que parece. Puedes usar generadores online de fuentes diferentes – solo escribe tu nombre, elige el estilo que más te guste y copia el resultado. Luego solo pégalo en el campo "Nombre" de tu perfil de Instagram.',
+          'tip1': '<strong><i class="fas fa-lightbulb"></i> Consejo importante:</strong> Tu @ (nombre de usuario) no puede ser alterado con letras diferentes, solo el nombre de visualización que aparece en la parte superior de tu perfil.',
+          'p2': 'Recuerda que algunas fuentes pueden no funcionar en todos los dispositivos. Prueba antes de establecerlo como oficial para asegurar que todos tus seguidores puedan verlo correctamente.',
+          'h2-2': '¿Cómo escribir en la bio de Instagram con letras diferentes?',
+          'p3': 'La bio es la tarjeta de presentación del perfil, ¿verdad? Entonces tiene todo el sentido querer dejarla bonita. Hay letras diferenciadas, símbolos, hasta dibujitos que puedes poner ahí. La cuestión es encontrar fuentes que mantengan los acentos de las palabras – nadie quiere escribir sin los caracteres apropiados, ¿cierto?',
+          'p4': 'Para crear una bio impactante:',
+          'li1': '<strong>Usa fuentes legibles:</strong> Evita excesos que dificulten la lectura',
+          'li2': '<strong>Mantén la identidad:</strong> Elige estilos que representen tu personalidad',
+          'li3': '<strong>Combina con emojis:</strong> Pero sin exagerar – menos es más',
+          'li4': '<strong>Prueba en diferentes dispositivos:</strong> Mira cómo queda en varios celulares',
+          'tip2': '<strong><i class="fas fa-star"></i> Consejo profesional:</strong> Crea diferentes versiones de tu bio y prueba cuál genera más engagement y seguidores.',
+          'h2-3': '¿Dónde puedo encontrar letras diferentes?',
+          'p5': 'Internet está lleno de lugares dedicados a esto. Solo busca "generador de letras diferentes" y aparecen muchos. Lo bueno es que muchos son gratuitos y súper simples: escribes, eliges el estilo, copias y listo. Funciona en redes sociales, bios, comentarios, hasta en juegos.',
+          'p6': 'Algunas opciones populares:',
+          'li5': '<strong>Generadores online:</strong> Sitios especializados en crear fuentes personalizadas',
+          'li6': '<strong>Aplicaciones móviles:</strong> Apps dedicadas para Android e iOS',
+          'li7': '<strong>Teclados especiales:</strong> Algunos teclados vienen con fuentes integradas',
+          'li8': '<strong>Bibliotecas de símbolos:</strong> Colecciones de caracteres especiales y emojis',
+          'h2-4': 'Aplicación que tiene letras diferentes',
+          'p7': 'Hay apps específicas para esto, como "Fonts" o "Letras Diferentes". Son ligeras y fáciles de usar. Abriste, elegiste la fuente, copiaste. Y lo mejor: la mayoría guarda las que más usas, así que no necesitas buscar cada vez.',
+          'p8': 'Ventajas de usar aplicaciones:',
+          'li9': '<strong>Acceso offline:</strong> Usa incluso sin internet',
+          'li10': '<strong>Favoritos guardados:</strong> Guarda tus estilos preferidos',
+          'li11': '<strong>Vista previa en tiempo real:</strong> Ve cómo queda antes de copiar',
+          'li12': '<strong>Integración rápida:</strong> Copia directo a tus redes sociales',
+          'tip3': '<strong><i class="fas fa-check-circle"></i> Recomendación:</strong> Elige apps bien evaluadas en las tiendas y que no pidan permisos excesivos.',
+          'h2-5': 'Conclusión: Tu Estilo, Tu Instagram',
+          'p9': 'Personalizar tu perfil de Instagram con letras diferentes es una forma simple y efectiva de destacar. Sé creativo, pero mantén siempre la legibilidad. Al final, no sirve tener una bio súper estilizada si nadie puede leerla!',
+          'p10': 'Experimenta diferentes estilos, ve qué te queda mejor y dale ese upgrade a tu perfil. ¡Tu identidad digital comienza por la forma en que te presentas!',
+          'cta-title': '¿Listo para Transformar Tu Perfil?',
+          'cta-text': '¡Usa nuestro generador gratuito y crea letras diferentes ahora mismo!',
+          'cta-button': 'Comenzar Ahora',
+          'share-title': '¿Te gustó el artículo? ¡Compártelo!'
+        }
+      };
+
+      const languageFlags = {
+        pt: '🇧🇷',
+        en: '🇺🇸',
+        es: '🇪🇸'
+      };
+
+      const languageCodes = {
+        pt: 'PT',
+        en: 'EN',
+        es: 'ES'
+      };
+
+      let currentLanguage = localStorage.getItem('articleLanguage') || 'pt';
+
+      function changeLanguage(lang) {
+        currentLanguage = lang;
+        localStorage.setItem('articleLanguage', lang);
+        
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es-ES' : 'en-US';
+        document.body.classList.add('lang-transition');
+
+        // Update all text elements
+        document.querySelectorAll('[data-i18n]').forEach(element => {
+          const key = element.getAttribute('data-i18n');
+          if (translations[lang][key]) {
+            // Use innerHTML for elements that may contain HTML
+            if (key.startsWith('tip') || key.startsWith('li')) {
+              element.innerHTML = translations[lang][key];
+            } else {
+              element.textContent = translations[lang][key];
+            }
+          }
+        });
+
+        document.getElementById('currentFlag').textContent = languageFlags[lang];
+        document.getElementById('currentLang').textContent = languageCodes[lang];
+
+        document.querySelectorAll('.lang-option').forEach(option => {
+          option.classList.remove('active');
+          if (option.getAttribute('data-lang') === lang) {
+            option.classList.add('active');
+          }
+        });
+
+        setTimeout(() => {
+          document.body.classList.remove('lang-transition');
+        }, 300);
+
+        document.getElementById('languageSelector').classList.remove('active');
+      }
+
+      // Initialize language
+      changeLanguage(currentLanguage);
+
+      // Language selector events
+      document.getElementById('langBtn').addEventListener('click', function(e) {
+        e.stopPropagation();
+        document.getElementById('languageSelector').classList.toggle('active');
+      });
+
+      document.querySelectorAll('.lang-option').forEach(option => {
+        option.addEventListener('click', function() {
+          const lang = this.getAttribute('data-lang');
+          changeLanguage(lang);
+        });
+      });
+
+      document.addEventListener('click', function(e) {
+        const selector = document.getElementById('languageSelector');
+        if (!selector.contains(e.target)) {
+          selector.classList.remove('active');
+        }
+      });
+
+      // Theme toggle
+      let isDark = false;
+      const themeToggle = document.getElementById('themeToggle');
+      
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+        
+        const icon = this.querySelector('i');
+        const text = this.querySelector('span');
+        
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+          text.textContent = 'Light';
+        } else {
+          icon.className = 'fas fa-moon';
+          text.textContent = 'Dark';
+        }
+      });
+
+      // Back to top
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    })();
+  </script>
+</body>
+</html>

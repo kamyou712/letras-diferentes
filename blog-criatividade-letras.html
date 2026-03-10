@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Y5F0B1VWS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Y5F0B1VWS');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Como desenhar letras diferentes para trabalhos, arte e no papel. Guia completo de lettering e criatividade manual.">
+  <title>Como Desenhar Letras Diferentes Para Trabalhos e Arte | Blog Letras Diferentes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244,83%,48%,1) 0%, hsla(302,99%,44%,1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+      --shadow-lg: 0 8px 24px rgba(0,0,0,0.15);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.7;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* HEADER */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+    .header__logo h1 { margin: 0; }
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+    .header__bottom--menu ul li a:hover,
+    .header__bottom--menu ul li a.active {
+      background: rgba(255,255,255,0.25);
+      transform: translateY(-2px);
+    }
+    .header__top--right { display: flex; align-items: center; gap: 0.75rem; }
+    .theme-toggle {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .theme-toggle:hover { background: rgba(255,255,255,0.3); transform: translateY(-2px); }
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* LANG SWITCHER */
+    .lang-switcher { position: relative; display: flex; align-items: center; }
+    .lang-btn {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      white-space: nowrap;
+    }
+    .lang-btn:hover { background: rgba(255,255,255,0.35); transform: translateY(-2px); }
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 10px);
+      right: 0;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+      overflow: hidden;
+      min-width: 160px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-8px) scale(0.97);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 2000;
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+    .dark .lang-dropdown { background: #1e2a4a; border-color: rgba(255,255,255,0.1); }
+    .lang-switcher.open .lang-dropdown {
+      opacity: 1;
+      pointer-events: all;
+      transform: translateY(0) scale(1);
+    }
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1.1rem;
+      cursor: pointer;
+      color: #323448;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: background 0.15s;
+      border: none;
+      background: none;
+      width: 100%;
+      text-align: left;
+    }
+    .dark .lang-option { color: #f1f1f1; }
+    .lang-option:hover { background: rgba(33,21,224,0.07); }
+    .dark .lang-option:hover { background: rgba(255,255,255,0.08); }
+    .lang-option.selected {
+      background: linear-gradient(90deg, rgba(33,21,224,0.1), rgba(223,1,216,0.07));
+      font-weight: 700;
+    }
+    .lang-divider { height: 1px; background: rgba(0,0,0,0.07); margin: 0.2rem 0; }
+    .dark .lang-divider { background: rgba(255,255,255,0.1); }
+
+    /* READING PROGRESS */
+    .reading-progress {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      background: var(--gradient-primary);
+      z-index: 9999;
+      width: 0%;
+      transition: width 0.1s linear;
+    }
+
+    /* ARTICLE HERO */
+    .article-hero {
+      background: var(--gradient-primary);
+      padding: 5rem 1.5rem 7rem;
+      text-align: center;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    .article-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .article-hero-inner { position: relative; max-width: 780px; margin: 0 auto; }
+    .article-category-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.35);
+      border-radius: 50px;
+      padding: 0.45rem 1.2rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 1.5rem;
+      backdrop-filter: blur(6px);
+    }
+    .article-hero h1 {
+      font-size: clamp(1.8rem, 4.5vw, 3rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+    }
+    .article-meta-hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      font-size: 0.88rem;
+      opacity: 0.85;
+      flex-wrap: wrap;
+    }
+    .article-meta-hero span { display: flex; align-items: center; gap: 0.4rem; }
+
+    /* LAYOUT */
+    .article-wrapper {
+      max-width: 1200px;
+      margin: -3rem auto 0;
+      padding: 0 1.5rem 4rem;
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 3rem;
+      align-items: start;
+      position: relative;
+      z-index: 10;
+    }
+
+    /* ARTICLE CARD */
+    .article-card {
+      background: var(--bg-secondary);
+      border-radius: 24px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      animation: slideUp 0.6s ease both;
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .article-featured-image {
+      width: 100%;
+      height: 300px;
+      background: var(--gradient-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 6rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .floating-letters {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    .fl-letter {
+      position: absolute;
+      font-weight: 700;
+      color: rgba(255,255,255,0.08);
+      user-select: none;
+      animation: floatLetter linear infinite;
+    }
+    @keyframes floatLetter {
+      from { transform: translateY(110%) rotate(var(--rot)); }
+      to   { transform: translateY(-110%) rotate(var(--rot)); }
+    }
+    .hero-icon {
+      position: relative;
+      z-index: 1;
+      filter: drop-shadow(0 8px 24px rgba(0,0,0,0.2));
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-12px); }
+    }
+
+    /* ARTICLE BODY */
+    .article-body { padding: 2.5rem; }
+    .article-body h2 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 2.5rem 0 1rem;
+      padding-left: 1rem;
+      border-left: 4px solid;
+      border-image: var(--gradient-primary) 1;
+      line-height: 1.3;
+    }
+    .article-body h2:first-child { margin-top: 0; }
+    .article-body p {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.25rem;
+      line-height: 1.85;
+    }
+
+    /* PULL QUOTE */
+    .pull-quote {
+      background: var(--bg-tertiary);
+      border-left: 5px solid;
+      border-image: var(--gradient-primary) 1;
+      border-radius: 0 16px 16px 0;
+      padding: 1.5rem 1.75rem;
+      margin: 2rem 0;
+      position: relative;
+    }
+    .pull-quote::before {
+      content: '\201C';
+      font-size: 5rem;
+      line-height: 1;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      position: absolute;
+      top: -0.5rem;
+      left: 1rem;
+      opacity: 0.5;
+    }
+    .pull-quote p {
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--text-primary);
+      margin: 0;
+      padding-left: 1.5rem;
+      line-height: 1.6;
+    }
+
+    /* HIGHLIGHT BOX */
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(33,21,224,0.06), rgba(223,1,216,0.06));
+      border: 1px solid rgba(177,47,247,0.18);
+      border-radius: 16px;
+      padding: 1.5rem 1.75rem;
+      margin: 2rem 0;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+    .highlight-box .hb-icon { font-size: 1.5rem; flex-shrink: 0; margin-top: 0.1rem; }
+    .highlight-box p { margin: 0; font-size: 0.98rem; color: var(--text-secondary); }
+
+    /* STEPS */
+    .steps-list {
+      list-style: none;
+      margin: 1.5rem 0 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .steps-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      background: var(--bg-tertiary);
+      border-radius: 14px;
+      padding: 1rem 1.25rem;
+      border: 1px solid var(--border-light);
+      transition: var(--transition);
+    }
+    .steps-list li:hover { transform: translateX(4px); box-shadow: var(--shadow-sm); }
+    .step-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--gradient-button);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .step-text { font-size: 0.97rem; color: var(--text-secondary); line-height: 1.5; padding-top: 0.3rem; }
+    .step-text strong { color: var(--text-primary); display: block; margin-bottom: 0.2rem; }
+
+    /* TOOLS GRID */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0 2rem;
+    }
+    .tool-card {
+      background: var(--bg-tertiary);
+      border-radius: 14px;
+      padding: 1.25rem 1rem;
+      text-align: center;
+      border: 1px solid var(--border-light);
+      transition: var(--transition);
+    }
+    .tool-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: rgba(177,47,247,0.2); }
+    .tool-card .tool-icon { font-size: 1.8rem; margin-bottom: 0.5rem; display: block; }
+    .tool-card .tool-name { font-size: 0.82rem; font-weight: 600; color: var(--text-primary); }
+    .tool-card .tool-desc { font-size: 0.75rem; color: var(--text-tertiary); margin-top: 0.2rem; }
+
+    /* TAGS */
+    .article-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-light);
+    }
+    .tag {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-light);
+      border-radius: 50px;
+      padding: 0.35rem 1rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .tag:hover { background: var(--gradient-button); color: #fff; border-color: transparent; }
+
+    /* SHARE BAR */
+    .share-bar {
+      background: var(--bg-secondary);
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
+      padding: 1.25rem 1.5rem;
+      margin-top: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      border: 1px solid var(--border-light);
+    }
+    .share-bar p { font-size: 0.9rem; font-weight: 600; color: var(--text-primary); margin: 0; }
+    .share-buttons { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.45rem 1rem;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      text-decoration: none;
+      color: #fff;
+    }
+    .share-btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+    .share-btn.whatsapp { background: #25d366; }
+    .share-btn.twitter  { background: #1da1f2; }
+    .share-btn.copy     { background: var(--gradient-button); }
+
+    /* SIDEBAR */
+    .sidebar { display: flex; flex-direction: column; gap: 1.5rem; }
+    .sidebar-widget {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+    }
+    .widget-header {
+      background: var(--gradient-primary);
+      padding: 1rem 1.25rem;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-transform: uppercase;
+    }
+    .widget-body { padding: 1.25rem; }
+    .related-post {
+      display: flex;
+      gap: 0.75rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--border-light);
+      text-decoration: none;
+      transition: var(--transition);
+      align-items: flex-start;
+    }
+    .related-post:last-child { border-bottom: none; padding-bottom: 0; }
+    .related-post:first-child { padding-top: 0; }
+    .related-post:hover { transform: translateX(4px); }
+    .related-post-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--gradient-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .related-post-text h4 {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.3;
+      margin-bottom: 0.2rem;
+    }
+    .related-post-text span { font-size: 0.75rem; color: var(--text-tertiary); }
+    .cta-widget {
+      background: var(--gradient-primary);
+      border-radius: 20px;
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      color: #fff;
+    }
+    .cta-widget .cta-icon { font-size: 2.5rem; margin-bottom: 0.75rem; }
+    .cta-widget h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.6rem; }
+    .cta-widget p { font-size: 0.88rem; opacity: 0.88; margin-bottom: 1.25rem; line-height: 1.5; }
+    .cta-widget a {
+      display: inline-block;
+      background: #fff;
+      color: var(--accent-primary);
+      font-weight: 700;
+      padding: 0.7rem 1.75rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+    .cta-widget a:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.2); }
+    .author-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 1.5rem;
+      gap: 0.75rem;
+    }
+    .author-avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: var(--gradient-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.8rem;
+    }
+    .author-name { font-weight: 700; font-size: 0.95rem; color: var(--text-primary); }
+    .author-desc { font-size: 0.82rem; color: var(--text-tertiary); line-height: 1.5; }
+
+    /* BACK TO TOP */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem; right: 2rem;
+      font-size: 1.3rem;
+      width: 50px; height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+    #back-to-top-btn:hover { transform: translateY(-3px); }
+    #back-to-top-btn.visible { display: flex; align-items: center; justify-content: center; animation: fadeIn 0.3s ease; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+
+    /* FOOTER */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .menu-footer a { color: var(--text-secondary); text-decoration: none; font-weight: 500; transition: color 0.2s; }
+    .menu-footer a:hover { color: var(--accent-primary); }
+    .footer p { text-align: center; color: var(--text-tertiary); margin: 0; }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .article-wrapper { grid-template-columns: 1fr; margin-top: -2rem; }
+    }
+    @media (max-width: 640px) {
+      .article-body { padding: 1.5rem; }
+      .article-hero { padding: 3rem 1rem 5rem; }
+      .header__bottom--menu { display: none; }
+      .mobile-menu-icon { display: block; }
+      .article-featured-image { height: 220px; font-size: 4rem; }
+      .tools-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <!-- HEADER -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html" class="active">Blog</a></li>
+          <li><a href="text-fonts.html" data-i18n="nav.fonts">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html" data-i18n="nav.nick">Letras Para Nick</a></li>
+          <li><a href="symbols.html" data-i18n="nav.symbols">Símbolos</a></li>
+          <li><a href="custom.html" data-i18n="nav.custom">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+            <span id="currentFlag">🇧🇷</span>
+            <span id="currentLangLabel">PT</span>
+            <i class="fas fa-chevron-down" style="font-size:0.7rem;opacity:0.8;"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown" role="menu">
+            <button class="lang-option selected" data-lang="pt" role="menuitem"><span>🇧🇷</span> Português</button>
+            <div class="lang-divider"></div>
+            <button class="lang-option" data-lang="en" role="menuitem"><span>🇺🇸</span> English</button>
+            <div class="lang-divider"></div>
+            <button class="lang-option" data-lang="es" role="menuitem"><span>🇪🇸</span> Español</button>
+          </div>
+        </div>
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i>
+          <span data-i18n="theme.dark">Dark</span>
+        </button>
+        <button class="mobile-menu-icon"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ARTICLE HERO -->
+  <section class="article-hero">
+    <div class="article-hero-inner">
+      <div class="article-category-badge">
+        <i class="fas fa-paint-brush"></i>
+        <span data-i18n="hero.badge">CRIATIVIDADE E TRABALHOS MANUAIS</span>
+      </div>
+      <h1 data-i18n="hero.title">Como Soltar a Criatividade: Desenhando Letras Diferentes Para Trabalhos e Arte</h1>
+      <div class="article-meta-hero">
+        <span><i class="far fa-calendar"></i> 19 Fev 2026</span>
+        <span><i class="far fa-clock"></i> <span data-i18n="hero.readtime">5 min de leitura</span></span>
+        <span><i class="fas fa-tag"></i> <span data-i18n="hero.tags">Criatividade • Lettering • Arte</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLE + SIDEBAR -->
+  <div class="article-wrapper">
+    <main>
+      <article class="article-card">
+
+        <!-- Featured Image -->
+        <div class="article-featured-image">
+          <div class="floating-letters" id="floatingLetters"></div>
+          <span class="hero-icon">🎨</span>
+        </div>
+
+        <div class="article-body">
+
+          <!-- Intro -->
+          <p data-i18n="intro">Letras são muito mais do que símbolos pra transmitir palavras — elas podem ser arte. Se você já parou pra admirar um cartaz bem feito, um caderno caprichado ou um mural de lettering na rua, sabe exatamente do que estamos falando. A boa notícia é que qualquer pessoa pode aprender a criar letras únicas, seja no papel ou no digital.</p>
+
+          <!-- Section 1 -->
+          <h2 data-i18n="s1.title">Como fazer letras diferentes para trabalhos?</h2>
+          <p data-i18n="s1.p1">Trabalho escolar, apresentação, cartaz — tudo fica mais interessante com uma mistura de letras. Mas aqui vai uma dica de amigo: equilíbrio é tudo. Usar uma fonte diferente no título e outra mais simples no texto já dá um charme sem ficar cansativo pra ler. O importante é que o conteúdo continue compreensível.</p>
+
+          <div class="pull-quote">
+            <p data-i18n="s1.quote">Uma fonte diferente no título já transforma qualquer trabalho comum em algo memorável — sem precisar exagerar.</p>
+          </div>
+
+          <p data-i18n="s1.p2">A regra de ouro é: <strong data-i18n="s1.rule">máximo duas fontes diferentes por peça</strong>. Uma pra chamar atenção (títulos) e outra pra facilitar a leitura (corpo do texto). Isso vale pra trabalho escolar, cartaz, apresentação de slides, qualquer coisa.</p>
+
+          <ul class="steps-list">
+            <li>
+              <div class="step-num">1</div>
+              <div class="step-text"><strong data-i18n="step1.title">Escolha o título primeiro</strong><span data-i18n="step1.desc">Defina qual parte vai ter destaque e use a fonte criativa só ali.</span></div>
+            </li>
+            <li>
+              <div class="step-num">2</div>
+              <div class="step-text"><strong data-i18n="step2.title">Mantenha o corpo simples</strong><span data-i18n="step2.desc">Texto corrido pede legibilidade. Letra cursiva bonita, mas difícil de ler, atrapalha.</span></div>
+            </li>
+            <li>
+              <div class="step-num">3</div>
+              <div class="step-text"><strong data-i18n="step3.title">Use tamanhos para criar hierarquia</strong><span data-i18n="step3.desc">Título grande, subtítulo médio, texto menor. Isso guia o olhar naturalmente.</span></div>
+            </li>
+            <li>
+              <div class="step-num">4</div>
+              <div class="step-text"><strong data-i18n="step4.title">Teste antes de finalizar</strong><span data-i18n="step4.desc">Leia em voz alta. Se travar na leitura, simplifique a fonte.</span></div>
+            </li>
+          </ul>
+
+          <!-- Section 2 -->
+          <h2 data-i18n="s2.title">Como desenhar letras diferentes?</h2>
+          <p data-i18n="s2.p1">Se você curte colocar a mão no papel, desenhar letra é quase uma terapia. Começa treinando o alfabeto em tamanho grande, depois vai brincando com grossura, inclinação, detalhes. Lettering é um universo à parte — tem até cursos só disso. E o legal é que não tem certo ou errado, tem o seu estilo.</p>
+
+          <div class="highlight-box">
+            <span class="hb-icon">💡</span>
+            <p data-i18n="s2.tip"><strong>Dica de iniciante:</strong> Comece com o alfabeto em letra de imprensa maiúscula, bem grande, numa folha sem pauta. Depois adicione espessura nas linhas descendentes (quando a caneta vai pra baixo). Esse é o princípio básico do lettering clássico.</p>
+          </div>
+
+          <p data-i18n="s2.p2">O segredo do lettering está na repetição. Não precisa de talento natural — precisa de prática. Grandes calígrafos do mundo treinam o mesmo traço centenas de vezes até ele virar instinto. Com 15 minutinhos por dia você já vê evolução em poucas semanas.</p>
+
+          <div class="pull-quote">
+            <p data-i18n="s2.quote">No lettering não tem certo ou errado — tem o seu estilo se formando a cada traço que você faz.</p>
+          </div>
+
+          <!-- Section 3 -->
+          <h2 data-i18n="s3.title">Como fazer letras diferentes no papel?</h2>
+          <p data-i18n="s3.p1">Agora, se a ideia é fugir do digital, pegar no lápis e criar algo único, o processo é outro. Dá pra usar canetas diferentes, fazer sombreado, criar efeitos 3D. O importante é praticar e descobrir qual estilo combina mais com você.</p>
+
+          <p data-i18n="s3.p2">Cada ferramenta entrega um resultado diferente. Veja o que você pode usar:</p>
+
+          <div class="tools-grid">
+            <div class="tool-card">
+              <span class="tool-icon">✒️</span>
+              <div class="tool-name" data-i18n="tool1.name">Caneta Brush</div>
+              <div class="tool-desc" data-i18n="tool1.desc">Traços fluidos e orgânicos</div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon">🖊️</span>
+              <div class="tool-name" data-i18n="tool2.name">Caneta Técnica</div>
+              <div class="tool-desc" data-i18n="tool2.desc">Precisão e uniformidade</div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon">✏️</span>
+              <div class="tool-name" data-i18n="tool3.name">Lápis HB/2B</div>
+              <div class="tool-desc" data-i18n="tool3.desc">Rascunho e esboço inicial</div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon">🖌️</span>
+              <div class="tool-name" data-i18n="tool4.name">Pincel Aquarela</div>
+              <div class="tool-desc" data-i18n="tool4.desc">Efeitos artísticos únicos</div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon">🖋️</span>
+              <div class="tool-name" data-i18n="tool5.name">Caligrafia Clássica</div>
+              <div class="tool-desc" data-i18n="tool5.desc">Elegância e tradição</div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon">🎨</span>
+              <div class="tool-name" data-i18n="tool6.name">Marcador Dupla Ponta</div>
+              <div class="tool-desc" data-i18n="tool6.desc">Versátil para iniciantes</div>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <span class="hb-icon">🎯</span>
+            <p data-i18n="s3.tip"><strong>Efeito 3D fácil:</strong> Escreva a letra normalmente, depois adicione uma sombra paralela a 45° abaixo e à direita. Preencha essa sombra com uma cor mais escura ou hachurado. Pronto — efeito tridimensional sem complicação.</p>
+          </div>
+
+          <p data-i18n="s3.p3">E lembra: o papel não precisa ser branco. Letras douradas ou metálicas em papel kraft, letras brancas em fundo preto, letras coloridas em papel de cor — cada combinação cria um clima completamente diferente. Experimente!</p>
+
+          <!-- Tags -->
+          <div class="article-tags">
+            <span class="tag">#Lettering</span>
+            <span class="tag">#Criatividade</span>
+            <span class="tag">#Caligrafia</span>
+            <span class="tag">#Arte</span>
+            <span class="tag">#TrabalhoEscolar</span>
+            <span class="tag">#Desenho</span>
+            <span class="tag">#Fontes</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Share Bar -->
+      <div class="share-bar">
+        <p><i class="fas fa-share-alt"></i> <span data-i18n="share.label">Compartilhar artigo</span></p>
+        <div class="share-buttons">
+          <a href="#" class="share-btn whatsapp" id="shareWhatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="#" class="share-btn twitter" id="shareTwitter"><i class="fab fa-twitter"></i> Twitter</a>
+          <button class="share-btn copy" id="copyLink"><i class="fas fa-link"></i> <span data-i18n="share.copy">Copiar link</span></button>
+        </div>
+      </div>
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="sidebar-widget">
+        <div class="widget-header"><i class="fas fa-pen-nib"></i> <span data-i18n="widget.author">Sobre o Autor</span></div>
+        <div class="author-box">
+          <div class="author-avatar">👤</div>
+          <div class="author-name">Equipe Letras Diferentes</div>
+          <div class="author-desc" data-i18n="author.desc">Especialistas em tipografia, caligrafia e comunicação visual. Escrevemos sobre letras, fontes e a arte de se expressar através da escrita.</div>
+        </div>
+      </div>
+
+      <div class="cta-widget">
+        <div class="cta-icon">✨</div>
+        <h3 data-i18n="cta.title">Crie Letras Únicas</h3>
+        <p data-i18n="cta.desc">Use nosso gerador e experimente centenas de estilos de letras — grátis!</p>
+        <a href="index.html" data-i18n="cta.btn">Experimentar Agora</a>
+      </div>
+
+      <div class="sidebar-widget">
+        <div class="widget-header"><i class="fas fa-newspaper"></i> <span data-i18n="widget.related">Artigos Relacionados</span></div>
+        <div class="widget-body">
+          <a href="blog-psicologia-escrita.html" class="related-post">
+            <div class="related-post-icon"><i class="fas fa-brain"></i></div>
+            <div class="related-post-text">
+              <h4 data-i18n="rel1.title">A Psicologia da Escrita</h4>
+              <span>19 Fev 2026</span>
+            </div>
+          </a>
+          <a href="blog-letras-combinam.html" class="related-post">
+            <div class="related-post-icon"><i class="fas fa-user-circle"></i></div>
+            <div class="related-post-text">
+              <h4 data-i18n="rel2.title">Letras que Combinam com Você</h4>
+              <span>18 Fev 2026</span>
+            </div>
+          </a>
+          <a href="blog-gerador-letras.html" class="related-post">
+            <div class="related-post-icon"><i class="fas fa-magic"></i></div>
+            <div class="related-post-text">
+              <h4 data-i18n="rel3.title">Gerador de Letras: Estilos Únicos</h4>
+              <span>18 Fev 2026</span>
+            </div>
+          </a>
+          <a href="blog-guia-teclado-celular.html" class="related-post">
+            <div class="related-post-icon"><i class="fas fa-keyboard"></i></div>
+            <div class="related-post-text">
+              <h4 data-i18n="rel4.title">Letras no Teclado e Celular</h4>
+              <span>19 Fev 2026</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="sidebar-widget">
+        <div class="widget-header"><i class="fas fa-folder"></i> <span data-i18n="widget.categories">Categorias</span></div>
+        <div class="widget-body" style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <a href="blog.html" class="tag">Tutoriais</a>
+          <a href="blog.html" class="tag">Dicas</a>
+          <a href="blog.html" class="tag">Instagram</a>
+          <a href="blog.html" class="tag">Psicologia</a>
+          <a href="blog.html" class="tag" style="background:var(--gradient-button);color:#fff;border-color:transparent;">Criatividade</a>
+          <a href="blog.html" class="tag">Tendências</a>
+        </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <ul class="menu-footer">
+      <li><a href="privacy-policy.html" data-i18n="footer.privacy">Política de Privacidade</a></li>
+      <li><a href="about.html" data-i18n="footer.about">Sobre nós</a></li>
+      <li><a href="contact.html" data-i18n="footer.contact">Contate-nos</a></li>
+    </ul>
+    <p data-i18n="footer.copy">© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <button id="back-to-top-btn"><i class="fas fa-arrow-up"></i></button>
+
+  <script>
+  (function () {
+    'use strict';
+
+    const translations = {
+      pt: {
+        'nav.fonts':'Fontes De Texto','nav.nick':'Letras Para Nick','nav.symbols':'Símbolos','nav.custom':'Personalizadas',
+        'theme.dark':'Dark','theme.light':'Light',
+        'hero.badge':'CRIATIVIDADE E TRABALHOS MANUAIS',
+        'hero.title':'Como Soltar a Criatividade: Desenhando Letras Diferentes Para Trabalhos e Arte',
+        'hero.readtime':'5 min de leitura','hero.tags':'Criatividade • Lettering • Arte',
+        'intro':'Letras são muito mais do que símbolos pra transmitir palavras — elas podem ser arte. Se você já parou pra admirar um cartaz bem feito, um caderno caprichado ou um mural de lettering na rua, sabe exatamente do que estamos falando. A boa notícia é que qualquer pessoa pode aprender a criar letras únicas, seja no papel ou no digital.',
+        's1.title':'Como fazer letras diferentes para trabalhos?',
+        's1.p1':'Trabalho escolar, apresentação, cartaz — tudo fica mais interessante com uma mistura de letras. Mas aqui vai uma dica de amigo: equilíbrio é tudo. Usar uma fonte diferente no título e outra mais simples no texto já dá um charme sem ficar cansativo pra ler. O importante é que o conteúdo continue compreensível.',
+        's1.quote':'Uma fonte diferente no título já transforma qualquer trabalho comum em algo memorável — sem precisar exagerar.',
+        's1.p2':'A regra de ouro é:',
+        's1.rule':'máximo duas fontes diferentes por peça.',
+        'step1.title':'Escolha o título primeiro','step1.desc':'Defina qual parte vai ter destaque e use a fonte criativa só ali.',
+        'step2.title':'Mantenha o corpo simples','step2.desc':'Texto corrido pede legibilidade. Letra cursiva bonita, mas difícil de ler, atrapalha.',
+        'step3.title':'Use tamanhos para criar hierarquia','step3.desc':'Título grande, subtítulo médio, texto menor. Isso guia o olhar naturalmente.',
+        'step4.title':'Teste antes de finalizar','step4.desc':'Leia em voz alta. Se travar na leitura, simplifique a fonte.',
+        's2.title':'Como desenhar letras diferentes?',
+        's2.p1':'Se você curte colocar a mão no papel, desenhar letra é quase uma terapia. Começa treinando o alfabeto em tamanho grande, depois vai brincando com grossura, inclinação, detalhes. Lettering é um universo à parte — tem até cursos só disso. E o legal é que não tem certo ou errado, tem o seu estilo.',
+        's2.tip':'Dica de iniciante: Comece com o alfabeto em letra de imprensa maiúscula, bem grande, numa folha sem pauta. Depois adicione espessura nas linhas descendentes (quando a caneta vai pra baixo). Esse é o princípio básico do lettering clássico.',
+        's2.p2':'O segredo do lettering está na repetição. Não precisa de talento natural — precisa de prática. Grandes calígrafos do mundo treinam o mesmo traço centenas de vezes até ele virar instinto. Com 15 minutinhos por dia você já vê evolução em poucas semanas.',
+        's2.quote':'No lettering não tem certo ou errado — tem o seu estilo se formando a cada traço que você faz.',
+        's3.title':'Como fazer letras diferentes no papel?',
+        's3.p1':'Agora, se a ideia é fugir do digital, pegar no lápis e criar algo único, o processo é outro. Dá pra usar canetas diferentes, fazer sombreado, criar efeitos 3D. O importante é praticar e descobrir qual estilo combina mais com você.',
+        's3.p2':'Cada ferramenta entrega um resultado diferente. Veja o que você pode usar:',
+        'tool1.name':'Caneta Brush','tool1.desc':'Traços fluidos e orgânicos',
+        'tool2.name':'Caneta Técnica','tool2.desc':'Precisão e uniformidade',
+        'tool3.name':'Lápis HB/2B','tool3.desc':'Rascunho e esboço inicial',
+        'tool4.name':'Pincel Aquarela','tool4.desc':'Efeitos artísticos únicos',
+        'tool5.name':'Caligrafia Clássica','tool5.desc':'Elegância e tradição',
+        'tool6.name':'Marcador Dupla Ponta','tool6.desc':'Versátil para iniciantes',
+        's3.tip':'Efeito 3D fácil: Escreva a letra normalmente, depois adicione uma sombra paralela a 45° abaixo e à direita. Preencha essa sombra com uma cor mais escura ou hachurado. Pronto — efeito tridimensional sem complicação.',
+        's3.p3':'E lembra: o papel não precisa ser branco. Letras douradas ou metálicas em papel kraft, letras brancas em fundo preto, letras coloridas em papel de cor — cada combinação cria um clima completamente diferente. Experimente!',
+        'share.label':'Compartilhar artigo','share.copy':'Copiar link',
+        'widget.author':'Sobre o Autor','widget.related':'Artigos Relacionados','widget.categories':'Categorias',
+        'author.desc':'Especialistas em tipografia, caligrafia e comunicação visual. Escrevemos sobre letras, fontes e a arte de se expressar através da escrita.',
+        'cta.title':'Crie Letras Únicas','cta.desc':'Use nosso gerador e experimente centenas de estilos de letras — grátis!','cta.btn':'Experimentar Agora',
+        'rel1.title':'A Psicologia da Escrita','rel2.title':'Letras que Combinam com Você','rel3.title':'Gerador de Letras: Estilos Únicos','rel4.title':'Letras no Teclado e Celular',
+        'footer.privacy':'Política de Privacidade','footer.about':'Sobre nós','footer.contact':'Contate-nos',
+        'footer.copy':'© Copyright 2026 Letras Diferentes • Todos os direitos reservados',
+      },
+      en: {
+        'nav.fonts':'Text Fonts','nav.nick':'Nick Letters','nav.symbols':'Symbols','nav.custom':'Custom',
+        'theme.dark':'Dark','theme.light':'Light',
+        'hero.badge':'CREATIVITY & HANDMADE WORK',
+        'hero.title':'Unleash Your Creativity: Drawing Different Letters for Projects and Art',
+        'hero.readtime':'5 min read','hero.tags':'Creativity • Lettering • Art',
+        'intro':'Letters are much more than symbols to convey words — they can be art. If you have ever stopped to admire a well-crafted poster, a beautifully decorated notebook, or a lettering mural on the street, you know exactly what we are talking about. The good news is that anyone can learn to create unique letters, whether on paper or digitally.',
+        's1.title':'How to use different letters for school projects?',
+        's1.p1':'School projects, presentations, posters — everything becomes more interesting with a mix of letters. But here is a friendly tip: balance is everything. Using one different font for the title and a simpler one for the body text adds charm without becoming tiring to read. The important thing is that the content stays understandable.',
+        's1.quote':'One different font in the title is enough to turn any ordinary project into something memorable — no need to overdo it.',
+        's1.p2':'The golden rule is:',
+        's1.rule':'maximum two different fonts per piece.',
+        'step1.title':'Choose the title first','step1.desc':'Decide which part gets the spotlight and use the creative font only there.',
+        'step2.title':'Keep the body simple','step2.desc':'Running text needs legibility. A beautiful but hard-to-read cursive can hurt readability.',
+        'step3.title':'Use sizes to create hierarchy','step3.desc':'Big title, medium subtitle, smaller body text. This guides the eye naturally.',
+        'step4.title':'Test before finishing','step4.desc':'Read it aloud. If you stumble while reading, simplify the font.',
+        's2.title':'How to draw different letters?',
+        's2.p1':'If you enjoy putting pen to paper, drawing letters is almost therapeutic. Start by practicing the alphabet in large size, then play with thickness, angle and details. Lettering is a world of its own — there are even dedicated courses for it. And the great thing is there is no right or wrong, only your style.',
+        's2.tip':'Beginner tip: Start with uppercase print letters, nice and large, on a blank sheet. Then add thickness to the downstrokes (when the pen moves downward). That is the basic principle of classic lettering.',
+        's2.p2':'The secret to lettering is repetition. You do not need natural talent — you need practice. Great calligraphers around the world train the same stroke hundreds of times until it becomes instinct. With just 15 minutes a day you will see progress within a few weeks.',
+        's2.quote':'In lettering there is no right or wrong — only your style forming with every stroke you make.',
+        's3.title':'How to make different letters on paper?',
+        's3.p1':'Now, if the idea is to go analog, pick up a pencil and create something unique, the process is different. You can use different pens, add shading, create 3D effects. The important thing is to practice and discover which style suits you best.',
+        's3.p2':'Each tool delivers a different result. Here is what you can use:',
+        'tool1.name':'Brush Pen','tool1.desc':'Fluid and organic strokes',
+        'tool2.name':'Technical Pen','tool2.desc':'Precision and uniformity',
+        'tool3.name':'HB/2B Pencil','tool3.desc':'Sketching and initial draft',
+        'tool4.name':'Watercolor Brush','tool4.desc':'Unique artistic effects',
+        'tool5.name':'Classic Calligraphy','tool5.desc':'Elegance and tradition',
+        'tool6.name':'Dual-Tip Marker','tool6.desc':'Versatile for beginners',
+        's3.tip':'Easy 3D effect: Write the letter normally, then add a parallel shadow at 45° below and to the right. Fill that shadow with a darker color or hatching. Done — a three-dimensional effect with no fuss.',
+        's3.p3':'And remember: the paper does not have to be white. Gold or metallic letters on kraft paper, white letters on black background, colorful letters on colored paper — each combination creates a completely different mood. Experiment!',
+        'share.label':'Share article','share.copy':'Copy link',
+        'widget.author':'About the Author','widget.related':'Related Articles','widget.categories':'Categories',
+        'author.desc':'Specialists in typography, calligraphy and visual communication. We write about letters, fonts and the art of self-expression through writing.',
+        'cta.title':'Create Unique Letters','cta.desc':'Use our generator and try hundreds of letter styles — free!','cta.btn':'Try Now',
+        'rel1.title':'The Psychology of Handwriting','rel2.title':'Letters That Match You','rel3.title':'Letter Generator: Unique Styles','rel4.title':'Letters on Keyboard and Mobile',
+        'footer.privacy':'Privacy Policy','footer.about':'About Us','footer.contact':'Contact Us',
+        'footer.copy':'© Copyright 2026 Different Letters • All rights reserved',
+      },
+      es: {
+        'nav.fonts':'Fuentes de Texto','nav.nick':'Letras Para Nick','nav.symbols':'Símbolos','nav.custom':'Personalizadas',
+        'theme.dark':'Oscuro','theme.light':'Claro',
+        'hero.badge':'CREATIVIDAD Y TRABAJOS MANUALES',
+        'hero.title':'Cómo Liberar tu Creatividad: Dibujando Letras Diferentes para Trabajos y Arte',
+        'hero.readtime':'5 min de lectura','hero.tags':'Creatividad • Lettering • Arte',
+        'intro':'Las letras son mucho más que símbolos para transmitir palabras — pueden ser arte. Si alguna vez te has detenido a admirar un cartel bien hecho, un cuaderno decorado o un mural de lettering en la calle, sabes exactamente de lo que hablamos. La buena noticia es que cualquier persona puede aprender a crear letras únicas, ya sea en papel o en formato digital.',
+        's1.title':'¿Cómo hacer letras diferentes para trabajos?',
+        's1.p1':'Trabajo escolar, presentación, cartel — todo se vuelve más interesante con una mezcla de letras. Pero aquí va un consejo de amigo: el equilibrio lo es todo. Usar una fuente diferente en el título y otra más simple en el texto ya le da un toque especial sin cansar la lectura. Lo importante es que el contenido siga siendo comprensible.',
+        's1.quote':'Una fuente diferente en el título ya transforma cualquier trabajo ordinario en algo memorable — sin necesidad de exagerar.',
+        's1.p2':'La regla de oro es:',
+        's1.rule':'máximo dos fuentes diferentes por pieza.',
+        'step1.title':'Elige el título primero','step1.desc':'Define qué parte tendrá protagonismo y usa la fuente creativa solo ahí.',
+        'step2.title':'Mantén el cuerpo simple','step2.desc':'El texto corrido necesita legibilidad. Una cursiva bonita pero difícil de leer perjudica.',
+        'step3.title':'Usa tamaños para crear jerarquía','step3.desc':'Título grande, subtítulo mediano, texto más pequeño. Esto guía la mirada de forma natural.',
+        'step4.title':'Prueba antes de finalizar','step4.desc':'Lee en voz alta. Si te trabas al leer, simplifica la fuente.',
+        's2.title':'¿Cómo dibujar letras diferentes?',
+        's2.p1':'Si te gusta poner la mano en el papel, dibujar letras es casi una terapia. Empieza practicando el alfabeto en tamaño grande, después ve jugando con el grosor, la inclinación y los detalles. El lettering es un universo aparte — hay incluso cursos dedicados solo a eso. Y lo mejor es que no hay correcto ni incorrecto, hay tu estilo.',
+        's2.tip':'Consejo para principiantes: Empieza con el alfabeto en mayúscula de imprenta, bien grande, en una hoja en blanco. Luego añade grosor a los trazos descendentes (cuando el bolígrafo baja). Ese es el principio básico del lettering clásico.',
+        's2.p2':'El secreto del lettering está en la repetición. No necesitas talento natural — necesitas práctica. Los grandes calígrafos del mundo entrenan el mismo trazo cientos de veces hasta que se convierte en instinto. Con solo 15 minutos al día verás evolución en pocas semanas.',
+        's2.quote':'En el lettering no hay correcto ni incorrecto — solo tu estilo formándose con cada trazo que haces.',
+        's3.title':'¿Cómo hacer letras diferentes en papel?',
+        's3.p1':'Ahora, si la idea es huir de lo digital, tomar un lápiz y crear algo único, el proceso es diferente. Puedes usar bolígrafos distintos, hacer sombreado, crear efectos 3D. Lo importante es practicar y descubrir qué estilo te queda mejor.',
+        's3.p2':'Cada herramienta entrega un resultado diferente. Mira lo que puedes usar:',
+        'tool1.name':'Pluma Brush','tool1.desc':'Trazos fluidos y orgánicos',
+        'tool2.name':'Pluma Técnica','tool2.desc':'Precisión y uniformidad',
+        'tool3.name':'Lápiz HB/2B','tool3.desc':'Boceto y borrador inicial',
+        'tool4.name':'Pincel Acuarela','tool4.desc':'Efectos artísticos únicos',
+        'tool5.name':'Caligrafía Clásica','tool5.desc':'Elegancia y tradición',
+        'tool6.name':'Marcador Doble Punta','tool6.desc':'Versátil para principiantes',
+        's3.tip':'Efecto 3D fácil: Escribe la letra normalmente, luego añade una sombra paralela a 45° abajo y a la derecha. Rellena esa sombra con un color más oscuro o tramado. Listo — efecto tridimensional sin complicaciones.',
+        's3.p3':'Y recuerda: el papel no tiene que ser blanco. Letras doradas o metálicas en papel kraft, letras blancas sobre fondo negro, letras de colores en papel de color — cada combinación crea un ambiente completamente diferente. ¡Experimenta!',
+        'share.label':'Compartir artículo','share.copy':'Copiar enlace',
+        'widget.author':'Sobre el Autor','widget.related':'Artículos Relacionados','widget.categories':'Categorías',
+        'author.desc':'Especialistas en tipografía, caligrafía y comunicación visual. Escribimos sobre letras, fuentes y el arte de expresarse a través de la escritura.',
+        'cta.title':'Crea Letras Únicas','cta.desc':'Usa nuestro generador y prueba cientos de estilos de letras — ¡gratis!','cta.btn':'Probar Ahora',
+        'rel1.title':'La Psicología de la Escritura','rel2.title':'Letras que Combinan Contigo','rel3.title':'Generador de Letras: Estilos Únicos','rel4.title':'Letras en Teclado y Móvil',
+        'footer.privacy':'Política de Privacidad','footer.about':'Sobre Nosotros','footer.contact':'Contáctanos',
+        'footer.copy':'© Copyright 2026 Letras Diferentes • Todos los derechos reservados',
+      }
+    };
+
+    const langMeta = {
+      pt: { flag: '🇧🇷', label: 'PT', htmlLang: 'pt-BR' },
+      en: { flag: '🇺🇸', label: 'EN', htmlLang: 'en' },
+      es: { flag: '🇪🇸', label: 'ES', htmlLang: 'es' },
+    };
+
+    let currentLang = localStorage.getItem('lang') || 'pt';
+    let isDark = false;
+
+    function applyTranslations(lang) {
+      const t = translations[lang];
+      if (!t) return;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+      document.documentElement.lang = langMeta[lang].htmlLang;
+      document.getElementById('currentFlag').textContent = langMeta[lang].flag;
+      document.getElementById('currentLangLabel').textContent = langMeta[lang].label;
+      document.querySelectorAll('.lang-option').forEach(btn => {
+        btn.classList.toggle('selected', btn.getAttribute('data-lang') === lang);
+      });
+      const themeSpan = document.querySelector('#themeToggle span');
+      if (themeSpan) themeSpan.textContent = isDark ? t['theme.light'] : t['theme.dark'];
+      currentLang = lang;
+      localStorage.setItem('lang', lang);
+    }
+
+    // Lang dropdown
+    const langSwitcher = document.getElementById('langSwitcher');
+    const langBtn = document.getElementById('langBtn');
+    langBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      const open = langSwitcher.classList.toggle('open');
+      langBtn.setAttribute('aria-expanded', open);
+    });
+    document.querySelectorAll('.lang-option').forEach(btn => {
+      btn.addEventListener('click', function () {
+        applyTranslations(this.getAttribute('data-lang'));
+        langSwitcher.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+    document.addEventListener('click', e => {
+      if (!langSwitcher.contains(e.target)) {
+        langSwitcher.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        langSwitcher.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Theme
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', function () {
+      isDark = !isDark;
+      document.body.classList.toggle('dark', isDark);
+      this.querySelector('i').className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+      this.querySelector('span').textContent = isDark ? translations[currentLang]['theme.light'] : translations[currentLang]['theme.dark'];
+    });
+
+    // Reading progress + back to top
+    const progressBar = document.getElementById('readingProgress');
+    const backToTopBtn = document.getElementById('back-to-top-btn');
+    window.addEventListener('scroll', () => {
+      const pct = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+      progressBar.style.width = pct + '%';
+      backToTopBtn.classList.toggle('visible', window.scrollY > 300);
+    });
+    backToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Floating letters
+    const container = document.getElementById('floatingLetters');
+    const chars = 'AaBbCcDdEeFfGgHhLlMmNnOoPpRrSsTtUuVv';
+    for (let i = 0; i < 18; i++) {
+      const el = document.createElement('span');
+      el.className = 'fl-letter';
+      el.textContent = chars[Math.floor(Math.random() * chars.length)];
+      const size = Math.random() * 40 + 20;
+      el.style.cssText = `font-size:${size}px;left:${Math.random()*100}%;--rot:${Math.random()*60-30}deg;animation-duration:${Math.random()*12+8}s;animation-delay:${Math.random()*-20}s;`;
+      container.appendChild(el);
+    }
+
+    // Share buttons
+    const url = encodeURIComponent(window.location.href);
+    const title = encodeURIComponent(document.title);
+    document.getElementById('shareWhatsapp').href = `https://wa.me/?text=${title}%20${url}`;
+    document.getElementById('shareTwitter').href = `https://twitter.com/intent/tweet?text=${title}&url=${url}`;
+    document.getElementById('copyLink').addEventListener('click', function () {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        this.innerHTML = '<i class="fas fa-check"></i> Copiado!';
+        setTimeout(() => { this.innerHTML = '<i class="fas fa-link"></i> <span data-i18n="share.copy">Copiar link</span>'; }, 2000);
+      });
+    });
+
+    applyTranslations(currentLang);
+  })();
+  </script>
+</body>
+</html>

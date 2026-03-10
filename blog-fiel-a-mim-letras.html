@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Y5F0B1VWS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Y5F0B1VWS');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="O fenômeno das letras diferentes: da frase Fiel a Mim aos memes. Como fontes com acentos transformam frases em arte.">
+  <title>O Fenômeno das Letras Diferentes: Da Frase "Fiel a Mim" aos Memes | Blog Letras Diferentes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244,83%,48%,1) 0%, hsla(302,99%,44%,1) 100%);
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+      --shadow-lg: 0 8px 24px rgba(0,0,0,0.15);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.7;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* HEADER */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+    .header__logo h1 { margin: 0; }
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+    .header__bottom--menu ul li a:hover,
+    .header__bottom--menu ul li a.active {
+      background: rgba(255,255,255,0.25);
+      transform: translateY(-2px);
+    }
+    .header__top--right { display: flex; align-items: center; gap: 0.75rem; }
+    .theme-toggle {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .theme-toggle:hover { background: rgba(255,255,255,0.3); transform: translateY(-2px); }
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* LANG SWITCHER */
+    .lang-switcher { position: relative; display: flex; align-items: center; }
+    .lang-btn {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      white-space: nowrap;
+    }
+    .lang-btn:hover { background: rgba(255,255,255,0.35); transform: translateY(-2px); }
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 10px);
+      right: 0;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+      overflow: hidden;
+      min-width: 160px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-8px) scale(0.97);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 2000;
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+    .dark .lang-dropdown { background: #1e2a4a; border-color: rgba(255,255,255,0.1); }
+    .lang-switcher.open .lang-dropdown { opacity: 1; pointer-events: all; transform: translateY(0) scale(1); }
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1.1rem;
+      cursor: pointer;
+      color: #323448;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: background 0.15s;
+      border: none;
+      background: none;
+      width: 100%;
+      text-align: left;
+    }
+    .dark .lang-option { color: #f1f1f1; }
+    .lang-option:hover { background: rgba(33,21,224,0.07); }
+    .dark .lang-option:hover { background: rgba(255,255,255,0.08); }
+    .lang-option.selected { background: linear-gradient(90deg, rgba(33,21,224,0.1), rgba(223,1,216,0.07)); font-weight: 700; }
+    .lang-divider { height: 1px; background: rgba(0,0,0,0.07); margin: 0.2rem 0; }
+    .dark .lang-divider { background: rgba(255,255,255,0.1); }
+
+    /* READING PROGRESS */
+    .reading-progress {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      background: var(--gradient-primary);
+      z-index: 9999;
+      width: 0%;
+      transition: width 0.1s linear;
+    }
+
+    /* ARTICLE HERO */
+    .article-hero {
+      background: var(--gradient-primary);
+      padding: 5rem 1.5rem 7rem;
+      text-align: center;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    .article-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .article-hero-inner { position: relative; max-width: 780px; margin: 0 auto; }
+    .article-category-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.35);
+      border-radius: 50px;
+      padding: 0.45rem 1.2rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 1.5rem;
+      backdrop-filter: blur(6px);
+    }
+    .article-hero h1 {
+      font-size: clamp(1.8rem, 4.5vw, 3rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+    }
+    .article-meta-hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      font-size: 0.88rem;
+      opacity: 0.85;
+      flex-wrap: wrap;
+    }
+    .article-meta-hero span { display: flex; align-items: center; gap: 0.4rem; }
+
+    /* LAYOUT */
+    .article-wrapper {
+      max-width: 1200px;
+      margin: -3rem auto 0;
+      padding: 0 1.5rem 4rem;
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 3rem;
+      align-items: start;
+      position: relative;
+      z-index: 10;
+    }
+
+    /* ARTICLE CARD */
+    .article-card {
+      background: var(--bg-secondary);
+      border-radius: 24px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      animation: slideUp 0.6s ease both;
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .article-featured-image {
+      width: 100%;
+      height: 300px;
+      background: var(--gradient-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 6rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .floating-letters { position: absolute; inset: 0; overflow: hidden; }
+    .fl-letter {
+      position: absolute;
+      font-weight: 700;
+      color: rgba(255,255,255,0.08);
+      user-select: none;
+      animation: floatLetter linear infinite;
+    }
+    @keyframes floatLetter {
+      from { transform: translateY(110%) rotate(var(--rot)); }
+      to   { transform: translateY(-110%) rotate(var(--rot)); }
+    }
+    .hero-icon {
+      position: relative;
+      z-index: 1;
+      filter: drop-shadow(0 8px 24px rgba(0,0,0,0.2));
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-12px); }
+    }
+
+    /* ARTICLE BODY */
+    .article-body { padding: 2.5rem; }
+    .article-body h2 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 2.5rem 0 1rem;
+      padding-left: 1rem;
+      border-left: 4px solid;
+      border-image: var(--gradient-primary) 1;
+      line-height: 1.3;
+    }
+    .article-body h2:first-child { margin-top: 0; }
+    .article-body p {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.25rem;
+      line-height: 1.85;
+    }
+
+    /* VIRAL PHRASE BOX */
+    .viral-box {
+      background: var(--gradient-primary);
+      border-radius: 20px;
+      padding: 2rem;
+      margin: 2rem 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .viral-box::before {
+      content: '🔥';
+      position: absolute;
+      top: -10px;
+      right: 1rem;
+      font-size: 3rem;
+      opacity: 0.3;
+    }
+    .viral-box .viral-phrase {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.4;
+      margin-bottom: 0.75rem;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+    .viral-box .viral-phrase em {
+      font-style: normal;
+      background: rgba(255,255,255,0.25);
+      padding: 0.1rem 0.5rem;
+      border-radius: 6px;
+    }
+    .viral-box .viral-sub {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.8);
+    }
+
+    /* PULL QUOTE */
+    .pull-quote {
+      background: var(--bg-tertiary);
+      border-left: 5px solid;
+      border-image: var(--gradient-primary) 1;
+      border-radius: 0 16px 16px 0;
+      padding: 1.5rem 1.75rem;
+      margin: 2rem 0;
+      position: relative;
+    }
+    .pull-quote::before {
+      content: '\201C';
+      font-size: 5rem;
+      line-height: 1;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      position: absolute;
+      top: -0.5rem;
+      left: 1rem;
+      opacity: 0.5;
+    }
+    .pull-quote p {
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--text-primary);
+      margin: 0;
+      padding-left: 1.5rem;
+      line-height: 1.6;
+    }
+
+    /* HIGHLIGHT BOX */
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(33,21,224,0.06), rgba(223,1,216,0.06));
+      border: 1px solid rgba(177,47,247,0.18);
+      border-radius: 16px;
+      padding: 1.5rem 1.75rem;
+      margin: 2rem 0;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+    .highlight-box .hb-icon { font-size: 1.5rem; flex-shrink: 0; margin-top: 0.1rem; }
+    .highlight-box p { margin: 0; font-size: 0.98rem; color: var(--text-secondary); }
+
+    /* ACCENT TABLE */
+    .accent-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+      gap: 0.75rem;
+      margin: 1.5rem 0 2rem;
+    }
+    .accent-card {
+      background: var(--bg-tertiary);
+      border-radius: 12px;
+      padding: 1rem 0.75rem;
+      text-align: center;
+      border: 1px solid var(--border-light);
+      transition: var(--transition);
+    }
+    .accent-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(177,47,247,0.25);
+    }
+    .accent-char {
+      font-size: 1.8rem;
+      font-weight: 700;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    .accent-name {
+      font-size: 0.72rem;
+      color: var(--text-tertiary);
+      font-weight: 500;
+    }
+
+    /* MEME CARDS */
+    .meme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0 2rem;
+    }
+    .meme-card {
+      background: var(--bg-tertiary);
+      border-radius: 16px;
+      padding: 1.25rem;
+      border: 1px solid var(--border-light);
+      text-align: center;
+      transition: var(--transition);
+    }
+    .meme-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .meme-card .meme-emoji { font-size: 2rem; margin-bottom: 0.5rem; display: block; }
+    .meme-card .meme-text {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.3rem;
+    }
+    .meme-card .meme-desc { font-size: 0.78rem; color: var(--text-tertiary); }
+
+    /* TAGS */
+    .article-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-light);
+    }
+    .tag {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-light);
+      border-radius: 50px;
+      padding: 0.35rem 1rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: var(--transition);
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .tag:hover { background: var(--gradient-button); color: #fff; border-color: transparent; }
+
+    /* SHARE BAR */
+    .share-bar {
+      background: var(--bg-secondary);
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
+      padding: 1.25rem 1.5rem;
+      margin-top: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      border: 1px solid var(--border-light);
+    }
+    .share-bar p { font-size: 0.9rem; font-weight: 600; color: var(--text-primary); margin: 0; }
+    .share-buttons { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.45rem 1rem;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      text-decoration: none;
+      color: #fff;
+    }
+    .share-btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+    .share-btn.whatsapp { background: #25d366; }
+    .share-btn.twitter  { background: #1da1f2; }
+    .share-btn.copy     { background: var(--gradient-button); }
+
+    /* SIDEBAR */
+    .sidebar { display: flex; flex-direction: column; gap: 1.5rem; }
+    .sidebar-widget {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+    }
+    .widget-header {
+      background: var(--gradient-primary);
+      padding: 1rem 1.25rem;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-transform: uppercase;
+    }
+    .widget-body { padding: 1.25rem; }
+    .related-post {
+      display: flex;
+      gap: 0.75rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--border-light);
+      text-decoration: none;
+      transition: var(--transition);
+      align-items: flex-start;
+    }
+    .related-post:last-child { border-bottom: none; padding-bottom: 0; }
+    .related-post:first-child { padding-top: 0; }
+    .related-post:hover { transform: translateX(4px); }
+    .related-post-icon {
+      width: 44px; height: 44px;
+      border-radius: 10px;
+      background: var(--gradient-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .related-post-text h4 {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.3;
+      margin-bottom: 0.2rem;
+    }
+    .related-post-text span { font-size: 0.75rem; color: var(--text-tertiary); }
+    .cta-widget {
+      background: var(--gradient-primary);
+      border-radius: 20px;
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      color: #fff;
+    }
+    .cta-widget .cta-icon { font-size: 2.5rem; margin-bottom: 0.75rem; }
+    .cta-widget h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.6rem; }
+    .cta-widget p { font-size: 0.88rem; opacity: 0.88; margin-bottom: 1.25rem; line-height: 1.5; }
+    .cta-widget a {
+      display: inline-block;
+      background: #fff;
+      color: var(--accent-primary);
+      font-weight: 700;
+      padding: 0.7rem 1.75rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+    .cta-widget a:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.2); }
+    .author-box {
+      display: flex; flex-direction: column;
+      align-items: center; text-align: center;
+      padding: 1.5rem; gap: 0.75rem;
+    }
+    .author-avatar {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      background: var(--gradient-primary);
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 1.8rem;
+    }
+    .author-name { font-weight: 700; font-size: 0.95rem; color: var(--text-primary); }
+    .author-desc { font-size: 0.82rem; color: var(--text-tertiary); line-height: 1.5; }
+
+    /* BACK TO TOP */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem; right: 2rem;
+      font-size: 1.3rem;
+      width: 50px; height: 50px;
+      background: var(--gradient-button);
+      color: #fff; cursor: pointer;
+      border: none; border-radius: 50%;
+      z-index: 999; box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+    #back-to-top-btn:hover { transform: translateY(-3px); }
+    #back-to-top-btn.visible { display: flex; align-items: center; justify-content: center; animation: fadeIn 0.3s ease; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+
+    /* FOOTER */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem; margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .menu-footer {
+      list-style: none;
+      display: flex; justify-content: center;
+      gap: 2rem; padding: 0;
+      margin-bottom: 1.5rem; flex-wrap: wrap;
+    }
+    .menu-footer a { color: var(--text-secondary); text-decoration: none; font-weight: 500; transition: color 0.2s; }
+    .menu-footer a:hover { color: var(--accent-primary); }
+    .footer p { text-align: center; color: var(--text-tertiary); margin: 0; }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) { .article-wrapper { grid-template-columns: 1fr; margin-top: -2rem; } }
+    @media (max-width: 640px) {
+      .article-body { padding: 1.5rem; }
+      .article-hero { padding: 3rem 1rem 5rem; }
+      .header__bottom--menu { display: none; }
+      .mobile-menu-icon { display: block; }
+      .article-featured-image { height: 220px; font-size: 4rem; }
+      .accent-grid { grid-template-columns: repeat(3, 1fr); }
+      .meme-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <!-- HEADER -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html" class="active">Blog</a></li>
+          <li><a href="text-fonts.html" data-i18n="nav.fonts">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html" data-i18n="nav.nick">Letras Para Nick</a></li>
+          <li><a href="symbols.html" data-i18n="nav.symbols">Símbolos</a></li>
+          <li><a href="custom.html" data-i18n="nav.custom">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+            <span id="currentFlag">🇧🇷</span>
+            <span id="currentLangLabel">PT</span>
+            <i class="fas fa-chevron-down" style="font-size:0.7rem;opacity:0.8;"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown" role="menu">
+            <button class="lang-option selected" data-lang="pt" role="menuitem"><span>🇧🇷</span> Português</button>
+            <div class="lang-divider"></div>
+            <button class="lang-option" data-lang="en" role="menuitem"><span>🇺🇸</span> English</button>
+            <div class="lang-divider"></div>
+            <button class="lang-option" data-lang="es" role="menuitem"><span>🇪🇸</span> Español</button>
+          </div>
+        </div>
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i>
+          <span data-i18n="theme.dark">Dark</span>
+        </button>
+        <button class="mobile-menu-icon"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ARTICLE HERO -->
+  <section class="article-hero">
+    <div class="article-hero-inner">
+      <div class="article-category-badge">
+        <i class="fas fa-fire"></i>
+        <span data-i18n="hero.badge">CULTURA & TENDÊNCIAS</span>
+      </div>
+      <h1 data-i18n="hero.title">O Fenômeno das Letras Diferentes: Da Frase "Fiel a Mim" aos Memes</h1>
+      <div class="article-meta-hero">
+        <span><i class="far fa-calendar"></i> 19 Fev 2026</span>
+        <span><i class="far fa-clock"></i> <span data-i18n="hero.readtime">4 min de leitura</span></span>
+        <span><i class="fas fa-tag"></i> <span data-i18n="hero.tags">Memes • Frases • Acentos</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLE + SIDEBAR -->
+  <div class="article-wrapper">
+    <main>
+      <article class="article-card">
+
+        <div class="article-featured-image">
+          <div class="floating-letters" id="floatingLetters"></div>
+          <span class="hero-icon">🔥</span>
+        </div>
+
+        <div class="article-body">
+
+          <p data-i18n="intro">A internet tem um talento especial pra transformar frases simples em fenômenos culturais. E quando essas frases ganham letras diferentes — fontes estilizadas que dão peso, ritmo e emoção a cada palavra — o efeito é ainda mais poderoso. Vem entender esse universo.</p>
+
+          <!-- Section 1 -->
+          <h2 data-i18n="s1.title">Fiel a mim e leal a quem amo — letras diferentes</h2>
+
+          <p data-i18n="s1.p1">Essa frase virou febre, né? E fica realmente bonita quando a gente encontra uma fonte que valoriza cada palavra. O "fiel a mim" merece um destaque, o "leal a quem amo" pede outro. E tem letra que faz exatamente isso — dá peso, dá sentimento ao que tá escrito.</p>
+
+          <div class="viral-box">
+            <div class="viral-phrase"><em data-i18n="viral.part1">Fiel a mim</em> e leal a quem amo</div>
+            <div class="viral-sub" data-i18n="viral.sub">Uma das frases mais compartilhadas com letras diferentes em 2025</div>
+          </div>
+
+          <p data-i18n="s1.p2">O segredo tá na hierarquia visual. Quando você usa uma fonte mais expressiva no trecho principal e uma levemente diferente no complemento, cria um ritmo de leitura que faz o leitor sentir a frase, não só ler. É música pra os olhos.</p>
+
+          <div class="pull-quote">
+            <p data-i18n="s1.quote">Tem letra que faz exatamente isso — dá peso, dá sentimento ao que tá escrito. E é aí que a frase vira arte.</p>
+          </div>
+
+          <p data-i18n="s1.p3">Frases de autoafirmação como essa funcionam especialmente bem com fontes cursivas elegantes, que transmitem ao mesmo tempo força e delicadeza. Experimente estilos como script bold, lettering manual ou até fontes góticas suavizadas — cada uma conta uma história diferente com as mesmas palavras.</p>
+
+          <div class="meme-grid">
+            <div class="meme-card">
+              <span class="meme-emoji">💜</span>
+              <div class="meme-text" data-i18n="meme1.text">Script Elegante</div>
+              <div class="meme-desc" data-i18n="meme1.desc">Frases de amor e autoafirmação</div>
+            </div>
+            <div class="meme-card">
+              <span class="meme-emoji">🖤</span>
+              <div class="meme-text" data-i18n="meme2.text">Gótico Suave</div>
+              <div class="meme-desc" data-i18n="meme2.desc">Atitude e personalidade forte</div>
+            </div>
+            <div class="meme-card">
+              <span class="meme-emoji">✨</span>
+              <div class="meme-text" data-i18n="meme3.text">Bold Cursivo</div>
+              <div class="meme-desc" data-i18n="meme3.desc">Impacto com elegância</div>
+            </div>
+            <div class="meme-card">
+              <span class="meme-emoji">🌟</span>
+              <div class="meme-text" data-i18n="meme4.text">Lettering Manual</div>
+              <div class="meme-desc" data-i18n="meme4.desc">Autenticidade e cuidado</div>
+            </div>
+          </div>
+
+          <!-- Section 2 -->
+          <h2 data-i18n="s2.title">Letras diferentes que pegam acento</h2>
+
+          <p data-i18n="s2.p1">Na hora de postar frases prontas, todo mundo quer que os acentos apareçam direitinho. Por isso é tão importante escolher fontes que reconhecem ç, é, í e tudo mais. Ninguém merece ver uma frase bonita escrita errado.</p>
+
+          <div class="highlight-box">
+            <span class="hb-icon">⚠️</span>
+            <p data-i18n="s2.tip"><strong>Atenção:</strong> Muitas fontes Unicode populares não suportam caracteres acentuados do português. Antes de usar uma fonte estilizada numa frase importante, sempre teste com palavras que tenham ç, ã, é, ó, ú e í para garantir que tudo aparece corretamente.</p>
+          </div>
+
+          <p data-i18n="s2.p2">Os caracteres que mais causam problema nas fontes alternativas são:</p>
+
+          <div class="accent-grid">
+            <div class="accent-card"><span class="accent-char">ç</span><div class="accent-name">cedilha</div></div>
+            <div class="accent-card"><span class="accent-char">ã</span><div class="accent-name">til</div></div>
+            <div class="accent-card"><span class="accent-char">é</span><div class="accent-name">acento agudo</div></div>
+            <div class="accent-card"><span class="accent-char">ê</span><div class="accent-name">acento circunflexo</div></div>
+            <div class="accent-card"><span class="accent-char">à</span><div class="accent-name">acento grave</div></div>
+            <div class="accent-card"><span class="accent-char">í</span><div class="accent-name">i agudo</div></div>
+            <div class="accent-card"><span class="accent-char">ó</span><div class="accent-name">o agudo</div></div>
+            <div class="accent-card"><span class="accent-char">ú</span><div class="accent-name">u agudo</div></div>
+            <div class="accent-card"><span class="accent-char">õ</span><div class="accent-name">o til</div></div>
+          </div>
+
+          <p data-i18n="s2.p3">O nosso gerador foi desenvolvido justamente pensando nisso. Ele prioriza fontes Unicode que têm suporte completo ao português, então você pode postar "coração", "emoção", "paixão" e "você" sem medo de ver um símbolo estranho no lugar da letra certa.</p>
+
+          <div class="highlight-box">
+            <span class="hb-icon">✅</span>
+            <p data-i18n="s2.tip2"><strong>Dica pro:</strong> Prefira sempre usar nosso gerador online para converter texto com acentos. Ele testa automaticamente se o estilo escolhido suporta todos os caracteres especiais do português antes de mostrar o resultado.</p>
+          </div>
+
+          <div class="pull-quote">
+            <p data-i18n="s2.quote">Ninguém merece ver uma frase bonita escrita errado. Escolha fontes que respeitam o português.</p>
+          </div>
+
+          <p data-i18n="s2.p4">E pra quem usa o espanhol, o mesmo vale para ñ, á, é, í, ó, ú e ¿¡. A língua tem sua identidade — e a fonte precisa respeitá-la.</p>
+
+          <!-- Tags -->
+          <div class="article-tags">
+            <span class="tag">#FielAMim</span>
+            <span class="tag">#LetrasDiferentes</span>
+            <span class="tag">#Memes</span>
+            <span class="tag">#Acentos</span>
+            <span class="tag">#Frases</span>
+            <span class="tag">#Unicode</span>
+            <span class="tag">#Tendências</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Share Bar -->
+      <div class="share-bar">
+        <p><i class="fas fa-share-alt"></i> <span data-i18n="share.label">Compartilhar artigo</span></p>
+        <div class="share-buttons">
+          <a href="#" class="share-btn whatsapp" id="shareWhatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="#" class="share-btn twitter" id="shareTwitter"><i class="fab fa-twitter"></i> Twitter</a>
+          <button class="share-btn copy" id="copyLink"><i class="fas fa-link"></i> <span data-i18n="share.copy">Copiar link</span></button>
+        </div>
+      </div>
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="sidebar-widget">
+        <div class="widget-header"><i class="fas fa-pen-nib"></i> <span data-i18n="widget.author">Sobre o Autor</span></div>
+        <div class="author-box">
+          <div class="author-avatar">👤</div>
+          <div class="author-name">Equipe Letras Diferentes</div>
+          <div class="author-desc" data-i18n="author.desc">Especialistas em tipografia, caligrafia e comunicação visual. Escrevemos sobre letras, fontes e a arte de se expressar através da escrita.</div>
+        </div>
+      </div>
+
+      <div class="cta-widget">
+        <div class="cta-icon">✨</div>
+        <h3 data-i18n="cta.title">Teste Sua Frase Agora</h3>
+        <p data-i18n="cta.desc">Digite "Fiel a mim e leal a quem amo" no nosso gerador e veja em dezenas de estilos diferentes!</p>
+        <a href="index.html" data-i18n="cta.btn">Experimentar Agora</a>
+      </div>
+
+      <div class="sidebar-widget">
+        <div class="widget-header"><i class="fas fa-newspaper"></i> <span data-i18n="widget.related">Artigos Relacionados</span></div>
+        <div class="widget-body">
+          <a href="blog-psicologia-escrita.html" class="related-post">
+            <div class="related-post-icon"><i class="fas fa-brain"></i></div>
+            <div class="related-post-text">
+              <h4 data-i18n="rel1.title">A Psicologia da Escrita</h4>
+              <span>19 Fev 2026</span>
+            </div>
+          </a>
+          <a href="blog-criatividade-letras.html" class="related-post">
+            <div class="related-post-icon"><i class="fas fa-paint-brush"></i></div>
+            <div class="related-post-text">
+              <h4 data-i18n="rel2.title">Desenhando Letras para Arte</h4>
+              <span>19 Fev 2026</span>
+            </div>
+          </a>
+          <a href="blog-letras-combinam.html" class="related-post">
+            <div class="related-post-icon"><i class="fas fa-user-circle"></i></div>
+            <div class="related-post-text">
+              <h4 data-i18n="rel3.title">Letras que Combinam com Você</h4>
+              <span>18 Fev 2026</span>
+            </div>
+          </a>
+          <a href="blog-misterio-letras.html" class="related-post">
+            <div class="related-post-icon"><i class="fas fa-history"></i></div>
+            <div class="related-post-text">
+              <h4 data-i18n="rel4.title">O Mistério das Letras</h4>
+              <span>19 Fev 2026</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="sidebar-widget">
+        <div class="widget-header"><i class="fas fa-folder"></i> <span data-i18n="widget.categories">Categorias</span></div>
+        <div class="widget-body" style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <a href="blog.html" class="tag">Tutoriais</a>
+          <a href="blog.html" class="tag">Psicologia</a>
+          <a href="blog.html" class="tag">Criatividade</a>
+          <a href="blog.html" class="tag">Instagram</a>
+          <a href="blog.html" class="tag" style="background:var(--gradient-button);color:#fff;border-color:transparent;">Tendências</a>
+          <a href="blog.html" class="tag">Memes</a>
+        </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <ul class="menu-footer">
+      <li><a href="privacy-policy.html" data-i18n="footer.privacy">Política de Privacidade</a></li>
+      <li><a href="about.html" data-i18n="footer.about">Sobre nós</a></li>
+      <li><a href="contact.html" data-i18n="footer.contact">Contate-nos</a></li>
+    </ul>
+    <p data-i18n="footer.copy">© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <button id="back-to-top-btn"><i class="fas fa-arrow-up"></i></button>
+
+  <script>
+  (function () {
+    'use strict';
+
+    const translations = {
+      pt: {
+        'nav.fonts':'Fontes De Texto','nav.nick':'Letras Para Nick','nav.symbols':'Símbolos','nav.custom':'Personalizadas',
+        'theme.dark':'Dark','theme.light':'Light',
+        'hero.badge':'CULTURA & TENDÊNCIAS',
+        'hero.title':'O Fenômeno das Letras Diferentes: Da Frase "Fiel a Mim" aos Memes',
+        'hero.readtime':'4 min de leitura','hero.tags':'Memes • Frases • Acentos',
+        'intro':'A internet tem um talento especial pra transformar frases simples em fenômenos culturais. E quando essas frases ganham letras diferentes — fontes estilizadas que dão peso, ritmo e emoção a cada palavra — o efeito é ainda mais poderoso. Vem entender esse universo.',
+        's1.title':'Fiel a mim e leal a quem amo — letras diferentes',
+        's1.p1':'Essa frase virou febre, né? E fica realmente bonita quando a gente encontra uma fonte que valoriza cada palavra. O "fiel a mim" merece um destaque, o "leal a quem amo" pede outro. E tem letra que faz exatamente isso — dá peso, dá sentimento ao que tá escrito.',
+        'viral.part1':'Fiel a mim',
+        'viral.sub':'Uma das frases mais compartilhadas com letras diferentes em 2025',
+        's1.p2':'O segredo tá na hierarquia visual. Quando você usa uma fonte mais expressiva no trecho principal e uma levemente diferente no complemento, cria um ritmo de leitura que faz o leitor sentir a frase, não só ler. É música pra os olhos.',
+        's1.quote':'Tem letra que faz exatamente isso — dá peso, dá sentimento ao que tá escrito. E é aí que a frase vira arte.',
+        's1.p3':'Frases de autoafirmação como essa funcionam especialmente bem com fontes cursivas elegantes, que transmitem ao mesmo tempo força e delicadeza.',
+        'meme1.text':'Script Elegante','meme1.desc':'Frases de amor e autoafirmação',
+        'meme2.text':'Gótico Suave','meme2.desc':'Atitude e personalidade forte',
+        'meme3.text':'Bold Cursivo','meme3.desc':'Impacto com elegância',
+        'meme4.text':'Lettering Manual','meme4.desc':'Autenticidade e cuidado',
+        's2.title':'Letras diferentes que pegam acento',
+        's2.p1':'Na hora de postar frases prontas, todo mundo quer que os acentos apareçam direitinho. Por isso é tão importante escolher fontes que reconhecem ç, é, í e tudo mais. Ninguém merece ver uma frase bonita escrita errado.',
+        's2.tip':'Atenção: Muitas fontes Unicode populares não suportam caracteres acentuados do português. Antes de usar uma fonte estilizada numa frase importante, sempre teste com palavras que tenham ç, ã, é, ó, ú e í para garantir que tudo aparece corretamente.',
+        's2.p2':'Os caracteres que mais causam problema nas fontes alternativas são:',
+        's2.p3':'O nosso gerador foi desenvolvido justamente pensando nisso. Ele prioriza fontes Unicode que têm suporte completo ao português, então você pode postar "coração", "emoção", "paixão" e "você" sem medo de ver um símbolo estranho no lugar da letra certa.',
+        's2.tip2':'Dica pro: Prefira sempre usar nosso gerador online para converter texto com acentos. Ele testa automaticamente se o estilo escolhido suporta todos os caracteres especiais do português antes de mostrar o resultado.',
+        's2.quote':'Ninguém merece ver uma frase bonita escrita errado. Escolha fontes que respeitam o português.',
+        's2.p4':'E pra quem usa o espanhol, o mesmo vale para ñ, á, é, í, ó, ú e ¿¡. A língua tem sua identidade — e a fonte precisa respeitá-la.',
+        'share.label':'Compartilhar artigo','share.copy':'Copiar link',
+        'widget.author':'Sobre o Autor','widget.related':'Artigos Relacionados','widget.categories':'Categorias',
+        'author.desc':'Especialistas em tipografia, caligrafia e comunicação visual.',
+        'cta.title':'Teste Sua Frase Agora',
+        'cta.desc':'Digite "Fiel a mim e leal a quem amo" no nosso gerador e veja em dezenas de estilos!',
+        'cta.btn':'Experimentar Agora',
+        'rel1.title':'A Psicologia da Escrita','rel2.title':'Desenhando Letras para Arte',
+        'rel3.title':'Letras que Combinam com Você','rel4.title':'O Mistério das Letras',
+        'footer.privacy':'Política de Privacidade','footer.about':'Sobre nós','footer.contact':'Contate-nos',
+        'footer.copy':'© Copyright 2026 Letras Diferentes • Todos os direitos reservados',
+      },
+      en: {
+        'nav.fonts':'Text Fonts','nav.nick':'Nick Letters','nav.symbols':'Symbols','nav.custom':'Custom',
+        'theme.dark':'Dark','theme.light':'Light',
+        'hero.badge':'CULTURE & TRENDS',
+        'hero.title':'The Different Letters Phenomenon: From Viral Phrases to Memes',
+        'hero.readtime':'4 min read','hero.tags':'Memes • Phrases • Accents',
+        'intro':'The internet has a special talent for turning simple phrases into cultural phenomena. And when those phrases get different letters — stylized fonts that give weight, rhythm and emotion to every word — the effect becomes even more powerful.',
+        's1.title':'"Faithful to myself and loyal to those I love" — different letters',
+        's1.p1':'This phrase went viral, right? And it looks truly beautiful when you find a font that gives each word its proper value. "Faithful to myself" deserves one highlight, "loyal to those I love" calls for another. And some fonts do exactly that — they give weight and feeling to what is written.',
+        'viral.part1':'Faithful to myself',
+        'viral.sub':'One of the most shared phrases using different letters in 2025',
+        's1.p2':'The secret lies in visual hierarchy. When you use a more expressive font for the main part and a slightly different one for the complement, you create a reading rhythm that makes the reader feel the phrase, not just read it. It is music for the eyes.',
+        's1.quote':'Some fonts do exactly that — they give weight and feeling to what is written. That is where the phrase becomes art.',
+        's1.p3':'Self-affirmation phrases like this work especially well with elegant cursive fonts that convey both strength and delicacy at the same time.',
+        'meme1.text':'Elegant Script','meme1.desc':'Love and self-affirmation phrases',
+        'meme2.text':'Soft Gothic','meme2.desc':'Attitude and strong personality',
+        'meme3.text':'Bold Cursive','meme3.desc':'Impact with elegance',
+        'meme4.text':'Hand Lettering','meme4.desc':'Authenticity and care',
+        's2.title':'Different letters that support accents',
+        's2.p1':'When posting ready-made phrases, everyone wants the accents to show up correctly. That is why it is so important to choose fonts that recognize ç, é, í and everything else. Nobody deserves to see a beautiful phrase written incorrectly.',
+        's2.tip':'Warning: Many popular Unicode fonts do not support accented characters. Before using a stylized font for an important phrase, always test it with words containing special characters to make sure everything displays correctly.',
+        's2.p2':'The characters that cause the most problems in alternative fonts are:',
+        's2.p3':'Our generator was developed with exactly this in mind. It prioritizes Unicode fonts that have full support for accented characters, so you can post your phrases without worrying about strange symbols appearing in place of the correct letters.',
+        's2.tip2':'Pro tip: Always prefer using our online generator to convert text with accents. It automatically tests whether the chosen style supports all special characters before showing you the result.',
+        's2.quote':'Nobody deserves to see a beautiful phrase written incorrectly. Choose fonts that respect the language.',
+        's2.p4':'For Spanish speakers, the same applies to ñ, á, é, í, ó, ú, ¿ and ¡. Language has its own identity — and the font needs to respect it.',
+        'share.label':'Share article','share.copy':'Copy link',
+        'widget.author':'About the Author','widget.related':'Related Articles','widget.categories':'Categories',
+        'author.desc':'Specialists in typography, calligraphy and visual communication.',
+        'cta.title':'Test Your Phrase Now',
+        'cta.desc':'Type your favorite phrase in our generator and see it in dozens of different styles!',
+        'cta.btn':'Try Now',
+        'rel1.title':'The Psychology of Handwriting','rel2.title':'Drawing Letters for Art',
+        'rel3.title':'Letters That Match You','rel4.title':'The Mystery of Letters',
+        'footer.privacy':'Privacy Policy','footer.about':'About Us','footer.contact':'Contact Us',
+        'footer.copy':'© Copyright 2026 Different Letters • All rights reserved',
+      },
+      es: {
+        'nav.fonts':'Fuentes de Texto','nav.nick':'Letras Para Nick','nav.symbols':'Símbolos','nav.custom':'Personalizadas',
+        'theme.dark':'Oscuro','theme.light':'Claro',
+        'hero.badge':'CULTURA & TENDENCIAS',
+        'hero.title':'El Fenómeno de las Letras Diferentes: De Frases Virales a Memes',
+        'hero.readtime':'4 min de lectura','hero.tags':'Memes • Frases • Acentos',
+        'intro':'Internet tiene un talento especial para convertir frases simples en fenómenos culturales. Y cuando esas frases adoptan letras diferentes — fuentes estilizadas que dan peso, ritmo y emoción a cada palabra — el efecto se vuelve aún más poderoso.',
+        's1.title':'"Fiel a mí y leal a quien amo" — letras diferentes',
+        's1.p1':'Esta frase se volvió tendencia, ¿verdad? Y queda realmente hermosa cuando encuentras una fuente que le da valor a cada palabra. "Fiel a mí" merece un énfasis, "leal a quien amo" pide otro. Y hay letras que hacen exactamente eso — le dan peso y sentimiento a lo que está escrito.',
+        'viral.part1':'Fiel a mí',
+        'viral.sub':'Una de las frases más compartidas con letras diferentes en 2025',
+        's1.p2':'El secreto está en la jerarquía visual. Cuando usas una fuente más expresiva en la parte principal y una ligeramente diferente en el complemento, creas un ritmo de lectura que hace que el lector sienta la frase, no solo la lea. Es música para los ojos.',
+        's1.quote':'Hay letras que hacen exactamente eso — le dan peso y sentimiento a lo que está escrito. Y ahí es donde la frase se convierte en arte.',
+        's1.p3':'Las frases de autoafirmación como esta funcionan especialmente bien con fuentes cursivas elegantes que transmiten al mismo tiempo fuerza y delicadeza.',
+        'meme1.text':'Script Elegante','meme1.desc':'Frases de amor y autoafirmación',
+        'meme2.text':'Gótico Suave','meme2.desc':'Actitud y personalidad fuerte',
+        'meme3.text':'Cursiva Bold','meme3.desc':'Impacto con elegancia',
+        'meme4.text':'Lettering Manual','meme4.desc':'Autenticidad y cuidado',
+        's2.title':'Letras diferentes que aceptan acentos',
+        's2.p1':'A la hora de publicar frases, todo el mundo quiere que los acentos aparezcan correctamente. Por eso es tan importante elegir fuentes que reconozcan ç, é, í, ñ y todo lo demás. Nadie merece ver una frase bonita escrita mal.',
+        's2.tip':'Atención: Muchas fuentes Unicode populares no admiten caracteres acentuados. Antes de usar una fuente estilizada en una frase importante, siempre pruébala con palabras que tengan caracteres especiales para asegurarte de que todo se muestra correctamente.',
+        's2.p2':'Los caracteres que más problemas causan en las fuentes alternativas son:',
+        's2.p3':'Nuestro generador fue desarrollado pensando exactamente en esto. Prioriza fuentes Unicode con soporte completo de caracteres especiales, para que puedas publicar tus frases sin preocuparte por símbolos extraños.',
+        's2.tip2':'Consejo pro: Prefiere siempre usar nuestro generador en línea para convertir texto con acentos. Prueba automáticamente si el estilo elegido admite todos los caracteres especiales antes de mostrarte el resultado.',
+        's2.quote':'Nadie merece ver una frase bonita escrita mal. Elige fuentes que respeten el idioma.',
+        's2.p4':'Para los hispanohablantes, lo mismo aplica para ñ, á, é, í, ó, ú, ¿ y ¡. El idioma tiene su identidad — y la fuente necesita respetarla.',
+        'share.label':'Compartir artículo','share.copy':'Copiar enlace',
+        'widget.author':'Sobre el Autor','widget.related':'Artículos Relacionados','widget.categories':'Categorías',
+        'author.desc':'Especialistas en tipografía, caligrafía y comunicación visual.',
+        'cta.title':'Prueba Tu Frase Ahora',
+        'cta.desc':'Escribe tu frase favorita en nuestro generador y mírala en decenas de estilos diferentes.',
+        'cta.btn':'Probar Ahora',
+        'rel1.title':'La Psicología de la Escritura','rel2.title':'Dibujando Letras para Arte',
+        'rel3.title':'Letras que Combinan Contigo','rel4.title':'El Misterio de las Letras',
+        'footer.privacy':'Política de Privacidad','footer.about':'Sobre Nosotros','footer.contact':'Contáctanos',
+        'footer.copy':'© Copyright 2026 Letras Diferentes • Todos los derechos reservados',
+      }
+    };
+
+    const langMeta = {
+      pt: { flag: '🇧🇷', label: 'PT', htmlLang: 'pt-BR' },
+      en: { flag: '🇺🇸', label: 'EN', htmlLang: 'en' },
+      es: { flag: '🇪🇸', label: 'ES', htmlLang: 'es' },
+    };
+
+    let currentLang = localStorage.getItem('lang') || 'pt';
+    let isDark = false;
+
+    function applyTranslations(lang) {
+      const t = translations[lang];
+      if (!t) return;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+      document.documentElement.lang = langMeta[lang].htmlLang;
+      document.getElementById('currentFlag').textContent = langMeta[lang].flag;
+      document.getElementById('currentLangLabel').textContent = langMeta[lang].label;
+      document.querySelectorAll('.lang-option').forEach(btn => {
+        btn.classList.toggle('selected', btn.getAttribute('data-lang') === lang);
+      });
+      const themeSpan = document.querySelector('#themeToggle span');
+      if (themeSpan) themeSpan.textContent = isDark ? t['theme.light'] : t['theme.dark'];
+      currentLang = lang;
+      localStorage.setItem('lang', lang);
+    }
+
+    // Lang dropdown
+    const langSwitcher = document.getElementById('langSwitcher');
+    const langBtn = document.getElementById('langBtn');
+    langBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      const open = langSwitcher.classList.toggle('open');
+      langBtn.setAttribute('aria-expanded', open);
+    });
+    document.querySelectorAll('.lang-option').forEach(btn => {
+      btn.addEventListener('click', function () {
+        applyTranslations(this.getAttribute('data-lang'));
+        langSwitcher.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+    document.addEventListener('click', e => {
+      if (!langSwitcher.contains(e.target)) {
+        langSwitcher.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        langSwitcher.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Theme
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', function () {
+      isDark = !isDark;
+      document.body.classList.toggle('dark', isDark);
+      this.querySelector('i').className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+      this.querySelector('span').textContent = isDark ? translations[currentLang]['theme.light'] : translations[currentLang]['theme.dark'];
+    });
+
+    // Reading progress + back to top
+    const progressBar = document.getElementById('readingProgress');
+    const backToTopBtn = document.getElementById('back-to-top-btn');
+    window.addEventListener('scroll', () => {
+      const pct = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+      progressBar.style.width = pct + '%';
+      backToTopBtn.classList.toggle('visible', window.scrollY > 300);
+    });
+    backToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Floating letters
+    const container = document.getElementById('floatingLetters');
+    const chars = 'AaBbCcFfIiLlMmNnOoQqRrSsTtUuVvÇÃÉÊÍÓÚ';
+    for (let i = 0; i < 20; i++) {
+      const el = document.createElement('span');
+      el.className = 'fl-letter';
+      el.textContent = chars[Math.floor(Math.random() * chars.length)];
+      const size = Math.random() * 40 + 20;
+      el.style.cssText = `font-size:${size}px;left:${Math.random()*100}%;--rot:${Math.random()*60-30}deg;animation-duration:${Math.random()*12+8}s;animation-delay:${Math.random()*-20}s;`;
+      container.appendChild(el);
+    }
+
+    // Share buttons
+    const url = encodeURIComponent(window.location.href);
+    const title = encodeURIComponent(document.title);
+    document.getElementById('shareWhatsapp').href = `https://wa.me/?text=${title}%20${url}`;
+    document.getElementById('shareTwitter').href = `https://twitter.com/intent/tweet?text=${title}&url=${url}`;
+    document.getElementById('copyLink').addEventListener('click', function () {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        this.innerHTML = '<i class="fas fa-check"></i> Copiado!';
+        setTimeout(() => { this.innerHTML = '<i class="fas fa-link"></i> Copiar link'; }, 2000);
+      });
+    });
+
+    applyTranslations(currentLang);
+  })();
+  </script>
+</body>
+</html>

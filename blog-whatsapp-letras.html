@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprenda a usar letras diferentes no WhatsApp em status, nome e conversas. Guia completo para personalizar seu perfil com fontes estilizadas.">
+  <meta name="keywords" content="letras diferentes whatsapp, letras para whatsapp, status whatsapp, whatsapp fonts, nome whatsapp">
+  <title>Letras Diferentes no WhatsApp: Como Usar em Status, Nome e Conversas</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #fcf9fc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f8f5f8;
+      --text-primary: #323448;
+      --text-secondary: #555555;
+      --text-tertiary: #888888;
+      --accent-primary: #2215e0;
+      --accent-secondary: #df01d8;
+      --accent-hover: #B12FF7;
+      --border-light: #f0eded;
+      --gradient-primary: linear-gradient(135deg, #2215e0 0%, #df01d8 100%);
+      --gradient-button: linear-gradient(135deg, hsla(244, 83%, 48%, 1) 0%, hsla(302, 99%, 44%, 1) 100%);
+      --gradient-whatsapp: linear-gradient(135deg, #25D366, #128C7E);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #0f3460;
+      --text-primary: #f1f1f1;
+      --text-secondary: #c4c4c4;
+      --text-tertiary: #a0a0a0;
+      --border-light: #2d3748;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.8;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Header */
+    .header-two {
+      background: var(--gradient-primary);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header__row {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+      gap: 1rem;
+    }
+
+    .header__logo h1 {
+      margin: 0;
+    }
+
+    .header__logo h1 a {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header__bottom--menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .header__bottom--menu ul li a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      transition: var(--transition);
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .header__bottom--menu ul li a:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header__top--right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Language Selector */
+    .language-selector {
+      position: relative;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: var(--transition);
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .lang-dropdown {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      right: 0;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      min-width: 150px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: var(--transition);
+      z-index: 1001;
+    }
+
+    .language-selector.active .lang-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .lang-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: var(--transition);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .lang-option:last-child {
+      border-bottom: none;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .lang-option:first-child {
+      border-radius: 12px 12px 0 0;
+    }
+
+    .lang-option:hover {
+      background: var(--bg-tertiary);
+    }
+
+    .lang-option.active {
+      background: var(--gradient-button);
+      color: #fff;
+    }
+
+    .lang-flag {
+      font-size: 1.3rem;
+    }
+
+    .theme-toggle {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50px;
+      padding: 0.5rem 1rem;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .mobile-menu-icon {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    /* Article Header */
+    .article-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 3rem 0;
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .article-category {
+      display: inline-block;
+      background: var(--gradient-whatsapp);
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .article-title {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1.2;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1.5rem;
+      padding: 0 1rem;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      color: var(--text-tertiary);
+      font-size: 0.95rem;
+    }
+
+    .article-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .article-meta-item i {
+      color: var(--accent-primary);
+    }
+
+    /* Language Badge */
+    .lang-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(34, 21, 224, 0.1);
+      color: var(--accent-primary);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 2px solid var(--accent-primary);
+    }
+
+    /* Article Content */
+    .article-content {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 2rem;
+    }
+
+    .article-content h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 3rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 3px solid var(--accent-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .article-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .article-content h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .article-content p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .article-content strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    /* WhatsApp Box */
+    .whatsapp-box {
+      background: linear-gradient(135deg, rgba(37, 211, 102, 0.1), rgba(18, 140, 126, 0.1));
+      border-left: 4px solid #25D366;
+      padding: 2rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .whatsapp-box h4 {
+      color: #25D366;
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .whatsapp-box p {
+      margin-bottom: 0.75rem;
+    }
+
+    /* Step Box */
+    .step-box {
+      background: var(--bg-tertiary);
+      border: 2px solid var(--border-light);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+    }
+
+    .step-box h4 {
+      color: var(--accent-primary);
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .step-box ol {
+      margin-left: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .step-box li {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.75rem;
+      line-height: 1.8;
+    }
+
+    /* Tip Box */
+    .tip-box {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.1));
+      border-left: 4px solid #10b981;
+      padding: 1.5rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+    }
+
+    .tip-box h4 {
+      color: #10b981;
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .tip-box p {
+      margin-bottom: 0;
+    }
+
+    /* Feature Grid */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .feature-card {
+      background: var(--bg-tertiary);
+      border: 2px solid var(--border-light);
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: var(--transition);
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: #25D366;
+    }
+
+    .feature-card h4 {
+      color: #25D366;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .feature-card p {
+      font-size: 0.95rem;
+      margin-bottom: 0;
+    }
+
+    /* CTA Box */
+    .cta-box {
+      background: var(--gradient-whatsapp);
+      color: white;
+      border-radius: 20px;
+      padding: 3rem;
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .cta-box h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    .cta-box p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+      color: white;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: white;
+      color: #25D366;
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 3px solid white;
+    }
+
+    .cta-button:hover {
+      background: transparent;
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Back to Blog Button */
+    .back-to-blog {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--bg-secondary);
+      color: var(--accent-hover);
+      border: 2px solid var(--border-light);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+      margin-bottom: 2rem;
+    }
+
+    .back-to-blog:hover {
+      background: var(--gradient-button);
+      color: white;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Share Section */
+    .share-section {
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      margin-top: 3rem;
+    }
+
+    .share-section h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .share-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 2px solid;
+    }
+
+    .share-btn.twitter {
+      background: #1DA1F2;
+      color: white;
+      border-color: #1DA1F2;
+    }
+
+    .share-btn.twitter:hover {
+      background: #0d8bd9;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.facebook {
+      background: #4267B2;
+      color: white;
+      border-color: #4267B2;
+    }
+
+    .share-btn.facebook:hover {
+      background: #365899;
+      transform: translateY(-2px);
+    }
+
+    .share-btn.whatsapp {
+      background: #25D366;
+      color: white;
+      border-color: #25D366;
+    }
+
+    .share-btn.whatsapp:hover {
+      background: #1ebc57;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-secondary);
+      border-radius: 30px 30px 0 0;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-footer {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .menu-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .menu-footer a:hover {
+      color: var(--accent-primary);
+    }
+
+    .footer p {
+      text-align: center;
+      color: var(--text-tertiary);
+      margin: 0;
+    }
+
+    /* Back to Top */
+    #back-to-top-btn {
+      display: none;
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 1.3rem;
+      width: 50px;
+      height: 50px;
+      background: var(--gradient-button);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      border-radius: 50%;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    #back-to-top-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(177, 47, 247, 0.4);
+    }
+
+    #back-to-top-btn.visible {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Language transition */
+    .lang-transition {
+      animation: langChange 0.3s ease;
+    }
+
+    @keyframes langChange {
+      0% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      50% {
+        opacity: 0.5;
+        transform: translateY(-5px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header__bottom--menu {
+        display: none;
+      }
+
+      .mobile-menu-icon {
+        display: block;
+      }
+
+      .article-container {
+        padding: 2rem 1rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-content {
+        padding: 1.5rem;
+      }
+
+      .article-content h2 {
+        font-size: 1.6rem;
+      }
+
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header-two">
+    <div class="header__row">
+      <div class="header__logo">
+        <h1><a href="index.html">✨ Letras Diferentes</a></h1>
+      </div>
+      <nav class="header__bottom--menu">
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="text-fonts.html">Fontes De Texto</a></li>
+          <li><a href="nickname-fonts.html">Letras Para Nick</a></li>
+          <li><a href="symbols.html">Símbolos</a></li>
+          <li><a href="custom.html">Personalizadas</a></li>
+        </ul>
+      </nav>
+      <div class="header__top--right">
+        <!-- Language Selector -->
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" id="langBtn" aria-label="Select Language">
+            <span class="lang-flag" id="currentFlag">🇧🇷</span>
+            <span id="currentLang">PT</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-option" data-lang="pt">
+              <span class="lang-flag">🇧🇷</span>
+              <span>Português</span>
+            </div>
+            <div class="lang-option" data-lang="en">
+              <span class="lang-flag">🇺🇸</span>
+              <span>English</span>
+            </div>
+            <div class="lang-option" data-lang="es">
+              <span class="lang-flag">🇪🇸</span>
+              <span>Español</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <span>Dark</span>
+        </button>
+        <button class="mobile-menu-icon" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Article -->
+  <div class="article-container">
+    <a href="blog.html" class="back-to-blog">
+      <i class="fas fa-arrow-left"></i>
+      <span data-i18n="back">Voltar ao Blog</span>
+    </a>
+
+    <!-- Article Header -->
+    <div class="article-header">
+      <span class="article-category"><i class="fab fa-whatsapp"></i> <span data-i18n="category">WHATSAPP</span></span>
+      <h1 class="article-title" data-i18n="title">Letras Diferentes no WhatsApp: Como Usar em Status, Nome e Conversas</h1>
+      <div class="article-meta">
+        <span class="article-meta-item">
+          <i class="fas fa-calendar-alt"></i>
+          <span data-i18n="date">21 de Fevereiro, 2026</span>
+        </span>
+        <span class="article-meta-item">
+          <i class="fas fa-clock"></i>
+          <span data-i18n="readtime">9 min de leitura</span>
+        </span>
+        <span class="lang-badge">
+          <i class="fas fa-globe"></i>
+          <span data-i18n="multilang">Disponível em 3 idiomas</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Article Content -->
+    <div class="article-content">
+      <section id="intro">
+        <h2><i class="fab fa-whatsapp"></i> <span data-i18n="h2-intro">Letras Diferentes de WhatsApp</span></h2>
+        
+        <p data-i18n="intro-p1">O WhatsApp é aquela ferramenta que a gente usa todo dia. E dá pra deixar ele com a nossa cara também. As letras diferentes já são famosas por lá, principalmente nos status e no nome do perfil.</p>
+
+        <p data-i18n="intro-p2">Quem nunca viu um contato com nome todo estilizado na lista? Pois é, dá pra fazer igual. O processo é o mesmo do Instagram: sites geradores, copiar e colar. O WhatsApp aceita super bem.</p>
+
+        <div class="whatsapp-box">
+          <h4><i class="fas fa-check-circle"></i> <span data-i18n="intro-box-title">Por Que Usar no WhatsApp?</span></h4>
+          <p data-i18n="intro-box-p1"><strong>Personalização Total:</strong> Deixe seu perfil único e memorável para todos os seus contatos.</p>
+          <p data-i18n="intro-box-p2"><strong>Destaque Imediato:</strong> Seu nome aparece estilizado na lista de conversas de todo mundo.</p>
+          <p data-i18n="intro-box-p3"><strong>Status Chamativo:</strong> Frases com fontes diferentes atraem mais atenção e leitura.</p>
+        </div>
+      </section>
+
+      <section id="onde-usar">
+        <h2><i class="fas fa-map-marker-alt"></i> <span data-i18n="h2-onde">Onde Usar Letras Diferentes no WhatsApp</span></h2>
+        
+        <p data-i18n="onde-p1">No WhatsApp, as letras diferentes aparecem pra todo mundo que tem seu contato salvo. Então seu nome vai aparecer estilizado na lista da pessoa. É uma forma sutil de personalizar.</p>
+
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4><i class="fas fa-user"></i> <span data-i18n="feature1-title">Nome do Perfil</span></h4>
+            <p data-i18n="feature1-text">O nome que aparece no topo das conversas e na lista de contatos. Primeira impressão garantida!</p>
+          </div>
+
+          <div class="feature-card">
+            <h4><i class="fas fa-circle"></i> <span data-i18n="feature2-title">Status</span></h4>
+            <p data-i18n="feature2-text">Aquelas frases que duram 24 horas. Letras diferentes fazem as pessoas pararem pra ler.</p>
+          </div>
+
+          <div class="feature-card">
+            <h4><i class="fas fa-info-circle"></i> <span data-i18n="feature3-title">Recado</span></h4>
+            <p data-i18n="feature3-text">A frase que fica abaixo do nome. Perfeita para mensagens importantes ou frases de efeito.</p>
+          </div>
+
+          <div class="feature-card">
+            <h4><i class="fas fa-comments"></i> <span data-i18n="feature4-title">Conversas</span></h4>
+            <p data-i18n="feature4-text">Nas mensagens do dia a dia. Use com moderação para não cansar!</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="como-usar">
+        <h2><i class="fas fa-question-circle"></i> <span data-i18n="h2-como">Como Fazer Letras Diferentes no WhatsApp</span></h2>
+        
+        <p data-i18n="como-p1">É igual fazer nos outros lugares. Você pode usar sites pelo navegador do celular mesmo. Ou pode baixar aqueles teclados alternativos, tipo Gboard, que já têm opções de fontes. Aí é só escolher e escrever direto.</p>
+
+        <div class="step-box">
+          <h4><i class="fas fa-list-ol"></i> <span data-i18n="step-title">Método 1: Copiar e Colar (Mais Fácil)</span></h4>
+          <ol>
+            <li data-i18n="step1">Abra o navegador no celular e acesse um gerador de letras</li>
+            <li data-i18n="step2">Digite o texto que você quer transformar</li>
+            <li data-i18n="step3">Escolha o estilo de fonte desejado</li>
+            <li data-i18n="step4">Toque em copiar ou segure e selecione o texto</li>
+            <li data-i18n="step5">Abra o WhatsApp</li>
+            <li data-i18n="step6">Vá em Configurações > Perfil</li>
+            <li data-i18n="step7">Cole no nome, recado ou status</li>
+            <li data-i18n="step8">Salve e pronto!</li>
+          </ol>
+        </div>
+
+        <div class="tip-box">
+          <h4><i class="fas fa-lightbulb"></i> <span data-i18n="tip-title">Dica Profissional</span></h4>
+          <p data-i18n="tip-text">Esse é o método mais usado. Você nem precisa baixar app. Abre o navegador, pesquisa "letras diferentes para copiar e colar", escolhe um site, digita, copia a fonte, volta no WhatsApp e cola onde quiser. Rápido e prático.</p>
+        </div>
+
+        <h3 data-i18n="h3-method2">Método 2: Teclados Alternativos</h3>
+        
+        <p data-i18n="method2-p1">Para quem usa letras diferentes com frequência, os teclados alternativos são mais práticos. Uma vez instalado, você pode usar fontes especiais direto enquanto digita, sem precisar sair do app.</p>
+
+        <div class="whatsapp-box">
+          <h4><i class="fab fa-google"></i> <span data-i18n="keyboard-title">Gboard (Recomendado)</span></h4>
+          <p data-i18n="keyboard-p1"><strong>Vantagens:</strong> Gratuito, oficial do Google, tem alguns símbolos especiais integrados.</p>
+          <p data-i18n="keyboard-p2"><strong>Como Usar:</strong> Baixe na Play Store, ative nas configurações do Android, e use os símbolos disponíveis.</p>
+          <p data-i18n="keyboard-p3"><strong>Limitação:</strong> Não tem tantas fontes quanto geradores online, mas é mais rápido para uso diário.</p>
+        </div>
+      </section>
+
+      <section id="status">
+        <h2><i class="fas fa-circle-notch"></i> <span data-i18n="h2-status">Letras Diferentes para Status</span></h2>
+        
+        <p data-i18n="status-p1">O status do WhatsApp é tipo um story. Dura 24 horas e seus contatos veem. Colocar letras diferentes nele é garantia de que vão reparar no que você escreveu. Até quem passa rápido pode parar pra ler se a fonte for bonita.</p>
+
+        <p data-i18n="status-p2">Além do nome, dá pra usar nos status. Aquelas frases que a gente posta e some em 24 horas ficam muito mais legais com uma fonte diferente. Chama atenção, as pessoas param pra ler.</p>
+
+        <h3 data-i18n="h3-status-ideas">Ideias para Status com Letras Diferentes</h3>
+        
+        <p data-i18n="status-ideas-p1"><strong>Frases Motivacionais:</strong> Fonte negrito para passar energia positiva</p>
+        
+        <p data-i18n="status-ideas-p2"><strong>Letras de Músicas:</strong> Fonte cursiva para trechos românticos</p>
+        
+        <p data-i18n="status-ideas-p3"><strong>Avisos Importantes:</strong> Fonte chamativa para garantir que todos vejam</p>
+        
+        <p data-i18n="status-ideas-p4"><strong>Humor:</strong> Fontes divertidas para piadas e memes</p>
+
+        <div class="tip-box">
+          <h4><i class="fas fa-star"></i> <span data-i18n="status-tip-title">Status que Engajam</span></h4>
+          <p data-i18n="status-tip-text">Status com letras diferentes recebem mais visualizações e respostas. As pessoas param pra olhar e frequentemente mandam mensagem perguntando como você fez!</p>
+        </div>
+      </section>
+
+      <section id="perfil">
+        <h2><i class="fas fa-id-card"></i> <span data-i18n="h2-perfil">Letras Diferentes para Perfil do WhatsApp</span></h2>
+        
+        <p data-i18n="perfil-p1">O nome do perfil é o que aparece no topo das conversas. Mudar ele com letras diferentes é uma forma de renovar sem ninguém precisar fazer nada. Do nada, seu nome aparece diferente e todo mundo nota.</p>
+
+        <h3 data-i18n="h3-perfil-parts">Partes do Perfil Que Aceitam Letras Diferentes</h3>
+        
+        <p data-i18n="perfil-parts-p1"><strong>Nome Principal:</strong> O nome que aparece em todas as conversas. Aceita qualquer fonte Unicode.</p>
+        
+        <p data-i18n="perfil-parts-p2"><strong>Recado (Info):</strong> A frase abaixo do nome. Perfeita para mensagens importantes ou frases de efeito.</p>
+        
+        <p data-i18n="perfil-parts-p3"><strong>Status de 24h:</strong> Texto, foto ou vídeo temporário. Renove diariamente com fontes diferentes.</p>
+
+        <div class="whatsapp-box">
+          <h4><i class="fas fa-exclamation-triangle"></i> <span data-i18n="warning-title">Importante Saber</span></h4>
+          <p data-i18n="warning-p1">Alguns caracteres especiais podem não aparecer em aparelhos muito antigos. Sempre teste enviando para um amigo antes de deixar permanente no perfil.</p>
+          <p data-i18n="warning-p2">Evite usar apenas símbolos sem letras, pois isso pode dificultar que as pessoas te encontrem na busca de contatos.</p>
+        </div>
+      </section>
+
+      <section id="dicas">
+        <h2><i class="fas fa-lightbulb"></i> <span data-i18n="h2-dicas">Dicas e Melhores Práticas</span></h2>
+        
+        <p data-i18n="dicas-p1"><strong>Não Exagere:</strong> Letras diferentes são legais, mas usar demais pode cansar. Use em momentos estratégicos.</p>
+
+        <p data-i18n="dicas-p2"><strong>Mantenha Legibilidade:</strong> Escolha fontes que dá pra ler fácil. Ninguém vai se esforçar muito pra decifrar seu nome.</p>
+
+        <p data-i18n="dicas-p3"><strong>Teste Antes:</strong> Mande pra um amigo ver se aparece certinho no celular dele também.</p>
+
+        <p data-i18n="dicas-p4"><strong>Combine com Emojis:</strong> Letras diferentes + emojis = perfil perfeito do WhatsApp.</p>
+
+        <p data-i18n="dicas-p5"><strong>Acentuação:</strong> Nem todas as fontes suportam acentos. Teste antes de usar em português.</p>
+
+        <p data-i18n="dicas-p6"><strong>Atualize de Vez em Quando:</strong> Mudar o estilo mantém seu perfil interessante e fresco.</p>
+      </section>
+
+      <!-- CTA Box -->
+      <div class="cta-box">
+        <h3><i class="fas fa-magic"></i> <span data-i18n="cta-title">Pronto para Personalizar Seu WhatsApp?</span></h3>
+        <p data-i18n="cta-text">Use nosso gerador gratuito e crie letras únicas para seu perfil, status e conversas!</p>
+        <a href="index.html" class="cta-button">
+          <i class="fas fa-pencil-alt"></i>
+          <span data-i18n="cta-button">Gerar Letras Agora</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Share Section -->
+    <div class="share-section">
+      <h3><i class="fas fa-share-alt"></i> <span data-i18n="share-title">Gostou do guia? Compartilhe!</span></h3>
+      <div class="share-buttons">
+        <a href="https://twitter.com/intent/tweet?text=Letras Diferentes WhatsApp&url=" class="share-btn twitter" target="_blank" rel="noopener">
+          <i class="fab fa-twitter"></i>
+          Twitter
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=" class="share-btn facebook" target="_blank" rel="noopener">
+          <i class="fab fa-facebook-f"></i>
+          Facebook
+        </a>
+        <a href="https://wa.me/?text=Letras Diferentes WhatsApp " class="share-btn whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="menu-footer">
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="about.html">Sobre nós</a>
+      <a href="contact.html">Contate-nos</a>
+    </div>
+    <p>© Copyright 2026 Letras Diferentes • Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // Translations continue in next message due to length...
+
+// Language system
+      const translations = {
+        pt: {
+          'back': 'Voltar ao Blog',
+          'category': 'WHATSAPP',
+          'title': 'Letras Diferentes no WhatsApp: Como Usar em Status, Nome e Conversas',
+          'date': '21 de Fevereiro, 2026',
+          'readtime': '9 min de leitura',
+          'multilang': 'Disponível em 3 idiomas',
+          'h2-intro': 'Letras Diferentes de WhatsApp',
+          'intro-p1': 'O WhatsApp é aquela ferramenta que a gente usa todo dia. E dá pra deixar ele com a nossa cara também. As letras diferentes já são famosas por lá, principalmente nos status e no nome do perfil.',
+          'intro-p2': 'Quem nunca viu um contato com nome todo estilizado na lista? Pois é, dá pra fazer igual. O processo é o mesmo do Instagram: sites geradores, copiar e colar. O WhatsApp aceita super bem.',
+          'intro-box-title': 'Por Que Usar no WhatsApp?',
+          'intro-box-p1': 'Personalização Total: Deixe seu perfil único e memorável para todos os seus contatos.',
+          'intro-box-p2': 'Destaque Imediato: Seu nome aparece estilizado na lista de conversas de todo mundo.',
+          'intro-box-p3': 'Status Chamativo: Frases com fontes diferentes atraem mais atenção e leitura.',
+          'h2-onde': 'Onde Usar Letras Diferentes no WhatsApp',
+          'onde-p1': 'No WhatsApp, as letras diferentes aparecem pra todo mundo que tem seu contato salvo. Então seu nome vai aparecer estilizado na lista da pessoa. É uma forma sutil de personalizar.',
+          'feature1-title': 'Nome do Perfil',
+          'feature1-text': 'O nome que aparece no topo das conversas e na lista de contatos. Primeira impressão garantida!',
+          'feature2-title': 'Status',
+          'feature2-text': 'Aquelas frases que duram 24 horas. Letras diferentes fazem as pessoas pararem pra ler.',
+          'feature3-title': 'Recado',
+          'feature3-text': 'A frase que fica abaixo do nome. Perfeita para mensagens importantes ou frases de efeito.',
+          'feature4-title': 'Conversas',
+          'feature4-text': 'Nas mensagens do dia a dia. Use com moderação para não cansar!',
+          'h2-como': 'Como Fazer Letras Diferentes no WhatsApp',
+          'como-p1': 'É igual fazer nos outros lugares. Você pode usar sites pelo navegador do celular mesmo. Ou pode baixar aqueles teclados alternativos, tipo Gboard, que já têm opções de fontes. Aí é só escolher e escrever direto.',
+          'step-title': 'Método 1: Copiar e Colar (Mais Fácil)',
+          'step1': 'Abra o navegador no celular e acesse um gerador de letras',
+          'step2': 'Digite o texto que você quer transformar',
+          'step3': 'Escolha o estilo de fonte desejado',
+          'step4': 'Toque em copiar ou segure e selecione o texto',
+          'step5': 'Abra o WhatsApp',
+          'step6': 'Vá em Configurações > Perfil',
+          'step7': 'Cole no nome, recado ou status',
+          'step8': 'Salve e pronto!',
+          'tip-title': 'Dica Profissional',
+          'tip-text': 'Esse é o método mais usado. Você nem precisa baixar app. Abre o navegador, pesquisa "letras diferentes para copiar e colar", escolhe um site, digita, copia a fonte, volta no WhatsApp e cola onde quiser. Rápido e prático.',
+          'h3-method2': 'Método 2: Teclados Alternativos',
+          'method2-p1': 'Para quem usa letras diferentes com frequência, os teclados alternativos são mais práticos. Uma vez instalado, você pode usar fontes especiais direto enquanto digita, sem precisar sair do app.',
+          'keyboard-title': 'Gboard (Recomendado)',
+          'keyboard-p1': 'Vantagens: Gratuito, oficial do Google, tem alguns símbolos especiais integrados.',
+          'keyboard-p2': 'Como Usar: Baixe na Play Store, ative nas configurações do Android, e use os símbolos disponíveis.',
+          'keyboard-p3': 'Limitação: Não tem tantas fontes quanto geradores online, mas é mais rápido para uso diário.',
+          'h2-status': 'Letras Diferentes para Status',
+          'status-p1': 'O status do WhatsApp é tipo um story. Dura 24 horas e seus contatos veem. Colocar letras diferentes nele é garantia de que vão reparar no que você escreveu. Até quem passa rápido pode parar pra ler se a fonte for bonita.',
+          'status-p2': 'Além do nome, dá pra usar nos status. Aquelas frases que a gente posta e some em 24 horas ficam muito mais legais com uma fonte diferente. Chama atenção, as pessoas param pra ler.',
+          'h3-status-ideas': 'Ideias para Status com Letras Diferentes',
+          'status-ideas-p1': 'Frases Motivacionais: Fonte negrito para passar energia positiva',
+          'status-ideas-p2': 'Letras de Músicas: Fonte cursiva para trechos românticos',
+          'status-ideas-p3': 'Avisos Importantes: Fonte chamativa para garantir que todos vejam',
+          'status-ideas-p4': 'Humor: Fontes divertidas para piadas e memes',
+          'status-tip-title': 'Status que Engajam',
+          'status-tip-text': 'Status com letras diferentes recebem mais visualizações e respostas. As pessoas param pra olhar e frequentemente mandam mensagem perguntando como você fez!',
+          'h2-perfil': 'Letras Diferentes para Perfil do WhatsApp',
+          'perfil-p1': 'O nome do perfil é o que aparece no topo das conversas. Mudar ele com letras diferentes é uma forma de renovar sem ninguém precisar fazer nada. Do nada, seu nome aparece diferente e todo mundo nota.',
+          'h3-perfil-parts': 'Partes do Perfil Que Aceitam Letras Diferentes',
+          'perfil-parts-p1': 'Nome Principal: O nome que aparece em todas as conversas. Aceita qualquer fonte Unicode.',
+          'perfil-parts-p2': 'Recado (Info): A frase abaixo do nome. Perfeita para mensagens importantes ou frases de efeito.',
+          'perfil-parts-p3': 'Status de 24h: Texto, foto ou vídeo temporário. Renove diariamente com fontes diferentes.',
+          'warning-title': 'Importante Saber',
+          'warning-p1': 'Alguns caracteres especiais podem não aparecer em aparelhos muito antigos. Sempre teste enviando para um amigo antes de deixar permanente no perfil.',
+          'warning-p2': 'Evite usar apenas símbolos sem letras, pois isso pode dificultar que as pessoas te encontrem na busca de contatos.',
+          'h2-dicas': 'Dicas e Melhores Práticas',
+          'dicas-p1': 'Não Exagere: Letras diferentes são legais, mas usar demais pode cansar. Use em momentos estratégicos.',
+          'dicas-p2': 'Mantenha Legibilidade: Escolha fontes que dá pra ler fácil. Ninguém vai se esforçar muito pra decifrar seu nome.',
+          'dicas-p3': 'Teste Antes: Mande pra um amigo ver se aparece certinho no celular dele também.',
+          'dicas-p4': 'Combine com Emojis: Letras diferentes + emojis = perfil perfeito do WhatsApp.',
+          'dicas-p5': 'Acentuação: Nem todas as fontes suportam acentos. Teste antes de usar em português.',
+          'dicas-p6': 'Atualize de Vez em Quando: Mudar o estilo mantém seu perfil interessante e fresco.',
+          'cta-title': 'Pronto para Personalizar Seu WhatsApp?',
+          'cta-text': 'Use nosso gerador gratuito e crie letras únicas para seu perfil, status e conversas!',
+          'cta-button': 'Gerar Letras Agora',
+          'share-title': 'Gostou do guia? Compartilhe!'
+        },
+        en: {
+          'back': 'Back to Blog',
+          'category': 'WHATSAPP',
+          'title': 'Fancy Letters on WhatsApp: How to Use in Status, Name and Chats',
+          'date': 'February 21, 2026',
+          'readtime': '9 min read',
+          'multilang': 'Available in 3 languages',
+          'h2-intro': 'Fancy Letters for WhatsApp',
+          'intro-p1': 'WhatsApp is that tool we use every day. And you can make it your own too. Fancy letters are already famous there, especially in status and profile name.',
+          'intro-p2': 'Who hasn\'t seen a contact with a fully stylized name in the list? Well, you can do the same. The process is the same as Instagram: generator sites, copy and paste. WhatsApp accepts it very well.',
+          'intro-box-title': 'Why Use on WhatsApp?',
+          'intro-box-p1': 'Total Customization: Make your profile unique and memorable for all your contacts.',
+          'intro-box-p2': 'Immediate Highlight: Your name appears stylized in everyone\'s chat list.',
+          'intro-box-p3': 'Eye-Catching Status: Phrases with different fonts attract more attention and reading.',
+          'h2-onde': 'Where to Use Fancy Letters on WhatsApp',
+          'onde-p1': 'On WhatsApp, fancy letters appear to everyone who has your contact saved. So your name will appear stylized on the person\'s list. It\'s a subtle way to personalize.',
+          'feature1-title': 'Profile Name',
+          'feature1-text': 'The name that appears at the top of conversations and in the contact list. First impression guaranteed!',
+          'feature2-title': 'Status',
+          'feature2-text': 'Those phrases that last 24 hours. Fancy letters make people stop to read.',
+          'feature3-title': 'About',
+          'feature3-text': 'The phrase below the name. Perfect for important messages or catchy phrases.',
+          'feature4-title': 'Conversations',
+          'feature4-text': 'In everyday messages. Use in moderation to avoid tiring!',
+          'h2-como': 'How to Make Fancy Letters on WhatsApp',
+          'como-p1': 'It\'s the same as doing elsewhere. You can use sites through your phone\'s browser. Or you can download those alternative keyboards, like Gboard, which already have font options. Then just choose and write directly.',
+          'step-title': 'Method 1: Copy and Paste (Easiest)',
+          'step1': 'Open browser on phone and access a letter generator',
+          'step2': 'Type the text you want to transform',
+          'step3': 'Choose the desired font style',
+          'step4': 'Tap copy or hold and select the text',
+          'step5': 'Open WhatsApp',
+          'step6': 'Go to Settings > Profile',
+          'step7': 'Paste in name, about or status',
+          'step8': 'Save and done!',
+          'tip-title': 'Pro Tip',
+          'tip-text': 'This is the most used method. You don\'t even need to download an app. Open browser, search "fancy letters to copy and paste", choose a site, type, copy the font, go back to WhatsApp and paste where you want. Fast and practical.',
+          'h3-method2': 'Method 2: Alternative Keyboards',
+          'method2-p1': 'For those who use fancy letters frequently, alternative keyboards are more practical. Once installed, you can use special fonts directly while typing, without leaving the app.',
+          'keyboard-title': 'Gboard (Recommended)',
+          'keyboard-p1': 'Advantages: Free, official from Google, has some special symbols integrated.',
+          'keyboard-p2': 'How to Use: Download from Play Store, activate in Android settings, and use available symbols.',
+          'keyboard-p3': 'Limitation: Doesn\'t have as many fonts as online generators, but is faster for daily use.',
+          'h2-status': 'Fancy Letters for Status',
+          'status-p1': 'WhatsApp status is like a story. It lasts 24 hours and your contacts see it. Putting fancy letters in it guarantees they\'ll notice what you wrote. Even those who scroll quickly may stop to read if the font is pretty.',
+          'status-p2': 'Besides the name, you can use in status. Those phrases we post that disappear in 24 hours look much better with a different font. Catches attention, people stop to read.',
+          'h3-status-ideas': 'Ideas for Status with Fancy Letters',
+          'status-ideas-p1': 'Motivational Phrases: Bold font to pass positive energy',
+          'status-ideas-p2': 'Song Lyrics: Cursive font for romantic excerpts',
+          'status-ideas-p3': 'Important Notices: Eye-catching font to ensure everyone sees',
+          'status-ideas-p4': 'Humor: Fun fonts for jokes and memes',
+          'status-tip-title': 'Engaging Status',
+          'status-tip-text': 'Status with fancy letters receive more views and responses. People stop to look and often send messages asking how you did it!',
+          'h2-perfil': 'Fancy Letters for WhatsApp Profile',
+          'perfil-p1': 'The profile name is what appears at the top of conversations. Changing it with fancy letters is a way to renew without anyone having to do anything. Suddenly, your name appears different and everyone notices.',
+          'h3-perfil-parts': 'Profile Parts That Accept Fancy Letters',
+          'perfil-parts-p1': 'Main Name: The name that appears in all conversations. Accepts any Unicode font.',
+          'perfil-parts-p2': 'About (Info): The phrase below the name. Perfect for important messages or catchy phrases.',
+          'perfil-parts-p3': '24h Status: Temporary text, photo or video. Renew daily with different fonts.',
+          'warning-title': 'Important to Know',
+          'warning-p1': 'Some special characters may not appear on very old devices. Always test by sending to a friend before leaving permanent in profile.',
+          'warning-p2': 'Avoid using only symbols without letters, as this can make it difficult for people to find you in contact search.',
+          'h2-dicas': 'Tips and Best Practices',
+          'dicas-p1': 'Don\'t Overdo It: Fancy letters are cool, but using too much can tire. Use at strategic moments.',
+          'dicas-p2': 'Maintain Readability: Choose fonts that are easy to read. Nobody will make much effort to decipher your name.',
+          'dicas-p3': 'Test First: Send to a friend to see if it appears correctly on their phone too.',
+          'dicas-p4': 'Combine with Emojis: Fancy letters + emojis = perfect WhatsApp profile.',
+          'dicas-p5': 'Accents: Not all fonts support accents. Test before using in your language.',
+          'dicas-p6': 'Update Occasionally: Changing style keeps your profile interesting and fresh.',
+          'cta-title': 'Ready to Customize Your WhatsApp?',
+          'cta-text': 'Use our free generator and create unique letters for your profile, status and conversations!',
+          'cta-button': 'Generate Letters Now',
+          'share-title': 'Liked the guide? Share it!'
+        },
+        es: {
+          'back': 'Volver al Blog',
+          'category': 'WHATSAPP',
+          'title': 'Letras Diferentes en WhatsApp: Cómo Usar en Estado, Nombre y Conversaciones',
+          'date': '21 de Febrero, 2026',
+          'readtime': '9 min de lectura',
+          'multilang': 'Disponible en 3 idiomas',
+          'h2-intro': 'Letras Diferentes de WhatsApp',
+          'intro-p1': 'WhatsApp es esa herramienta que usamos todos los días. Y podemos dejarlo con nuestra personalidad también. Las letras diferentes ya son famosas allí, especialmente en estado y nombre de perfil.',
+          'intro-p2': '¿Quién no ha visto un contacto con nombre totalmente estilizado en la lista? Pues sí, puedes hacer igual. El proceso es el mismo que Instagram: sitios generadores, copiar y pegar. WhatsApp acepta súper bien.',
+          'intro-box-title': '¿Por Qué Usar en WhatsApp?',
+          'intro-box-p1': 'Personalización Total: Deja tu perfil único e inolvidable para todos tus contactos.',
+          'intro-box-p2': 'Destaque Inmediato: Tu nombre aparece estilizado en la lista de conversaciones de todos.',
+          'intro-box-p3': 'Estado Llamativo: Frases con fuentes diferentes atraen más atención y lectura.',
+          'h2-onde': 'Dónde Usar Letras Diferentes en WhatsApp',
+          'onde-p1': 'En WhatsApp, las letras diferentes aparecen para todos los que tienen tu contacto guardado. Entonces tu nombre aparecerá estilizado en la lista de la persona. Es una forma sutil de personalizar.',
+          'feature1-title': 'Nombre del Perfil',
+          'feature1-text': 'El nombre que aparece en la parte superior de las conversaciones y en la lista de contactos. ¡Primera impresión garantizada!',
+          'feature2-title': 'Estado',
+          'feature2-text': 'Esas frases que duran 24 horas. Las letras diferentes hacen que las personas se detengan a leer.',
+          'feature3-title': 'Info',
+          'feature3-text': 'La frase que queda debajo del nombre. Perfecta para mensajes importantes o frases de efecto.',
+          'feature4-title': 'Conversaciones',
+          'feature4-text': 'En los mensajes del día a día. ¡Usa con moderación para no cansar!',
+          'h2-como': 'Cómo Hacer Letras Diferentes en WhatsApp',
+          'como-p1': 'Es igual que hacer en otros lugares. Puedes usar sitios por el navegador del móvil mismo. O puedes descargar aquellos teclados alternativos, como Gboard, que ya tienen opciones de fuentes. Entonces solo eliges y escribes directo.',
+          'step-title': 'Método 1: Copiar y Pegar (Más Fácil)',
+          'step1': 'Abre el navegador en el móvil y accede a un generador de letras',
+          'step2': 'Escribe el texto que quieres transformar',
+          'step3': 'Elige el estilo de fuente deseado',
+          'step4': 'Toca copiar o mantén y selecciona el texto',
+          'step5': 'Abre WhatsApp',
+          'step6': 'Ve a Configuración > Perfil',
+          'step7': 'Pega en nombre, info o estado',
+          'step8': '¡Guarda y listo!',
+          'tip-title': 'Consejo Profesional',
+          'tip-text': 'Este es el método más usado. Ni siquiera necesitas descargar app. Abres el navegador, buscas "letras diferentes para copiar y pegar", eliges un sitio, escribes, copias la fuente, vuelves a WhatsApp y pegas donde quieras. Rápido y práctico.',
+          'h3-method2': 'Método 2: Teclados Alternativos',
+          'method2-p1': 'Para quien usa letras diferentes con frecuencia, los teclados alternativos son más prácticos. Una vez instalado, puedes usar fuentes especiales directo mientras escribes, sin necesidad de salir de la app.',
+          'keyboard-title': 'Gboard (Recomendado)',
+          'keyboard-p1': 'Ventajas: Gratuito, oficial de Google, tiene algunos símbolos especiales integrados.',
+          'keyboard-p2': 'Cómo Usar: Descarga en Play Store, activa en configuración de Android, y usa los símbolos disponibles.',
+          'keyboard-p3': 'Limitación: No tiene tantas fuentes como generadores online, pero es más rápido para uso diario.',
+          'h2-status': 'Letras Diferentes para Estado',
+          'status-p1': 'El estado de WhatsApp es como un story. Dura 24 horas y tus contactos lo ven. Poner letras diferentes en él es garantía de que van a notar lo que escribiste. Hasta quien pasa rápido puede parar a leer si la fuente es bonita.',
+          'status-p2': 'Además del nombre, puedes usar en estados. Esas frases que publicamos y desaparecen en 24 horas quedan mucho más geniales con una fuente diferente. Llama la atención, las personas se detienen a leer.',
+          'h3-status-ideas': 'Ideas para Estado con Letras Diferentes',
+          'status-ideas-p1': 'Frases Motivacionales: Fuente negrita para pasar energía positiva',
+          'status-ideas-p2': 'Letras de Canciones: Fuente cursiva para fragmentos románticos',
+          'status-ideas-p3': 'Avisos Importantes: Fuente llamativa para garantizar que todos vean',
+          'status-ideas-p4': 'Humor: Fuentes divertidas para chistes y memes',
+          'status-tip-title': 'Estados que Enganchan',
+          'status-tip-text': '¡Estados con letras diferentes reciben más visualizaciones y respuestas. Las personas se detienen a mirar y frecuentemente mandan mensaje preguntando cómo lo hiciste!',
+          'h2-perfil': 'Letras Diferentes para Perfil de WhatsApp',
+          'perfil-p1': 'El nombre del perfil es lo que aparece en la parte superior de las conversaciones. Cambiarlo con letras diferentes es una forma de renovar sin que nadie necesite hacer nada. De repente, tu nombre aparece diferente y todos lo notan.',
+          'h3-perfil-parts': 'Partes del Perfil Que Aceptan Letras Diferentes',
+          'perfil-parts-p1': 'Nombre Principal: El nombre que aparece en todas las conversaciones. Acepta cualquier fuente Unicode.',
+          'perfil-parts-p2': 'Info: La frase debajo del nombre. Perfecta para mensajes importantes o frases de efecto.',
+          'perfil-parts-p3': 'Estado de 24h: Texto, foto o video temporal. Renueva diariamente con fuentes diferentes.',
+          'warning-title': 'Importante Saber',
+          'warning-p1': 'Algunos caracteres especiales pueden no aparecer en dispositivos muy antiguos. Siempre prueba enviando a un amigo antes de dejar permanente en el perfil.',
+          'warning-p2': 'Evita usar solo símbolos sin letras, ya que esto puede dificultar que las personas te encuentren en la búsqueda de contactos.',
+          'h2-dicas': 'Consejos y Mejores Prácticas',
+          'dicas-p1': 'No Exageres: Las letras diferentes son geniales, pero usar demasiado puede cansar. Usa en momentos estratégicos.',
+          'dicas-p2': 'Mantén Legibilidad: Elige fuentes que sean fáciles de leer. Nadie se esforzará mucho para descifrar tu nombre.',
+          'dicas-p3': 'Prueba Antes: Envía a un amigo para ver si aparece bien en su móvil también.',
+          'dicas-p4': 'Combina con Emojis: Letras diferentes + emojis = perfil perfecto de WhatsApp.',
+          'dicas-p5': 'Acentuación: No todas las fuentes soportan acentos. Prueba antes de usar en español.',
+          'dicas-p6': 'Actualiza De Vez en Cuando: Cambiar el estilo mantiene tu perfil interesante y fresco.',
+          'cta-title': '¿Listo para Personalizar Tu WhatsApp?',
+          'cta-text': '¡Usa nuestro generador gratuito y crea letras únicas para tu perfil, estado y conversaciones!',
+          'cta-button': 'Generar Letras Ahora',
+          'share-title': '¿Te gustó la guía? ¡Compártela!'
+        }
+      };
+
+      const languageFlags = {
+        pt: '🇧🇷',
+        en: '🇺🇸',
+        es: '🇪🇸'
+      };
+
+      const languageCodes = {
+        pt: 'PT',
+        en: 'EN',
+        es: 'ES'
+      };
+
+      let currentLanguage = localStorage.getItem('articleLanguage') || 'pt';
+
+      function changeLanguage(lang) {
+        currentLanguage = lang;
+        localStorage.setItem('articleLanguage', lang);
+        
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es-ES' : 'en-US';
+        document.body.classList.add('lang-transition');
+
+        document.querySelectorAll('[data-i18n]').forEach(element => {
+          const key = element.getAttribute('data-i18n');
+          if (translations[lang][key]) {
+            element.textContent = translations[lang][key];
+          }
+        });
+
+        document.getElementById('currentFlag').textContent = languageFlags[lang];
+        document.getElementById('currentLang').textContent = languageCodes[lang];
+
+        document.querySelectorAll('.lang-option').forEach(option => {
+          option.classList.remove('active');
+          if (option.getAttribute('data-lang') === lang) {
+            option.classList.add('active');
+          }
+        });
+
+        setTimeout(() => {
+          document.body.classList.remove('lang-transition');
+        }, 300);
+
+        document.getElementById('languageSelector').classList.remove('active');
+      }
+
+      // Initialize language
+      changeLanguage(currentLanguage);
+
+      // Language selector events
+      document.getElementById('langBtn').addEventListener('click', function(e) {
+        e.stopPropagation();
+        document.getElementById('languageSelector').classList.toggle('active');
+      });
+
+      document.querySelectorAll('.lang-option').forEach(option => {
+        option.addEventListener('click', function() {
+          const lang = this.getAttribute('data-lang');
+          changeLanguage(lang);
+        });
+      });
+
+      document.addEventListener('click', function(e) {
+        const selector = document.getElementById('languageSelector');
+        if (!selector.contains(e.target)) {
+          selector.classList.remove('active');
+        }
+      });
+
+      // Theme toggle
+      let isDark = false;
+      const themeToggle = document.getElementById('themeToggle');
+      
+      themeToggle.addEventListener('click', function() {
+        isDark = !isDark;
+        document.body.classList.toggle('dark', isDark);
+        
+        const icon = this.querySelector('i');
+        const text = this.querySelector('span');
+        
+        if (isDark) {
+          icon.className = 'fas fa-sun';
+          text.textContent = 'Light';
+        } else {
+          icon.className = 'fas fa-moon';
+          text.textContent = 'Dark';
+        }
+      });
+
+      // Back to top
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    })();
+  </script>
+</body>
+</html>
